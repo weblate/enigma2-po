@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenATV Enigma2\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-30 14:56+0000\n"
+"POT-Creation-Date: 2027-01-02 21:01+0000\n"
 "PO-Revision-Date: 2026-12-28 17:34+0000\n"
 "Last-Translator: Snoete <snoete@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Dutch <https://hosted.weblate.org/projects/openatv/enigma2-7-0-po/nl/>\n"
@@ -733,6 +733,10 @@ msgstr "'%s' ontkoppeld."
 #, python-format
 msgid "'%s' uses enterprise authentication (802.1X). Networks like this cannot be set up here, they have to be configured manually in wpa_supplicant.conf."
 msgstr "'%s' gebruikt de enterprise authentificatie (802.1X). Dit soort netwerken kunnen hier niet ingesteld worden, maar moeten handmatig in het bestand 'wpa_supplicant.conf' worden geconfigureerd."
+
+#, python-format
+msgid "'%s' was not changed."
+msgstr ""
 
 msgid "'Handle Standby from TV' has a higher priority than 'Handle input from TV'."
 msgstr "Geef 'Stand-by van de TV' een hogere prioriteit dan 'input van de TV'."
@@ -2020,6 +2024,9 @@ msgstr "IP-adressen van cliënts anonimiseren"
 msgid "Another swap operation is still running."
 msgstr "Er loopt nog een swap actie."
 
+msgid "Answered by"
+msgstr ""
+
 msgid "Antarctica"
 msgstr "Antarctica"
 
@@ -3096,6 +3103,9 @@ msgstr "C/T ingang"
 msgid "C/T input switching"
 msgstr "C/T-Ingang omwisselen"
 
+msgid "CAID:ProvID"
+msgstr ""
+
 msgid "CCD-Width"
 msgstr "CCD-breedte"
 
@@ -4081,6 +4091,9 @@ msgstr "Afspeellijst leegmaken"
 
 msgid "Clear search"
 msgstr "Zoekhistorie wissen"
+
+msgid "Clear the displayed log"
+msgstr ""
 
 msgid "Clear the logs for this timer"
 msgstr "Het Log-bestand voor deze timer verwijderen"
@@ -6542,6 +6555,9 @@ msgstr "Operator-profielen deactiveren"
 msgid "Disable previews, start them manually, or start after resting on a movie. Automatic previews access movie storage and do not interrupt timeshift or an already playing movie."
 msgstr "Previews uitschakelen, handmatig starten of pas starten nadat de cursor op een film blijft staan. Automatische previews benaderen de filmmap en onderbreken noch timeshift, noch een al spelende film."
 
+msgid "Disable reader"
+msgstr ""
+
 msgid "Disable saved Wi-Fi network"
 msgstr "Opgeslagen wifi netwerk uitschakelen"
 
@@ -6570,6 +6586,12 @@ msgstr "PiP uitgeschakeld.\n"
 
 msgid "Disabling Chkroot failed!"
 msgstr "Uitschakelen van Chkroot is mislukt!"
+
+msgid "Disconnect"
+msgstr ""
+
+msgid "Disconnect this client"
+msgstr ""
 
 msgid "Disconnected"
 msgstr "Verbroken"
@@ -6749,6 +6771,14 @@ msgstr ""
 msgid "Do you really want to delete this timer?"
 msgstr "Wilt u deze timer echt verwijderen?"
 
+#, python-format
+msgid "Do you really want to disable '%s'?"
+msgstr ""
+
+#, python-format
+msgid "Do you really want to disconnect '%s'?"
+msgstr ""
+
 msgid "Do you really want to exit?"
 msgstr "Werkelijk afbreken?"
 
@@ -6782,6 +6812,10 @@ msgstr "Wilt u echt de timer voor %s verwijderen?"
 #, python-format
 msgid "Do you really want to restart %s?"
 msgstr "%s opnieuw starten?"
+
+#, python-format
+msgid "Do you really want to restart the reader '%s'?"
+msgstr ""
 
 #, python-format
 msgid ""
@@ -7076,6 +7110,12 @@ msgstr "ECM-informatie"
 #, python-format
 msgid "ECM information for '%s'"
 msgstr "ECM-informatie voor '%s'"
+
+msgid "ECM min / avg / max"
+msgstr ""
+
+msgid "ECM time"
+msgstr ""
 
 msgid "EPG"
 msgstr "EPG"
@@ -7548,8 +7588,17 @@ msgstr "Activeer Netwerkverkeer controle"
 msgid "Enable new GStreamer playback"
 msgstr "Nieuwe GStreamer-weergave inschakelen"
 
+msgid "Enable or disable readers and users"
+msgstr ""
+
+msgid "Enable or disable the selected entry"
+msgstr ""
+
 msgid "Enable or disable this network mount. Disabling the mount will not delete its definition."
 msgstr "Deze netwerk mount in- of uitschakelen. Door het uitschakelen worden de netwerkinstellingen niet gewist."
+
+msgid "Enable or disable this reader"
+msgstr ""
 
 msgid "Enable or disable using HDMI-CEC."
 msgstr "Activeer of Deactiveer HDMI-CEC."
@@ -7559,6 +7608,9 @@ msgstr "Paniek-knop gebruiken"
 
 msgid "Enable preview"
 msgstr "Voorbeeld inschakelen"
+
+msgid "Enable reader"
+msgstr ""
 
 msgid "Enable remote receiver to be tried to tune into services that can't be tuned into locally (e.g. tuner is occupied or service type is unavailable on the local tuner). Specify complete URL including http:// and port number (normally ...:8001), e.g. http://second_receiver:8001."
 msgstr "Wanneer ingeschakeld, wordt een verbinding met een externe enigma2 ontvanger actief waarmee er, naast de lokale tuners, een extra tuner beschikbaar komt. Hiermee wordt de flexibiliteit om meer zenders simultaan vanaf één ontvanger te kunnen opnemen aanzienlijk vergroot. De opties worden hierna uitgelegd."
@@ -10213,6 +10265,9 @@ msgstr "Icons"
 msgid "Idle Time: "
 msgstr "Inactieve tijd: "
 
+msgid "Idle time"
+msgstr ""
+
 msgid "Ido"
 msgstr "Ido"
 
@@ -10774,6 +10829,9 @@ msgstr "Ongeldige locatie!"
 msgid "Invalid original movie location."
 msgstr "Ongeldige opslaglocatie voor films."
 
+msgid "Invalid response."
+msgstr ""
+
 msgid "Invalid swap file size."
 msgstr "Ongeldige swapbestandsgrootte."
 
@@ -11220,6 +11278,9 @@ msgstr "Laatste 7 dagen"
 msgid "Last 90 days"
 msgstr "Laatste 90 dagen"
 
+msgid "Last ECM times"
+msgstr ""
+
 msgid "Last config"
 msgstr "Laatste configuratie"
 
@@ -11505,6 +11566,9 @@ msgstr "Bestand openen"
 
 msgid "Load EPG Cache"
 msgstr "EPG-Cache laden"
+
+msgid "Load balancer value"
+msgstr ""
 
 msgid "Load play list"
 msgstr "Afspeellijst laden"
@@ -13441,6 +13505,9 @@ msgstr "Geen lokale images gevonden."
 msgid "No log files found so debug logs are unavailable!"
 msgstr "Geen log-bestanden gevonden, daarom zijn er geen debug-logs beschikbaar!"
 
+msgid "No longer active"
+msgstr ""
+
 msgid "No maintenance candidates found."
 msgstr "Geen onderhoudskandidaten gevonden."
 
@@ -13877,8 +13944,14 @@ msgstr "OSCamInfo Acties"
 msgid "OSCamInfo Capability Actions"
 msgstr "OSCamInfo Functionaliteit Acties"
 
+msgid "OSCamInfo Details Actions"
+msgstr ""
+
 msgid "OSCamInfo Log Actions"
 msgstr "OSCamInfo Log Acties"
+
+msgid "OSCamInfo Readers and Users Actions"
+msgstr ""
 
 #, python-format
 msgid "OSCamInfo: %s Entitlements for '%s'"
@@ -13886,6 +13959,10 @@ msgstr "OSCamInfo: %s Entitlements voor '%s'"
 
 msgid "OSCamInfo: Capabilities"
 msgstr "OSCamInfo: Mogelijkheden"
+
+#, python-format
+msgid "OSCamInfo: Details for '%s'"
+msgstr ""
 
 #, python-format
 msgid "OSCamInfo: Entitlements for '%s'"
@@ -13941,6 +14018,9 @@ msgstr "Octaal"
 
 msgid "Off"
 msgstr "Uit"
+
+msgid "Offline"
+msgstr ""
 
 msgid "Offline decode delay (ms)"
 msgstr "Offline decodeer vertraging (ms)"
@@ -14013,6 +14093,9 @@ msgstr "Online handleiding"
 
 msgid "Online software update"
 msgstr "OpenATV via het internet updaten"
+
+msgid "Online time"
+msgstr ""
 
 msgid "Online update of your %s %s software."
 msgstr "Online updaten van uw %s %s software."
@@ -14689,11 +14772,17 @@ msgstr "Pauze"
 msgid "Pause movie at end"
 msgstr "Pauzeer de weergave"
 
+msgid "Pause or resume automatic updates"
+msgstr ""
+
 msgid "Pause playback"
 msgstr "Pauzeer het afspelen"
 
 msgid "Pause/Continue playback"
 msgstr "Pauze / hervat afspelen"
+
+msgid "Paused"
+msgstr ""
 
 msgid "Pausing"
 msgstr "Gepauzeerd"
@@ -16171,6 +16260,12 @@ msgstr "Lezen/schrijven"
 msgid "Reader"
 msgstr "Lezer"
 
+msgid "Readers"
+msgstr ""
+
+msgid "Readers/Users"
+msgstr ""
+
 msgid "Reading media information timed out."
 msgstr "Time-out bij het lezen van de media-informatie."
 
@@ -17078,6 +17173,9 @@ msgstr "Netwerk herstarten en netwerkverbinding opnieuw mounten"
 
 msgid "Restart network with current setup"
 msgstr "Netwerk herstarten met huidige instelling"
+
+msgid "Restart reader"
+msgstr ""
 
 msgid "Restart test"
 msgstr "Herstart test"
@@ -19562,6 +19660,9 @@ msgstr "Zender '%s' verwijderd."
 msgid "Service '%s' is already defined."
 msgstr "Zender '%s' is al ingesteld."
 
+msgid "Service ID"
+msgstr "Zender ID"
+
 msgid "Service ID (SID)"
 msgstr "Service ID (SID)"
 
@@ -19573,6 +19674,9 @@ msgstr "Zenderinformatie Acties"
 
 msgid "Service List Appearance"
 msgstr "Uiterlijk van de Zenderlijst"
+
+msgid "Service Options"
+msgstr ""
 
 msgid "Service Scan"
 msgstr "Zenders scannen"
@@ -20554,6 +20658,9 @@ msgstr "Tonen tijdens bedrijf"
 msgid "Show encryption information in the InfoBar (when supported by the skin)."
 msgstr "Toon versleutel informatie in de informatiebalk (als dat door uw skin wordt ondersteund)."
 
+msgid "Show entitlements"
+msgstr ""
+
 msgid "Show event details"
 msgstr "EPG informatie weergeven"
 
@@ -20704,6 +20811,12 @@ msgstr "Toon een melding indien de import niet geslaagd is"
 
 msgid "Show notification when import channels was successful"
 msgstr "Toon een melding indien de import geslaagd is"
+
+msgid "Show only lines containing specific text"
+msgstr ""
+
+msgid "Show only lines containing this text (leave empty for all):"
+msgstr ""
 
 msgid "Show or hide empty slots"
 msgstr "Lege slots weergeven of verbergen"
@@ -22330,6 +22443,9 @@ msgstr "Schakel tussen Audio en Ondertitel pagina"
 msgid "Switch between file list/play list"
 msgstr "Schakel tussen bestands- en afspeellist"
 
+msgid "Switch between readers and users"
+msgstr ""
+
 msgid "Switch config"
 msgstr "Wissel configuratie"
 
@@ -22933,6 +23049,9 @@ msgstr ""
 
 msgid "The command to wake from Standby will be sent multiple times."
 msgstr "Het commando voor opstarten uit standby zal meerdere keren verstuurd worden."
+
+msgid "The command was not executed because the WebIF is read-only."
+msgstr ""
 
 msgid "The companion file changed or belongs to a movie again."
 msgstr "Het bijbehorende bestand is gewijzigd of hoort weer bij een opname."
@@ -25267,6 +25386,9 @@ msgstr "Gebruikersnaam"
 
 msgid "Username (httpuser)"
 msgstr "Gebruikersnaam (httpuser)"
+
+msgid "Users"
+msgstr ""
 
 msgid "Using automatic address"
 msgstr "Het adres wordt automatisch ingesteld"
@@ -31767,9 +31889,6 @@ msgstr "®"
 
 #~ msgid "Previous Picture"
 #~ msgstr "Vorige foto"
-
-#~ msgid "Service ID"
-#~ msgstr "Zender ID"
 
 #~ msgid "Service info - ECM Info"
 #~ msgstr "Zender info - ECM Info"
