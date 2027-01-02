@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenATV Enigma2\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-30 14:56+0000\n"
+"POT-Creation-Date: 2027-01-02 21:01+0000\n"
 "PO-Revision-Date: 2026-12-03 12:51+0000\n"
 "Last-Translator: igorrrrr <igorrrrr@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Ukrainian <https://hosted.weblate.org/projects/openatv/enigma2-7-0-po/uk/>\n"
@@ -774,6 +774,10 @@ msgstr "'%s' відмонтовано."
 #, python-format
 msgid "'%s' uses enterprise authentication (802.1X). Networks like this cannot be set up here, they have to be configured manually in wpa_supplicant.conf."
 msgstr "'%s' використовує корпоративну автентифікацію (802.1X). Такі мережі неможливо налаштувати тут; їх потрібно налаштовувати вручну у файлі wpa_supplicant.conf."
+
+#, python-format
+msgid "'%s' was not changed."
+msgstr ""
 
 msgid "'Handle Standby from TV' has a higher priority than 'Handle input from TV'."
 msgstr "'Обробка режиму очікування з телевізора' має вищий пріоритет, ніж 'Обробка введення з телевізора'."
@@ -2053,6 +2057,9 @@ msgstr "Анонімізація IP-адрес клієнтів"
 msgid "Another swap operation is still running."
 msgstr "Ще одна операція обміну все ще виконується."
 
+msgid "Answered by"
+msgstr ""
+
 msgid "Antarctica"
 msgstr "Антарктика"
 
@@ -3129,6 +3136,9 @@ msgstr "Вхід C/T"
 msgid "C/T input switching"
 msgstr "Перемикання входу C/T"
 
+msgid "CAID:ProvID"
+msgstr ""
+
 msgid "CCD-Width"
 msgstr "CCD-Ширина"
 
@@ -4109,6 +4119,9 @@ msgstr "Очистити чергу відтворення"
 
 msgid "Clear search"
 msgstr "Очистити пошук"
+
+msgid "Clear the displayed log"
+msgstr ""
 
 msgid "Clear the logs for this timer"
 msgstr "Очистити журнали для цього таймера"
@@ -6472,6 +6485,9 @@ msgstr "Відключити профілі оператора"
 msgid "Disable previews, start them manually, or start after resting on a movie. Automatic previews access movie storage and do not interrupt timeshift or an already playing movie."
 msgstr "Вимкніть попередній перегляд, запустіть його вручну або запустіть після зупинки на фільмі. Автоматичний попередній перегляд отримує доступ до сховища фільмів і не перериває зсув часу або фільм, який вже відтворюється."
 
+msgid "Disable reader"
+msgstr ""
+
 msgid "Disable saved Wi-Fi network"
 msgstr "Вимкнути збережену мережу Wi-Fi"
 
@@ -6500,6 +6516,12 @@ msgstr "Відключення PiP.\n"
 
 msgid "Disabling Chkroot failed!"
 msgstr "Не вдалося вимкнути Chkroot!"
+
+msgid "Disconnect"
+msgstr ""
+
+msgid "Disconnect this client"
+msgstr ""
 
 msgid "Disconnected"
 msgstr "Від’єднано"
@@ -6679,6 +6701,14 @@ msgstr ""
 msgid "Do you really want to delete this timer?"
 msgstr "Справді видалити цей таймер?"
 
+#, python-format
+msgid "Do you really want to disable '%s'?"
+msgstr ""
+
+#, python-format
+msgid "Do you really want to disconnect '%s'?"
+msgstr ""
+
 msgid "Do you really want to exit?"
 msgstr "Ви дійсно хочете вийти?"
 
@@ -6712,6 +6742,10 @@ msgstr "Ви дійсно хочете видалити таймер %s?"
 #, python-format
 msgid "Do you really want to restart %s?"
 msgstr "Ви справді хочете перезапустити %s?"
+
+#, python-format
+msgid "Do you really want to restart the reader '%s'?"
+msgstr ""
 
 #, python-format
 msgid ""
@@ -7005,6 +7039,12 @@ msgstr "Інформація ЕСМ"
 #, python-format
 msgid "ECM information for '%s'"
 msgstr "Інформація ЕСМ для '%s'"
+
+msgid "ECM min / avg / max"
+msgstr ""
+
+msgid "ECM time"
+msgstr ""
 
 msgid "EPG"
 msgstr "Телегід (ЕПГ)"
@@ -7478,8 +7518,17 @@ msgstr "Включити перевірку мережевого трафіку"
 msgid "Enable new GStreamer playback"
 msgstr "Увімкнути нове відтворення GStreamer"
 
+msgid "Enable or disable readers and users"
+msgstr ""
+
+msgid "Enable or disable the selected entry"
+msgstr ""
+
 msgid "Enable or disable this network mount. Disabling the mount will not delete its definition."
 msgstr "Увімкніть або вимкніть це мережеве монтування. Вимкнення монтування не призведе до видалення його конфігурації."
+
+msgid "Enable or disable this reader"
+msgstr ""
 
 msgid "Enable or disable using HDMI-CEC."
 msgstr "Ввімкнути, або вимкнути за допомогою HDMI-CEC."
@@ -7489,6 +7538,9 @@ msgstr "Включити тривожну кнопку"
 
 msgid "Enable preview"
 msgstr "Включити перегляд"
+
+msgid "Enable reader"
+msgstr ""
 
 msgid "Enable remote receiver to be tried to tune into services that can't be tuned into locally (e.g. tuner is occupied or service type is unavailable on the local tuner). Specify complete URL including http:// and port number (normally ...:8001), e.g. http://second_receiver:8001."
 msgstr "Включити віддалений приймач enigma2, щоб спробувати настроїтись на канали, які неможливо настроїти на місцевому рівні (наприклад, приймач зайнятий або тип каналу недоступний на локальному тюнері. Вкажіть повну URL-адресу, включаючи http: // та номер порту (зазвичай: 8001), наприклад http: //second_box: 8001."
@@ -10128,6 +10180,9 @@ msgstr "Іконки"
 msgid "Idle Time: "
 msgstr "Час простою: "
 
+msgid "Idle time"
+msgstr ""
+
 msgid "Ido"
 msgstr "Ido"
 
@@ -10685,6 +10740,9 @@ msgstr "Недійсне розташування!"
 msgid "Invalid original movie location."
 msgstr "Некоректне початкове місцезнаходження фільму."
 
+msgid "Invalid response."
+msgstr ""
+
 msgid "Invalid swap file size."
 msgstr "Неприпустимий розмір файлу підкачки."
 
@@ -11132,6 +11190,9 @@ msgstr "Останні 7 днів"
 msgid "Last 90 days"
 msgstr "Останні 90 днів"
 
+msgid "Last ECM times"
+msgstr ""
+
 msgid "Last config"
 msgstr "Остання конфігурація"
 
@@ -11417,6 +11478,9 @@ msgstr "Завантажити"
 
 msgid "Load EPG Cache"
 msgstr "Завантажити кеш ЕПГ"
+
+msgid "Load balancer value"
+msgstr ""
 
 msgid "Load play list"
 msgstr "Завантаження списку відтворення"
@@ -13356,6 +13420,9 @@ msgstr "Локальних зображень не знайдено."
 msgid "No log files found so debug logs are unavailable!"
 msgstr "Файлів журналу не знайдено, тому журнали налагодження недоступні!"
 
+msgid "No longer active"
+msgstr ""
+
 msgid "No maintenance candidates found."
 msgstr "Кандидатів на технічне обслуговування не знайдено."
 
@@ -13789,8 +13856,14 @@ msgstr "Дії OSCamInfo"
 msgid "OSCamInfo Capability Actions"
 msgstr "Дії можливостей OSCamInfo"
 
+msgid "OSCamInfo Details Actions"
+msgstr ""
+
 msgid "OSCamInfo Log Actions"
 msgstr "Дії для логу OSCamInfo"
+
+msgid "OSCamInfo Readers and Users Actions"
+msgstr ""
 
 #, python-format
 msgid "OSCamInfo: %s Entitlements for '%s'"
@@ -13798,6 +13871,10 @@ msgstr "OSCamInfo: %s права для '%s'"
 
 msgid "OSCamInfo: Capabilities"
 msgstr "OSCamInfo: Можливості"
+
+#, python-format
+msgid "OSCamInfo: Details for '%s'"
+msgstr ""
 
 #, python-format
 msgid "OSCamInfo: Entitlements for '%s'"
@@ -13853,6 +13930,9 @@ msgstr "Вісімкова"
 
 msgid "Off"
 msgstr "Вимкнено"
+
+msgid "Offline"
+msgstr ""
 
 msgid "Offline decode delay (ms)"
 msgstr "Затримка оффлайн декодування (мс)"
@@ -13925,6 +14005,9 @@ msgstr "Онлайн-посібник"
 
 msgid "Online software update"
 msgstr "Онлайн оновлення програмного забезпечення"
+
+msgid "Online time"
+msgstr ""
 
 msgid "Online update of your %s %s software."
 msgstr "Онлайн оновлення ПЗ Вашого %s %s."
@@ -14602,11 +14685,17 @@ msgstr "Пауза"
 msgid "Pause movie at end"
 msgstr "Пауза в кінці фільму"
 
+msgid "Pause or resume automatic updates"
+msgstr ""
+
 msgid "Pause playback"
 msgstr "Пауза відтворення"
 
 msgid "Pause/Continue playback"
 msgstr "Пауза/Продовження відтворення"
+
+msgid "Paused"
+msgstr ""
 
 msgid "Pausing"
 msgstr "Призупинення"
@@ -16089,6 +16178,12 @@ msgstr "Читання/запис"
 msgid "Reader"
 msgstr "Рідер"
 
+msgid "Readers"
+msgstr ""
+
+msgid "Readers/Users"
+msgstr ""
+
 msgid "Reading media information timed out."
 msgstr "Час очікування під час зчитування медіаінформації вичерпано."
 
@@ -16997,6 +17092,9 @@ msgstr "Перезапуск мережі і перемонтування під
 
 msgid "Restart network with current setup"
 msgstr "Перезавантажити мережу з поточними налаштуваннями"
+
+msgid "Restart reader"
+msgstr ""
 
 msgid "Restart test"
 msgstr "Повторити тест"
@@ -19472,6 +19570,9 @@ msgstr "Канал '%s' видалено."
 msgid "Service '%s' is already defined."
 msgstr "Канал '%s' вже визначено."
 
+msgid "Service ID"
+msgstr "ID Каналу"
+
 msgid "Service ID (SID)"
 msgstr "Ідентифікатор каналу (SID)"
 
@@ -19483,6 +19584,9 @@ msgstr "Інформаційні дії щодо каналу"
 
 msgid "Service List Appearance"
 msgstr "Вигляд списку учасників"
+
+msgid "Service Options"
+msgstr ""
 
 msgid "Service Scan"
 msgstr "Пошук Каналів"
@@ -20447,6 +20551,9 @@ msgstr "Показувати під час роботи"
 msgid "Show encryption information in the InfoBar (when supported by the skin)."
 msgstr "Показати інформацію про декодуванні на інфобарі (якщо це підтримується скіном)."
 
+msgid "Show entitlements"
+msgstr ""
+
 msgid "Show event details"
 msgstr "Показати деталі події"
 
@@ -20597,6 +20704,12 @@ msgstr "Показати сповіщення, коли імпорт канал�
 
 msgid "Show notification when import channels was successful"
 msgstr "Показати сповіщення, коли імпорт каналів є успішним"
+
+msgid "Show only lines containing specific text"
+msgstr ""
+
+msgid "Show only lines containing this text (leave empty for all):"
+msgstr ""
 
 msgid "Show or hide empty slots"
 msgstr "Показати або приховати порожні слоти"
@@ -22223,6 +22336,9 @@ msgstr "Переключити між сторінками Аудіо і Суб�
 msgid "Switch between file list/play list"
 msgstr "Перемикатися між списки файлів/відтворення"
 
+msgid "Switch between readers and users"
+msgstr ""
+
 msgid "Switch config"
 msgstr "Конфігурація перемикань"
 
@@ -22826,6 +22942,9 @@ msgstr ""
 
 msgid "The command to wake from Standby will be sent multiple times."
 msgstr "Команда пробудження з режиму очікування буде надіслано кілька разів."
+
+msgid "The command was not executed because the WebIF is read-only."
+msgstr ""
 
 msgid "The companion file changed or belongs to a movie again."
 msgstr ""
@@ -25119,6 +25238,9 @@ msgstr "Ім'я користувача"
 
 msgid "Username (httpuser)"
 msgstr "Ім'я користувача (httpuser)"
+
+msgid "Users"
+msgstr ""
 
 msgid "Using automatic address"
 msgstr "Використання автоматичної адреси"
@@ -31844,9 +31966,6 @@ msgstr "®"
 
 #~ msgid "Previous Picture"
 #~ msgstr "Попереднє зображення"
-
-#~ msgid "Service ID"
-#~ msgstr "ID Каналу"
 
 #~ msgid "Service info - ECM Info"
 #~ msgstr "Інформація каналу - ECM інформація"
