@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenATV Enigma2\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-30 14:56+0000\n"
+"POT-Creation-Date: 2027-01-02 21:01+0000\n"
 "PO-Revision-Date: 2026-08-17 05:21+0000\n"
 "Last-Translator: தமிழ்நேரம் <tamilneram247@gmail.com>\n"
 "Language-Team: Tamil <https://hosted.weblate.org/projects/openatv/enigma2-7-0-po/ta/>\n"
@@ -726,6 +726,10 @@ msgstr ""
 
 #, python-format
 msgid "'%s' uses enterprise authentication (802.1X). Networks like this cannot be set up here, they have to be configured manually in wpa_supplicant.conf."
+msgstr ""
+
+#, python-format
+msgid "'%s' was not changed."
 msgstr ""
 
 msgid "'Handle Standby from TV' has a higher priority than 'Handle input from TV'."
@@ -2002,6 +2006,9 @@ msgstr "கிளையன்ட் ஐபிகளை அநாமதேயம�
 msgid "Another swap operation is still running."
 msgstr ""
 
+msgid "Answered by"
+msgstr ""
+
 msgid "Antarctica"
 msgstr "அண்டார்ட்டிக்கா"
 
@@ -3077,6 +3084,9 @@ msgstr ""
 msgid "C/T input switching"
 msgstr ""
 
+msgid "CAID:ProvID"
+msgstr ""
+
 msgid "CCD-Width"
 msgstr "சி.சி.டி-அகலம்"
 
@@ -4056,6 +4066,9 @@ msgid "Clear play queue"
 msgstr ""
 
 msgid "Clear search"
+msgstr ""
+
+msgid "Clear the displayed log"
 msgstr ""
 
 msgid "Clear the logs for this timer"
@@ -6395,6 +6408,9 @@ msgstr "ஆபரேட்டர் சுயவிவரங்களை மு�
 msgid "Disable previews, start them manually, or start after resting on a movie. Automatic previews access movie storage and do not interrupt timeshift or an already playing movie."
 msgstr ""
 
+msgid "Disable reader"
+msgstr ""
+
 msgid "Disable saved Wi-Fi network"
 msgstr ""
 
@@ -6423,6 +6439,12 @@ msgstr "முடக்கப்பட்ட பிப்.\n"
 
 msgid "Disabling Chkroot failed!"
 msgstr "Chkroot ஐ முடக்குவது தோல்வியடைந்தது!"
+
+msgid "Disconnect"
+msgstr ""
+
+msgid "Disconnect this client"
+msgstr ""
 
 msgid "Disconnected"
 msgstr ""
@@ -6602,6 +6624,14 @@ msgstr ""
 msgid "Do you really want to delete this timer?"
 msgstr "இந்த டைமரை நீக்க விரும்புகிறீர்களா?"
 
+#, python-format
+msgid "Do you really want to disable '%s'?"
+msgstr ""
+
+#, python-format
+msgid "Do you really want to disconnect '%s'?"
+msgstr ""
+
 msgid "Do you really want to exit?"
 msgstr "நீங்கள் உண்மையில் வெளியேற விரும்புகிறீர்களா?"
 
@@ -6634,6 +6664,10 @@ msgstr "%s டைமரை அகற்ற விரும்புகிறீ�
 
 #, python-format
 msgid "Do you really want to restart %s?"
+msgstr ""
+
+#, python-format
+msgid "Do you really want to restart the reader '%s'?"
 msgstr ""
 
 #, python-format
@@ -6924,6 +6958,12 @@ msgstr "ஈ.சி.எம் செய்தி"
 #, python-format
 msgid "ECM information for '%s'"
 msgstr "'%s' க்கான ECM செய்தி"
+
+msgid "ECM min / avg / max"
+msgstr ""
+
+msgid "ECM time"
+msgstr ""
 
 msgid "EPG"
 msgstr "எப்சி"
@@ -7396,7 +7436,16 @@ msgstr "பிணைய போக்குவரத்து சோதனைய�
 msgid "Enable new GStreamer playback"
 msgstr "புதிய சிச்ட்ரீமர் பிளேபேக்கை இயக்கவும்"
 
+msgid "Enable or disable readers and users"
+msgstr ""
+
+msgid "Enable or disable the selected entry"
+msgstr ""
+
 msgid "Enable or disable this network mount. Disabling the mount will not delete its definition."
+msgstr ""
+
+msgid "Enable or disable this reader"
 msgstr ""
 
 msgid "Enable or disable using HDMI-CEC."
@@ -7407,6 +7456,9 @@ msgstr "அச்சம் பொத்தானை இயக்கவும்"
 
 msgid "Enable preview"
 msgstr "முன்னோட்டத்தை இயக்கவும்"
+
+msgid "Enable reader"
+msgstr ""
 
 msgid "Enable remote receiver to be tried to tune into services that can't be tuned into locally (e.g. tuner is occupied or service type is unavailable on the local tuner). Specify complete URL including http:// and port number (normally ...:8001), e.g. http://second_receiver:8001."
 msgstr "தொலைநிலை எனிக்மா 2 ரிசீவரை உள்நாட்டில் இணைக்க முடியாத சேவைகளை மாற்ற முயற்சிக்கவும் (எ.கா. ட்யூனர் ஆக்கிரமிக்கப்பட்டுள்ளது அல்லது உள்ளக ட்யூனரில் பணி வகை கிடைக்கவில்லை. HTTP: // மற்றும் துறைமுகம் எண் உள்ளிட்ட முழுமையான முகவரி ஐ குறிப்பிடவும் (பொதுவாக ...: 8001 ), எ.கா."
@@ -10043,6 +10095,9 @@ msgstr "சின்னங்கள்"
 msgid "Idle Time: "
 msgstr "செயலற்ற நேரம்:"
 
+msgid "Idle time"
+msgstr ""
+
 msgid "Ido"
 msgstr "இடோ"
 
@@ -10600,6 +10655,9 @@ msgstr "தவறான இடம்!"
 msgid "Invalid original movie location."
 msgstr ""
 
+msgid "Invalid response."
+msgstr ""
+
 msgid "Invalid swap file size."
 msgstr ""
 
@@ -11046,6 +11104,9 @@ msgstr ""
 msgid "Last 90 days"
 msgstr ""
 
+msgid "Last ECM times"
+msgstr ""
+
 msgid "Last config"
 msgstr "கடைசி கட்டமைப்பு"
 
@@ -11331,6 +11392,9 @@ msgstr "சுமை"
 
 msgid "Load EPG Cache"
 msgstr "ஈபிசி தற்காலிக சேமிப்பை ஏற்றவும்"
+
+msgid "Load balancer value"
+msgstr ""
 
 msgid "Load play list"
 msgstr "பிளே பட்டியலை ஏற்றவும்"
@@ -13260,6 +13324,9 @@ msgstr ""
 msgid "No log files found so debug logs are unavailable!"
 msgstr "பதிவு கோப்புகள் எதுவும் காணப்படவில்லை, எனவே பிழைத்திருத்த பதிவுகள் கிடைக்கவில்லை!"
 
+msgid "No longer active"
+msgstr ""
+
 msgid "No maintenance candidates found."
 msgstr ""
 
@@ -13693,8 +13760,14 @@ msgstr "ஆச்காமின்ஃபோ செயல்கள்"
 msgid "OSCamInfo Capability Actions"
 msgstr "OSCamInfo திறன் செயல்கள்"
 
+msgid "OSCamInfo Details Actions"
+msgstr ""
+
 msgid "OSCamInfo Log Actions"
 msgstr "ஆச்காமின்ஃபோ பதிவு செயல்கள்"
+
+msgid "OSCamInfo Readers and Users Actions"
+msgstr ""
 
 #, python-format
 msgid "OSCamInfo: %s Entitlements for '%s'"
@@ -13702,6 +13775,10 @@ msgstr "OSCAMINFO: ' %s' க்கான %s உரிமைகள்"
 
 msgid "OSCamInfo: Capabilities"
 msgstr "OSCamInfo: திறன்கள்"
+
+#, python-format
+msgid "OSCamInfo: Details for '%s'"
+msgstr ""
 
 #, python-format
 msgid "OSCamInfo: Entitlements for '%s'"
@@ -13757,6 +13834,9 @@ msgstr "ஆக்டல்"
 
 msgid "Off"
 msgstr "அணை"
+
+msgid "Offline"
+msgstr ""
 
 msgid "Offline decode delay (ms)"
 msgstr "இணைப்பில்லாத டிகோட் நேரந்தவறுகை (எம்.எச்)"
@@ -13829,6 +13909,9 @@ msgstr ""
 
 msgid "Online software update"
 msgstr "நிகழ்நிலை மென்பொருள் புதுப்பிப்பு"
+
+msgid "Online time"
+msgstr ""
 
 msgid "Online update of your %s %s software."
 msgstr "உங்கள் %s %s மென்பொருளின் நிகழ்நிலை புதுப்பிப்பு."
@@ -14505,11 +14588,17 @@ msgstr "இடைநிறுத்தம்"
 msgid "Pause movie at end"
 msgstr "முடிவில் திரைப்படத்தை இடைநிறுத்துங்கள்"
 
+msgid "Pause or resume automatic updates"
+msgstr ""
+
 msgid "Pause playback"
 msgstr "இடைநிறுத்தப்பட்ட பின்னணி"
 
 msgid "Pause/Continue playback"
 msgstr "இடைநிறுத்த/பிளேபேக்கைத் தொடரவும்"
+
+msgid "Paused"
+msgstr ""
 
 msgid "Pausing"
 msgstr "இடைநிறுத்தம்"
@@ -15986,6 +16075,12 @@ msgstr "படிக்க/எழுத"
 msgid "Reader"
 msgstr "வாசகர்"
 
+msgid "Readers"
+msgstr ""
+
+msgid "Readers/Users"
+msgstr ""
+
 msgid "Reading media information timed out."
 msgstr ""
 
@@ -16891,6 +16986,9 @@ msgstr "பிணையம் மறுதொடக்கம் மற்று�
 
 msgid "Restart network with current setup"
 msgstr "தற்போதைய அமைப்போடு பிணையத்தை மறுதொடக்கம் செய்யுங்கள்"
+
+msgid "Restart reader"
+msgstr ""
 
 msgid "Restart test"
 msgstr "சோதனை மறுதொடக்கம்"
@@ -19362,6 +19460,9 @@ msgstr "பணி '%s' நீக்கப்பட்டது."
 msgid "Service '%s' is already defined."
 msgstr "பணி '%s' ஏற்கனவே வரையறுக்கப்பட்டுள்ளது."
 
+msgid "Service ID"
+msgstr ""
+
 msgid "Service ID (SID)"
 msgstr "பணி ஐடி (எச்ஐடி)"
 
@@ -19372,6 +19473,9 @@ msgid "Service Information Actions"
 msgstr "பணி செய்தி நடவடிக்கைகள்"
 
 msgid "Service List Appearance"
+msgstr ""
+
+msgid "Service Options"
 msgstr ""
 
 msgid "Service Scan"
@@ -20334,6 +20438,9 @@ msgstr "செயல்பாட்டின் போது காட்டு"
 msgid "Show encryption information in the InfoBar (when supported by the skin)."
 msgstr "இன்போபாரில் குறியாக்க தகவல்களைக் காட்டு (தோலால் ஆதரிக்கப்படும் போது)."
 
+msgid "Show entitlements"
+msgstr ""
+
 msgid "Show event details"
 msgstr "நிகழ்வு விவரங்களைக் காட்டு"
 
@@ -20484,6 +20591,12 @@ msgstr "இறக்குமதி சேனல்கள் வெற்றி�
 
 msgid "Show notification when import channels was successful"
 msgstr "இறக்குமதி சேனல்கள் வெற்றிகரமாக இருக்கும்போது அறிவிப்பைக் காட்டு"
+
+msgid "Show only lines containing specific text"
+msgstr ""
+
+msgid "Show only lines containing this text (leave empty for all):"
+msgstr ""
 
 msgid "Show or hide empty slots"
 msgstr ""
@@ -22106,6 +22219,9 @@ msgstr "ஆடியோ-, வசன வரிக்கு இடையில் 
 msgid "Switch between file list/play list"
 msgstr "கோப்பு பட்டியல்/பிளே பட்டியலுக்கு இடையில் மாறவும்"
 
+msgid "Switch between readers and users"
+msgstr ""
+
 msgid "Switch config"
 msgstr "கட்டமைப்பு சுவிட்ச்"
 
@@ -22707,6 +22823,9 @@ msgstr ""
 
 msgid "The command to wake from Standby will be sent multiple times."
 msgstr "காத்திருப்பிலிருந்து எழுந்திருக்க கட்டளை பல முறை அனுப்பப்படும்."
+
+msgid "The command was not executed because the WebIF is read-only."
+msgstr ""
 
 msgid "The companion file changed or belongs to a movie again."
 msgstr ""
@@ -24994,6 +25113,9 @@ msgstr "பயனர்பெயர்"
 
 msgid "Username (httpuser)"
 msgstr "பயனர்பெயர் (httpuser)"
+
+msgid "Users"
+msgstr ""
 
 msgid "Using automatic address"
 msgstr "தானியங்கி முகவரியைப் பயன்படுத்துதல்"
