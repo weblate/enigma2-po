@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenATV Enigma2\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-30 14:56+0000\n"
+"POT-Creation-Date: 2027-01-02 21:01+0000\n"
 "PO-Revision-Date: 2027-01-01 20:52+0000\n"
 "Last-Translator: Marián Hikaník <marian-sk@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Slovak <https://hosted.weblate.org/projects/openatv/enigma2-7-0-po/sk/>\n"
@@ -775,6 +775,10 @@ msgstr "'%s' odpojené."
 #, python-format
 msgid "'%s' uses enterprise authentication (802.1X). Networks like this cannot be set up here, they have to be configured manually in wpa_supplicant.conf."
 msgstr "'%s' používa autentifikáciu typu Enterprise (802.1X). Takéto siete nemožno nastavovať tu, musia sa konfigurovať manuálne, v súbore wpa_supplicant.conf."
+
+#, python-format
+msgid "'%s' was not changed."
+msgstr ""
 
 msgid "'Handle Standby from TV' has a higher priority than 'Handle input from TV'."
 msgstr "'Preberať pohotovostný režim z TV' má vyššiu prioritu ako 'Preberať vstup z TV'."
@@ -2054,6 +2058,9 @@ msgstr "Anonymizovať IP adresy klienta"
 msgid "Another swap operation is still running."
 msgstr "Stále prebieha iná operácia swapovania."
 
+msgid "Answered by"
+msgstr ""
+
 msgid "Antarctica"
 msgstr "Antarktída"
 
@@ -3130,6 +3137,9 @@ msgstr "C/T vstup"
 msgid "C/T input switching"
 msgstr "Prepínanie vstupu C/T"
 
+msgid "CAID:ProvID"
+msgstr ""
+
 msgid "CCD-Width"
 msgstr "Šírka CCD"
 
@@ -4110,6 +4120,9 @@ msgstr "Vyčistiť frontu prehrávania"
 
 msgid "Clear search"
 msgstr "Vyčistiť hľadanie"
+
+msgid "Clear the displayed log"
+msgstr ""
 
 msgid "Clear the logs for this timer"
 msgstr "Vyčistiť záznamy pre tento časovač"
@@ -6473,6 +6486,9 @@ msgstr "Vypnúť profily operátora"
 msgid "Disable previews, start them manually, or start after resting on a movie. Automatic previews access movie storage and do not interrupt timeshift or an already playing movie."
 msgstr "Vypnúť náhľady, spúšťať ich manuálne, alebo spustiť po zotrvaní na filme. Automatické náhľady vyvolávajú prístup na úložisko filmov a neprerušia timeshift alebo už prehrávaný film."
 
+msgid "Disable reader"
+msgstr ""
+
 msgid "Disable saved Wi-Fi network"
 msgstr "Vypnúť uloženú sieť Wi-Fi"
 
@@ -6501,6 +6517,12 @@ msgstr "Vypnutý PiP.\n"
 
 msgid "Disabling Chkroot failed!"
 msgstr "Nepodarilo sa deaktivovať Chkroot!"
+
+msgid "Disconnect"
+msgstr ""
+
+msgid "Disconnect this client"
+msgstr ""
 
 msgid "Disconnected"
 msgstr "Odpojené"
@@ -6680,6 +6702,14 @@ msgstr ""
 msgid "Do you really want to delete this timer?"
 msgstr "Naozaj chcete vymazať tento časovač?"
 
+#, python-format
+msgid "Do you really want to disable '%s'?"
+msgstr ""
+
+#, python-format
+msgid "Do you really want to disconnect '%s'?"
+msgstr ""
+
 msgid "Do you really want to exit?"
 msgstr "Naozaj chcete ukončiť?"
 
@@ -6713,6 +6743,10 @@ msgstr "Naozaj chcete odstrániť časovač pre %s?"
 #, python-format
 msgid "Do you really want to restart %s?"
 msgstr "Naozaj chcete reštartovať %s?"
+
+#, python-format
+msgid "Do you really want to restart the reader '%s'?"
+msgstr ""
 
 #, python-format
 msgid ""
@@ -7006,6 +7040,12 @@ msgstr "Informácia ECM"
 #, python-format
 msgid "ECM information for '%s'"
 msgstr "Informácia ECM pre '%s'"
+
+msgid "ECM min / avg / max"
+msgstr ""
+
+msgid "ECM time"
+msgstr ""
 
 msgid "EPG"
 msgstr "EPG"
@@ -7479,8 +7519,17 @@ msgstr "Povoliť kontrolu sieťového prenosu"
 msgid "Enable new GStreamer playback"
 msgstr "Povoliť nové prehrávanie GStreamer"
 
+msgid "Enable or disable readers and users"
+msgstr ""
+
+msgid "Enable or disable the selected entry"
+msgstr ""
+
 msgid "Enable or disable this network mount. Disabling the mount will not delete its definition."
 msgstr "Zapnutie alebo vypnutie tohto sieťového napojenia. Vypnutím napojenia sa nevymaže jeho definícia."
+
+msgid "Enable or disable this reader"
+msgstr ""
 
 msgid "Enable or disable using HDMI-CEC."
 msgstr "Povoliť alebo zakázať pomocou HDMI-CEC."
@@ -7490,6 +7539,9 @@ msgstr "Povoliť tlačidlo Panika"
 
 msgid "Enable preview"
 msgstr "Povoliť náhľad"
+
+msgid "Enable reader"
+msgstr ""
 
 msgid "Enable remote receiver to be tried to tune into services that can't be tuned into locally (e.g. tuner is occupied or service type is unavailable on the local tuner). Specify complete URL including http:// and port number (normally ...:8001), e.g. http://second_receiver:8001."
 msgstr "Povoliť vzdialený prijímač, aby sa pokúsil naladiť stanice, ktoré nie je možné naladiť lokálne (napríklad keď je tuner zaneprázdnený, alebo na lokálnom tuneri nie je dostupný typ stanice/služby). Zadajte celú adresu URL, vrátane prefixu http:// a čísla portu (normálne …:8001), napríklad http://second_receiver:8001."
@@ -10129,6 +10181,9 @@ msgstr "Ikony"
 msgid "Idle Time: "
 msgstr "Čas nečinnosti: "
 
+msgid "Idle time"
+msgstr ""
+
 msgid "Ido"
 msgstr "ido"
 
@@ -10686,6 +10741,9 @@ msgstr "Neplatné umiestnenie!"
 msgid "Invalid original movie location."
 msgstr "Neplatné umiestnenie pôvodného súboru."
 
+msgid "Invalid response."
+msgstr ""
+
 msgid "Invalid swap file size."
 msgstr "Neplatná veľkosť súboru pre swap."
 
@@ -11133,6 +11191,9 @@ msgstr "Posledných 7 dní"
 msgid "Last 90 days"
 msgstr "Posledných 90 dní"
 
+msgid "Last ECM times"
+msgstr ""
+
 msgid "Last config"
 msgstr "Posledná konfigurácia"
 
@@ -11418,6 +11479,9 @@ msgstr "Načítať"
 
 msgid "Load EPG Cache"
 msgstr "Načítať vyrovnávaciu pamäť EPG"
+
+msgid "Load balancer value"
+msgstr ""
 
 msgid "Load play list"
 msgstr "Načítať playlist"
@@ -13357,6 +13421,9 @@ msgstr "Nenašli sa žiadne lokálne image."
 msgid "No log files found so debug logs are unavailable!"
 msgstr "Nenašli sa žiadne súbory denníkov, takže denníky ladenia nie sú k dispozícii!"
 
+msgid "No longer active"
+msgstr ""
+
 msgid "No maintenance candidates found."
 msgstr "Nenašli sa žiadni kandidáti na vykonanie údržby."
 
@@ -13790,8 +13857,14 @@ msgstr "Akcie pre OSCamInfo"
 msgid "OSCamInfo Capability Actions"
 msgstr "Akcie pre schopnosti OSCamInfo"
 
+msgid "OSCamInfo Details Actions"
+msgstr ""
+
 msgid "OSCamInfo Log Actions"
 msgstr "Akcie pre denník OSCamInfo"
+
+msgid "OSCamInfo Readers and Users Actions"
+msgstr ""
 
 #, python-format
 msgid "OSCamInfo: %s Entitlements for '%s'"
@@ -13799,6 +13872,10 @@ msgstr "OSCamInfo: %s oprávnenia pre '%s'"
 
 msgid "OSCamInfo: Capabilities"
 msgstr "OSCamInfo: schopnosti"
+
+#, python-format
+msgid "OSCamInfo: Details for '%s'"
+msgstr ""
 
 #, python-format
 msgid "OSCamInfo: Entitlements for '%s'"
@@ -13854,6 +13931,9 @@ msgstr "Osmičkovo"
 
 msgid "Off"
 msgstr "Vypnuté"
+
+msgid "Offline"
+msgstr ""
 
 msgid "Offline decode delay (ms)"
 msgstr "Oneskorenie offline dekódovania (ms)"
@@ -13926,6 +14006,9 @@ msgstr "Online manuál"
 
 msgid "Online software update"
 msgstr "Online aktualizácia softvéru"
+
+msgid "Online time"
+msgstr ""
 
 msgid "Online update of your %s %s software."
 msgstr "Online aktualizácia softvéru prijímača %s %s."
@@ -14603,11 +14686,17 @@ msgstr "Pozastavenie"
 msgid "Pause movie at end"
 msgstr "Na konci filmu pozastaviť"
 
+msgid "Pause or resume automatic updates"
+msgstr ""
+
 msgid "Pause playback"
 msgstr "Pozastaviť prehrávanie"
 
 msgid "Pause/Continue playback"
 msgstr "Pozastaviť/pokračovať v prehrávaní"
+
+msgid "Paused"
+msgstr ""
 
 msgid "Pausing"
 msgstr "Pozastavenie"
@@ -16090,6 +16179,12 @@ msgstr "Čítanie/zápis"
 msgid "Reader"
 msgstr "Čítačka"
 
+msgid "Readers"
+msgstr ""
+
+msgid "Readers/Users"
+msgstr ""
+
 msgid "Reading media information timed out."
 msgstr "Prekročenie času pri čítaní informácií o médiu."
 
@@ -16998,6 +17093,9 @@ msgstr "Reštart a opätovné pripojenie siete"
 
 msgid "Restart network with current setup"
 msgstr "Reštartovať sieť s aktuálnym nastavením"
+
+msgid "Restart reader"
+msgstr ""
 
 msgid "Restart test"
 msgstr "Reštartovať test"
@@ -19472,6 +19570,9 @@ msgstr "Stanica/služba '%s' bola vymazaná."
 msgid "Service '%s' is already defined."
 msgstr "Stanica/služba '%s' je už definovaná."
 
+msgid "Service ID"
+msgstr "ID stanice"
+
 msgid "Service ID (SID)"
 msgstr "ID služby (SID)"
 
@@ -19483,6 +19584,9 @@ msgstr "Akcie pre servisnú informáciu"
 
 msgid "Service List Appearance"
 msgstr "Vzhľad zoznamu staníc"
+
+msgid "Service Options"
+msgstr ""
 
 msgid "Service Scan"
 msgstr "Vyhľadávanie staníc alebo služieb"
@@ -20447,6 +20551,9 @@ msgstr "Zobrazovať počas prevádzky"
 msgid "Show encryption information in the InfoBar (when supported by the skin)."
 msgstr "Zobraziť informácie o kódovaní v infolište (ak to podporuje vzhľad)."
 
+msgid "Show entitlements"
+msgstr ""
+
 msgid "Show event details"
 msgstr "Zobraziť podrobnosti o udalosti"
 
@@ -20597,6 +20704,12 @@ msgstr "Zobraziť notifikáciu pri neúspešnom importovaní kanálov"
 
 msgid "Show notification when import channels was successful"
 msgstr "Zobraziť notifikáciu po úspešnom importovaní kanálov"
+
+msgid "Show only lines containing specific text"
+msgstr ""
+
+msgid "Show only lines containing this text (leave empty for all):"
+msgstr ""
 
 msgid "Show or hide empty slots"
 msgstr "Zobraziť alebo skryť prázdne sloty"
@@ -22223,6 +22336,9 @@ msgstr "Prepnutie stránky pre zvuk alebo titulky"
 msgid "Switch between file list/play list"
 msgstr "Prepnúť medzi zoznamom súborov/playlistom"
 
+msgid "Switch between readers and users"
+msgstr ""
+
 msgid "Switch config"
 msgstr "Nastavenie prepínania"
 
@@ -22826,6 +22942,9 @@ msgstr ""
 
 msgid "The command to wake from Standby will be sent multiple times."
 msgstr "Príkaz na prebudenie z pohotovostného režimu sa odošle viackrát."
+
+msgid "The command was not executed because the WebIF is read-only."
+msgstr ""
 
 msgid "The companion file changed or belongs to a movie again."
 msgstr "Sprievodný súbor sa zmenil alebo znovu patrí k filmu."
@@ -25119,6 +25238,9 @@ msgstr "Meno používateľa"
 
 msgid "Username (httpuser)"
 msgstr "Meno používateľa (httpuser)"
+
+msgid "Users"
+msgstr ""
 
 msgid "Using automatic address"
 msgstr "Použiť automatickú adresu"
@@ -32117,9 +32239,6 @@ msgstr "®"
 
 #~ msgid "Previous Picture"
 #~ msgstr "Predchádzajúci obrázok"
-
-#~ msgid "Service ID"
-#~ msgstr "ID stanice"
 
 #~ msgid "Service info - ECM Info"
 #~ msgstr "Informácie o stanici – ECM Info"
