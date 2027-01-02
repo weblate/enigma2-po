@@ -20,8 +20,8 @@ msgstr ""
 "Project-Id-Version: OpenATV Enigma2\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-30 14:56+0000\n"
-"PO-Revision-Date: 2026-12-27 06:52+0000\n"
-"Last-Translator: Apachi70 <apachi70@users.noreply.hosted.weblate.org>\n"
+"PO-Revision-Date: 2026-12-31 19:53+0000\n"
+"Last-Translator: mcilo <mcilo@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Turkish <https://hosted.weblate.org/projects/openatv/enigma2-7-0-po/tr/>\n"
 "Language: tr\n"
 "MIME-Version: 1.0\n"
@@ -338,7 +338,7 @@ msgstr "%d dk. kaydedildi"
 #, python-format
 msgid "%d missing file was skipped."
 msgid_plural "%d missing files were skipped."
-msgstr[0] ""
+msgstr[0] "%d eksik dosya atlandı."
 
 #, python-format
 msgid "%d movie"
@@ -1868,7 +1868,7 @@ msgid "Allow %s-bit"
 msgstr "%s-bite izin ver"
 
 msgid "Allow NTLMv1 authentication"
-msgstr ""
+msgstr "NTLMv1 kimlik doğrulamasına izin ver"
 
 msgid "Allow duplicate recordings"
 msgstr "Yinelenen kayıtlara izin ver"
@@ -2879,7 +2879,7 @@ msgid "Blink the power LED while recording"
 msgstr "Kayıt sırasında güç LED'ini yanıp söndür"
 
 msgid "Blinking Display"
-msgstr ""
+msgstr "Yanıp Sönen Ekran"
 
 msgid "Blinking REC"
 msgstr "Yanıp sönen REC"
@@ -3622,7 +3622,7 @@ msgstr "Sinyal bulunamadı..., işlem iptal ediliyor!"
 
 #, python-format
 msgid "Cannot open '%s' as UTF-8 text."
-msgstr ""
+msgstr "'%s', UTF-8 metni olarak açılamıyor."
 
 msgid "Capacity unit range"
 msgstr "Kapasite birimi aralığı"
@@ -6576,10 +6576,10 @@ msgid "Disable Animations"
 msgstr "Animasyonları devre dışı bırak"
 
 msgid "Disable Broadcast EIT for This Provider"
-msgstr ""
+msgstr "Bu Sağlayıcı İçin Yayın EIT'sini Devre Dışı Bırak"
 
 msgid "Disable Broadcast EIT for This Service"
-msgstr ""
+msgstr "Bu Kanal İçin Yayın EIT'sini Devre Dışı Bırak"
 
 msgid "Disable Chkroot"
 msgstr "Chkroot'u devre dışı bırak"
@@ -7488,10 +7488,10 @@ msgid "Enable Bouquet Edit"
 msgstr "Buket Düzenlemeyi Etkinleştir"
 
 msgid "Enable Broadcast EIT for This Provider"
-msgstr ""
+msgstr "Bu Sağlayıcı için Yayın EIT'sini Etkinleştir"
 
 msgid "Enable Broadcast EIT for This Service"
-msgstr ""
+msgstr "Bu kanal için EIT yayınını etkinleştir"
 
 msgid "Enable Chkroot MultiBoot"
 msgstr "Chkroot Çoklu Önyüklemeyi Etkinleştir"
@@ -9226,7 +9226,7 @@ msgid "Flush Cache and Rescan"
 msgstr "Önbelleği Temizle ve Yeniden Tara"
 
 msgid "Folder locked"
-msgstr ""
+msgstr "Klasör kilitli"
 
 msgid "Folder movie counts and sizes updated."
 msgstr "Klasördeki film sayıları ve boyutları güncellendi."
@@ -9238,7 +9238,7 @@ msgid "Folder sorting"
 msgstr "Klasör sıralama"
 
 msgid "Folder unlocked"
-msgstr ""
+msgstr "Klasörün kilidi açıldı"
 
 msgid "Folders"
 msgstr "Klasörler"
@@ -10989,7 +10989,7 @@ msgid "Invalid Help Page"
 msgstr "Geçersiz Yardım Sayfası"
 
 msgid "Invalid JSON response from WebIF. Status information may be out of date."
-msgstr ""
+msgstr "WebIF'ten geçersiz JSON yanıtı alındı. Durum bilgileri güncel olmayabilir."
 
 msgid "Invalid filename."
 msgstr "Geçersiz dosya adı."
@@ -11772,13 +11772,13 @@ msgid "Load play list"
 msgstr "Oynatma listesi yükle"
 
 msgid "Load playlist"
-msgstr ""
+msgstr "Çalma listesini yükle"
 
 msgid "Load tags from the timer and recordings"
 msgstr "Zamanlayıcıdan ve kayıtlardan etiketleri yükle"
 
 msgid "Load the selected playlist or open the selected directory"
-msgstr ""
+msgstr "Seçili çalma listesini yükleyin veya seçili dizini açın"
 
 msgid "Load unlinked user bouquets"
 msgstr "Bağlantısı olmayan kullanıcı buketlerini yükle"
@@ -11870,11 +11870,11 @@ msgid "Location: %s"
 msgstr "Konum: %s"
 
 msgid "Lock or unlock this folder"
-msgstr ""
+msgstr "Bu klasörü kilitleyin veya kilidini açın"
 
 #, python-format
 msgid "Lock the folder '%s' and its subfolders? Movies in it can no longer be deleted, moved, renamed or edited."
-msgstr ""
+msgstr "'%s' klasörü ve alt klasörleri kilitlensin mi? İçindeki filmler artık silinemez, taşınamaz, yeniden adlandırılamaz veya düzenlenemez."
 
 msgid "Lock:"
 msgstr "Kilit:"
@@ -13819,7 +13819,7 @@ msgid "No pictures available"
 msgstr "Resimler mevcut değil"
 
 msgid "No playable entries found in this playlist."
-msgstr ""
+msgstr "Bu oynatma listesinde oynatılabilir öğe bulunamadı."
 
 #
 msgid "No positioner capable frontend found."
@@ -14655,7 +14655,7 @@ msgid "Open the multi service EPG view"
 msgstr "Çoklu kanal EPG görünümünü aç"
 
 msgid "Open the selected bookmark"
-msgstr ""
+msgstr "Seçili yer imini aç"
 
 msgid "Open the single service EPG view"
 msgstr "Tekli kanal EPG görünümünü aç"
@@ -15317,7 +15317,7 @@ msgid "Play all audio files in the directory"
 msgstr "Klasördeki tüm ses dosyalarını oynat"
 
 msgid "Play all in random order"
-msgstr ""
+msgstr "Hepsini rastgele sırada oynat"
 
 msgid "Play audio in background"
 msgstr "Sesi arka planda çal"
@@ -15441,7 +15441,7 @@ msgid "Playlist saved"
 msgstr "Çalma listesi kaydedildi"
 
 msgid "Playlists"
-msgstr ""
+msgstr "Çalma listeleri"
 
 msgid "Playpause"
 msgstr "Oynatma durdur"
@@ -19645,7 +19645,7 @@ msgid "Select the number of times to retry a task if an error occurs when runnin
 msgstr "Görev çalıştırılırken bir hata oluşması durumunda görevin kaç kez yeniden deneneceğini seçin."
 
 msgid "Select the playlist to load."
-msgstr ""
+msgstr "Yüklenecek çalma listesini seçin."
 
 msgid "Select the preferred service information to display, in addition to the service number, for the service selection pop up screen."
 msgstr "Kanal seçimi açılır ekranında kanal numarasına ek olarak görüntülenmesini istediğiniz tercih edilen kanal bilgilerini seçin."
@@ -23952,7 +23952,7 @@ msgid "There are no items currently available for this screen."
 msgstr "Şu anda bu ekran için hiçbir öğe mevcut değil."
 
 msgid "There are no movies to play in this list."
-msgstr ""
+msgstr "Bu listede oynatılacak film bulunmuyor."
 
 msgid "There are no repositories defined so commit logs are unavailable!"
 msgstr "Tanımlanmış hiçbir depo bulunmadığından, taahhüt günlükleri mevcut değil!"
@@ -24034,7 +24034,7 @@ msgid "This field allows you to search an additional symbol rate up to %s."
 msgstr "Bu alan %s değerine kadar ek bir sembol oranı aramanıza izin verir."
 
 msgid "This folder is locked by a parent folder."
-msgstr ""
+msgstr "Bu klasör, üst klasör tarafından kilitlenmiştir."
 
 msgid "This function is not available as processing of large files may take too long to run on this hardware."
 msgstr "Büyük dosyaların işlenmesi bu donanımda çok uzun sürebileceğinden bu işlev kullanılamaz."
@@ -25384,7 +25384,7 @@ msgstr "Sınırsız"
 
 #, python-format
 msgid "Unlock the folder '%s'?"
-msgstr ""
+msgstr "'%s' klasörünün kilidi açılsın mı?"
 
 msgid "Unmark As Dedicated 3D Service"
 msgstr "3D Kanalı Olarak İşaretlemeyi Kaldır"
@@ -25751,7 +25751,7 @@ msgid "Use official channel numbering"
 msgstr "Yetkili kanal numaralandırmasını kullanın"
 
 msgid "Use one connection for IPTV playback and recording"
-msgstr ""
+msgstr "IPTV oynatma ve kayıt için tek bir bağlantı kullanın"
 
 msgid "Use only DNSSEC servers"
 msgstr "Yalnızca DNSSEC sunucularını kullanın"
@@ -26686,7 +26686,7 @@ msgid "When enabled, action map data will be added to the debug log file."
 msgstr "Hata ayıklama günlük dosyasına eylem haritası / uzaktan kumanda eşleme verileri eklemek için bu seçeneği etkinleştirin."
 
 msgid "When enabled, allow Samba logins from old devices or Windows systems that still use NTLMv1. Not recommended: NTLMv1 is insecure and can expose your receiver and network to attackers. Only enable this as a last resort if login fails with the correct password."
-msgstr ""
+msgstr "Etkinleştirildiğinde, NTLMv1 kullanan eski cihazlardan veya Windows sistemlerinden Samba oturum açma işlemlerine izin verir. Önerilmez: NTLMv1 güvenli değildir; alıcınızı ve ağınızı saldırganlara karşı savunmasız bırakabilir. Bu seçeneği yalnızca, doğru parolayı kullanmanıza rağmen oturum açma işlemi başarısız oluyorsa, son çare olarak etkinleştirin."
 
 msgid "When enabled, allow Samba network access without a password."
 msgstr "Bu özellik etkinleştirildiğinde, Samba ağ erişimine parola olmadan izin verin."
@@ -26812,7 +26812,7 @@ msgid "When enabled, opkg package manager output data will be added to the debug
 msgstr "Hata ayıklama günlük dosyasına opkg çıktı verileri eklemek için bu seçeneği etkinleştirin."
 
 msgid "When enabled, playback and recording of the same IPTV stream (service type 1) share one connection to the provider. Use this when your provider allows only one connection at a time."
-msgstr ""
+msgstr "Etkinleştirildiğinde, aynı IPTV akışının (hizmet türü 1) oynatılması ve kaydedilmesi, sağlayıcıyla tek bir bağlantıyı paylaşır. Sağlayıcınız aynı anda yalnızca bir bağlantıya izin verdiğinde bunu kullanın."
 
 msgid "When enabled, pressing '0' will zap you to the selected panic channel and delete your zap-history."
 msgstr "Etkinleştirildiğinde, '0'a basmak sizi seçilen panik kanalına yönlendirecek ve kanal değiştirme geçmişinizi silecektir."

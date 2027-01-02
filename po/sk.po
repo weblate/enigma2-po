@@ -7,14 +7,14 @@
 # Marian Turba <puki247@gmail.com>, 2024, 2026.
 # Marcel <inigo0@centrum.sk>, 2024.
 # Warder <ciksa@seznam.cz>, 2025.
-# Marián Hikaník <marian-sk@users.noreply.hosted.weblate.org>, 2026.
+# Marián Hikaník <marian-sk@users.noreply.hosted.weblate.org>, 2026, 2027.
 # Atec <atec@users.noreply.hosted.weblate.org>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: OpenATV Enigma2\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-30 14:56+0000\n"
-"PO-Revision-Date: 2026-12-29 10:30+0000\n"
+"PO-Revision-Date: 2027-01-01 20:52+0000\n"
 "Last-Translator: Marián Hikaník <marian-sk@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Slovak <https://hosted.weblate.org/projects/openatv/enigma2-7-0-po/sk/>\n"
 "Language: sk\n"
@@ -358,9 +358,9 @@ msgstr "Počet nahratých minút: %d"
 #, python-format
 msgid "%d missing file was skipped."
 msgid_plural "%d missing files were skipped."
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%d chýbajúci súbor bol preskočený."
+msgstr[1] "%d chýbajúce súbory boli preskočené."
+msgstr[2] "%d chýbajúcich súborov bolo preskočených."
 
 #, python-format
 msgid "%d movie"
@@ -1862,7 +1862,7 @@ msgid "Allow %s-bit"
 msgstr "Povoliť %s-bitov"
 
 msgid "Allow NTLMv1 authentication"
-msgstr ""
+msgstr "Povoliť autentifikáciu NTLMv1"
 
 msgid "Allow duplicate recordings"
 msgstr "Povoliť duplicitné nahrávky"
@@ -3558,7 +3558,7 @@ msgstr "Nenašiel sa žiadny signál..., prerušuje sa!"
 
 #, python-format
 msgid "Cannot open '%s' as UTF-8 text."
-msgstr ""
+msgstr "'%s' nemožno otvoriť ako text v UTF-8."
 
 msgid "Capacity unit range"
 msgstr "Rozsah jednotiek kapacity"
@@ -10675,7 +10675,7 @@ msgid "Invalid Help Page"
 msgstr "Neplatná strana pomocníka"
 
 msgid "Invalid JSON response from WebIF. Status information may be out of date."
-msgstr ""
+msgstr "Neplatná odozva JSON z WebIF. Informácia o stave môže byť neaktuálna."
 
 msgid "Invalid filename."
 msgstr "Neplatný názov súboru."
@@ -11429,7 +11429,7 @@ msgid "Load tags from the timer and recordings"
 msgstr "Načítať tagy z časovača a nahrávok"
 
 msgid "Load the selected playlist or open the selected directory"
-msgstr ""
+msgstr "Načítať vybraný playlist alebo otvoriť vybraný priečinok"
 
 msgid "Load unlinked user bouquets"
 msgstr "Načítať neprepojené používateľské prehľady"
@@ -14195,7 +14195,7 @@ msgid "Open the multi service EPG view"
 msgstr "Otvoriť zobrazenie EPG pre viac staníc"
 
 msgid "Open the selected bookmark"
-msgstr ""
+msgstr "Otvoriť vybranú záložku"
 
 msgid "Open the single service EPG view"
 msgstr "Otvoriť zobrazenie EPG pre jednu stanicu"
@@ -14966,7 +14966,7 @@ msgid "Playlist saved"
 msgstr "Playlist uložený"
 
 msgid "Playlists"
-msgstr ""
+msgstr "Playlisty"
 
 msgid "Playpause"
 msgstr "Prehrať/pozastaviť"
@@ -19019,7 +19019,7 @@ msgid "Select the number of times to retry a task if an error occurs when runnin
 msgstr "Vyberte počet pokusov o zopakovanie úlohy v prípade, že počas jej vykonávania dôjde k chybe."
 
 msgid "Select the playlist to load."
-msgstr ""
+msgstr "Vyberte playlist na načítanie."
 
 msgid "Select the preferred service information to display, in addition to the service number, for the service selection pop up screen."
 msgstr "Vyberte preferovanú informáciu o stanici/službe, ktorá sa zobrazí okrem jej čísla, na vyskakovacej obrazovke pre výber stanice/služby."
@@ -25838,7 +25838,7 @@ msgid "When enabled, action map data will be added to the debug log file."
 msgstr "Aktiváciou tejto možnosti pridáte údaje mapy akcií do súboru denníka ladenia."
 
 msgid "When enabled, allow Samba logins from old devices or Windows systems that still use NTLMv1. Not recommended: NTLMv1 is insecure and can expose your receiver and network to attackers. Only enable this as a last resort if login fails with the correct password."
-msgstr ""
+msgstr "Ak je aktivované, povoliť prihlásenia Samba zo starších zariadení alebo systémov Windows, ktoré stále používajú NTLMv1. Neodporúča sa: NTLMv1 nie je bezpečné a môže váš prijímač a sieť vystaviť útočníkom. Zapínajte iba ako poslednú možnosť, ak zlyhá prihlásenie so správnym heslom."
 
 msgid "When enabled, allow Samba network access without a password."
 msgstr "Ak je povolené, povoliť sieťový prístup Samba aj bez hesla."

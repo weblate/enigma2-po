@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: OpenATV Enigma2\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-30 14:56+0000\n"
-"PO-Revision-Date: 2026-12-29 09:08+0000\n"
+"PO-Revision-Date: 2026-12-31 19:53+0000\n"
 "Last-Translator: Milan Koljanin <milan58@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Serbian <https://hosted.weblate.org/projects/openatv/enigma2-7-0-po/sr/>\n"
 "Language: sr\n"
@@ -354,9 +354,9 @@ msgstr "%d min snimljeno"
 #, python-format
 msgid "%d missing file was skipped."
 msgid_plural "%d missing files were skipped."
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%d preskočena je nedostajuća datoteka."
+msgstr[1] "%d preskočeno je nedostajućih datoteka."
+msgstr[2] "%d preskočeno je nedostajućih datoteka."
 
 #, python-format
 msgid "%d movie"
@@ -1858,7 +1858,7 @@ msgid "Allow %s-bit"
 msgstr "Dozvoli %s-bit"
 
 msgid "Allow NTLMv1 authentication"
-msgstr ""
+msgstr "Dozvoli NTLMv1 autentifikaciju"
 
 msgid "Allow duplicate recordings"
 msgstr "Dozvoli duplikate snimanja"
@@ -3554,7 +3554,7 @@ msgstr "Nije pronađen signal ..., prekidam!"
 
 #, python-format
 msgid "Cannot open '%s' as UTF-8 text."
-msgstr ""
+msgstr "Ne mogu da otvorim '%s' kao UTF-8 tekst."
 
 msgid "Capacity unit range"
 msgstr "Opseg jedinica kapaciteta"
@@ -10671,7 +10671,7 @@ msgid "Invalid Help Page"
 msgstr "Nevažeća stranica pomoći"
 
 msgid "Invalid JSON response from WebIF. Status information may be out of date."
-msgstr ""
+msgstr "Nevažeći JSON odgovor sa WebIF-a. Informacije o statusu možda nisu ažurne."
 
 msgid "Invalid filename."
 msgstr "Neispravno ime datoteke."
@@ -11425,7 +11425,7 @@ msgid "Load tags from the timer and recordings"
 msgstr "Učitavanje oznake iz tajmera i snimaka"
 
 msgid "Load the selected playlist or open the selected directory"
-msgstr ""
+msgstr "Učitaj odabranu plejlistu ili otvori odabrani direktorijum"
 
 msgid "Load unlinked user bouquets"
 msgstr "Učitavanje neizabranih korisničkih buketa"
@@ -14191,7 +14191,7 @@ msgid "Open the multi service EPG view"
 msgstr "Otvori EPG prikaz za više kanala"
 
 msgid "Open the selected bookmark"
-msgstr ""
+msgstr "Otvori izabrani obeleživač"
 
 msgid "Open the single service EPG view"
 msgstr "Otvori EPG prikaz za jedan kanal"
@@ -14962,7 +14962,7 @@ msgid "Playlist saved"
 msgstr "Plejliste sačuvane"
 
 msgid "Playlists"
-msgstr ""
+msgstr "Plej lista"
 
 msgid "Playpause"
 msgstr "Pauziranje reprodukcije"
@@ -19015,7 +19015,7 @@ msgid "Select the number of times to retry a task if an error occurs when runnin
 msgstr "Odaberite broj puta koliko će se zadatak ponoviti ako dođe do greške prilikom njegovog izvršavanja."
 
 msgid "Select the playlist to load."
-msgstr ""
+msgstr "Izaberi plejlistu za učitavanje."
 
 msgid "Select the preferred service information to display, in addition to the service number, for the service selection pop up screen."
 msgstr "Izaberite informacije o usluzi koje želite da prikažete, osim broja usluge, za iskačući ekran izbora usluge."
@@ -25834,7 +25834,7 @@ msgid "When enabled, action map data will be added to the debug log file."
 msgstr "Omogući ovu opciju da bi se podaci o mapiranju akcija / daljinskog upravljača dodali u fajl dnevnika za otklanjanje grešaka."
 
 msgid "When enabled, allow Samba logins from old devices or Windows systems that still use NTLMv1. Not recommended: NTLMv1 is insecure and can expose your receiver and network to attackers. Only enable this as a last resort if login fails with the correct password."
-msgstr ""
+msgstr "Kada je omogućeno, dozvoli Samba prijave sa starih uređaja ili Windows sistema koji još koriste NTLMv1. Nije preporučeno: NTLMv1 nije siguran i može izložiti tvoj prijemnik i mrežu napadačima. Omogući ovo samo kao poslednju opciju ako prijava ne uspe sa ispravnom lozinkom."
 
 msgid "When enabled, allow Samba network access without a password."
 msgstr "Kada je omogućeno, dozvoli pristup Samba mreži bez lozinke."

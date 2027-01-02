@@ -1,11 +1,11 @@
 # tomppaa <tomzza89@gmail.com>, 2023.
-# tomppaa <tomzza@users.noreply.hosted.weblate.org>, 2023, 2024, 2025, 2026.
+# tomppaa <tomzza@users.noreply.hosted.weblate.org>, 2023, 2024, 2025, 2026, 2027.
 msgid ""
 msgstr ""
 "Project-Id-Version: OpenATV Enigma2\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-30 14:56+0000\n"
-"PO-Revision-Date: 2026-12-30 14:49+0000\n"
+"PO-Revision-Date: 2027-01-01 20:52+0000\n"
 "Last-Translator: tomppaa <tomzza@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Finnish <https://hosted.weblate.org/projects/openatv/enigma2-7-0-po/fi/>\n"
 "Language: fi\n"
@@ -331,8 +331,8 @@ msgstr "%d min tallennettu"
 #, python-format
 msgid "%d missing file was skipped."
 msgid_plural "%d missing files were skipped."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d puuttuva tiedosto on ohitettu."
+msgstr[1] "%d puuttuvat tiedostot on ohitettu."
 
 #, python-format
 msgid "%d movie"
@@ -1825,7 +1825,7 @@ msgid "Allow %s-bit"
 msgstr "Salli %s-bittinen"
 
 msgid "Allow NTLMv1 authentication"
-msgstr ""
+msgstr "Salli NTLMv1 todentaminen"
 
 msgid "Allow duplicate recordings"
 msgstr "Salli päällekkäiset tallennukset"
@@ -3521,7 +3521,7 @@ msgstr "Signaalia ei löydy... keskeytetään!"
 
 #, python-format
 msgid "Cannot open '%s' as UTF-8 text."
-msgstr ""
+msgstr "Ei voi avata '%s' UTF-8 tekstiä."
 
 msgid "Capacity unit range"
 msgstr "Kapasiteettiyksikköjen alue"
@@ -10634,7 +10634,7 @@ msgid "Invalid Help Page"
 msgstr "Virheellinen ohjesivu"
 
 msgid "Invalid JSON response from WebIF. Status information may be out of date."
-msgstr ""
+msgstr "Virheellinen JSON vastaus WebIF:ltä. Tilatiedot voivat olla vanhentuneita."
 
 msgid "Invalid filename."
 msgstr "Virheellinen tiedostonimi."
@@ -11387,7 +11387,7 @@ msgid "Load tags from the timer and recordings"
 msgstr "Lataa tunnisteita ajastimesta ja tallenteista"
 
 msgid "Load the selected playlist or open the selected directory"
-msgstr ""
+msgstr "Lataa valittu toistolista tai avaa valittu hakemisto"
 
 msgid "Load unlinked user bouquets"
 msgstr "Lataa linkittämättömät suosikkilistat"
@@ -14158,7 +14158,7 @@ msgid "Open the multi service EPG view"
 msgstr "Avaa EPG:n monikanava näkymä"
 
 msgid "Open the selected bookmark"
-msgstr ""
+msgstr "Avaa valittu kirjanmerkki"
 
 msgid "Open the single service EPG view"
 msgstr "Avaa yhden kanavan EPG näkymä"
@@ -14925,7 +14925,7 @@ msgid "Playlist saved"
 msgstr "Toistolista tallennettu"
 
 msgid "Playlists"
-msgstr ""
+msgstr "Toistolista"
 
 msgid "Playpause"
 msgstr "Tauko"
@@ -15999,7 +15999,7 @@ msgid "Raise the CPU frequency quickly on load and lower it when the CPU is idle
 msgstr "Nosta suorittimen taajuutta nopeasti kuormituksen aikana ja laske sitä, kun suoritin on joutilaana."
 
 msgid "Raise the CPU frequency to the maximum on load and lower it gradually when the CPU is idle."
-msgstr ""
+msgstr "Nosta suorittimen taajuus enimmäisarvoon kuormituksen aikana ja laske sitä asteittain, kun suoritin on idlaa."
 
 msgid "Random"
 msgstr "Satunnainen"
@@ -16008,7 +16008,7 @@ msgid "Random Password"
 msgstr "Satunnainen salasana"
 
 msgid "Rating"
-msgstr ""
+msgstr "Arvosana"
 
 #, python-format
 msgid "Rating defined by broadcaster - %d"
@@ -16020,7 +16020,7 @@ msgstr "Ikärajaa ei määritelty"
 #. TRANSLATORS: %s is the rating from the movie database, for example 7.5.
 #, python-format
 msgid "Rating: %s"
-msgstr ""
+msgstr "Arvostelu: %s"
 
 msgid "Re-enter new PIN"
 msgstr "Toista uusi PIN kooditun"
@@ -16035,7 +16035,7 @@ msgid "Read block size"
 msgstr "Lukulohkon koko"
 
 msgid "Read movie folders"
-msgstr ""
+msgstr "Lue elokuva kansiot"
 
 msgid "Read-Only"
 msgstr "Vain luku tila"
@@ -16047,10 +16047,10 @@ msgid "Reader"
 msgstr "Lukija"
 
 msgid "Reading media information timed out."
-msgstr ""
+msgstr "Mediatietojen lukeminen aikakatkaistiin."
 
 msgid "Reading media information..."
-msgstr ""
+msgstr "Luetaan mediatietoja..."
 
 msgid "Ready"
 msgstr "Valmis"
@@ -16146,7 +16146,7 @@ msgid "Receiver information for %s %s"
 msgstr "Vastaanottimen tiedot %s %s"
 
 msgid "Receiver lock"
-msgstr ""
+msgstr "Vastaanottimen lukitus"
 
 msgid "Receiver name"
 msgstr "Vastaanottimen malli"
@@ -16158,19 +16158,19 @@ msgid "Reception Settings"
 msgstr "Virittimen asetukset"
 
 msgid "Reception source"
-msgstr ""
+msgstr "Signaali lähde"
 
 msgid "Reception sources to scan"
-msgstr ""
+msgstr "Haettavat lähteet"
 
 msgid "Recognize Blu-ray folders"
-msgstr ""
+msgstr "Tunnista Blu-ray kansiot"
 
 msgid "Recognize DVD folders"
-msgstr ""
+msgstr "Tunnista DVD kansiot"
 
 msgid "Recognize movie folders"
-msgstr ""
+msgstr "Tunnista elokuvan kansiot"
 
 msgid "Record"
 msgstr "Tallenna"
@@ -16206,7 +16206,7 @@ msgid "Recordable media toolbox"
 msgstr "Tallennettavan median työkalupakki"
 
 msgid "Recorded"
-msgstr ""
+msgstr "Tallennettu"
 
 msgid "Recording"
 msgstr "Tallentaa"
@@ -16240,6 +16240,8 @@ msgid ""
 "Recording failed because the channel's programme information could not be received.\n"
 "%s"
 msgstr ""
+"Tallennus epäonnistui, koska kanavan ohjelmatietoja ei voitu vastaanottaa.\n"
+"%s"
 
 msgid "Recording finished"
 msgstr "Tallennus päättyi"
@@ -16263,13 +16265,13 @@ msgid "Recording stopped"
 msgstr "Tallennus keskeytetty"
 
 msgid "Recording title"
-msgstr ""
+msgstr "Tallenteen nimi"
 
 msgid "Recording title and separator"
-msgstr ""
+msgstr "Tallenteen nimi ja erotin"
 
 msgid "Recording title separator"
-msgstr ""
+msgstr "Tallenteen otsikko"
 
 msgid "Recording tuning failed"
 msgstr "Virittimen asettaminen tallennusta varten epäonnistui"
@@ -16352,10 +16354,10 @@ msgid "Refresh every"
 msgstr "Päivitä joka (tunti)"
 
 msgid "Refresh list of RTL-SDR USB tuners"
-msgstr ""
+msgstr "Päivitä RTL-SDR USB virittimien lista"
 
 msgid "Refresh movie folder"
-msgstr ""
+msgstr "Päivitä elokuva kansio"
 
 msgid "Refresh rate"
 msgstr "Virkistystaajuus"
@@ -16373,7 +16375,7 @@ msgid "Refresh the update-able package list"
 msgstr "Päivitä päivitettävien pakettien lista"
 
 msgid "Refresh, add an existing swap file or change autostart"
-msgstr ""
+msgstr "Päivitä, lisää olemassa oleva swap tiedosto tai muuta automaattista käynnistystä"
 
 msgid "Regard Deep Standby as Standby"
 msgstr "Käytä virransäästötilaa valmiustilana"
@@ -16388,16 +16390,16 @@ msgid "Relative"
 msgstr "Suhteellinen"
 
 msgid "Relative date"
-msgstr ""
+msgstr "Suhteellinen päivämäärä"
 
 msgid "Release Notes"
 msgstr "Julkaisutiedot"
 
 msgid "Release date"
-msgstr ""
+msgstr "Julkaisupäivä"
 
 msgid "Release year"
-msgstr ""
+msgstr "Julkaisuvuosi"
 
 msgid "Relevant PIDs Routing"
 msgstr "Asiaankuuluvien PID Reititys"
@@ -16409,10 +16411,10 @@ msgid "Religious"
 msgstr "Uskonnollinen"
 
 msgid "Religious Music"
-msgstr ""
+msgstr "Uskonnollinen musiikki"
 
 msgid "Religious Talk"
-msgstr ""
+msgstr "Hengellinen puheohjelma"
 
 msgid "Reload Bookmarks"
 msgstr "Lataa kirjanmerkit uudelleen"
@@ -16433,7 +16435,7 @@ msgid "Reload the skin without restarting the GUI when switching skins."
 msgstr "Lataa teemaa uudelleen käynnistämättä käyttöliittymää uudelleen, kun vaihdat teemaa."
 
 msgid "Reload view"
-msgstr ""
+msgstr "Päivitä näkymä"
 
 msgid "Reloading EPG Cache..."
 msgstr "Päivitetään EPG:n välimuisti..."
@@ -16466,7 +16468,7 @@ msgid "Remember last service in PiP"
 msgstr "Muista viimeisin PiP-tilan kanava"
 
 msgid "Remember play queue"
-msgstr ""
+msgstr "Muista toistojono"
 
 msgid "Remember service PIN"
 msgstr "Muista kanavan PIN koodi"
@@ -16593,7 +16595,7 @@ msgid "Remove all user interface data"
 msgstr "Poista kaikki käyttöliittymän tiedot"
 
 msgid "Remove chapter markers"
-msgstr ""
+msgstr "Poista kappale merkit"
 
 msgid "Remove completed timers after"
 msgstr "Poista tallennetut ajastukset päivän jälkeen"
@@ -16605,19 +16607,19 @@ msgid "Remove currently selected title"
 msgstr "Poista valittu otsikko"
 
 msgid "Remove from queue"
-msgstr ""
+msgstr "Poista jonosta"
 
 msgid "Remove highlighted directory from bookmarks"
 msgstr "Poista valittu kansio kirjanmerkeistä"
 
 msgid "Remove orphaned movie companion files"
-msgstr ""
+msgstr "Poista yksittäiset elokuvien oheistiedostot"
 
 msgid "Remove previously stored services from scanned DAB+ multiplexes. Disable this option to retain services when a multiplex is temporarily unavailable."
-msgstr ""
+msgstr "Poista aiemmin tallennetut kanavat haetuista DAB+ multipleksseistä. Poista asetus käytöstä säilyttääksesi kanavat, kun multipleksi on tilapäisesti poissa käytöstä."
 
 msgid "Remove selected movies from collection"
-msgstr ""
+msgstr "Poista valitut elokuvat kokoelmasta"
 
 msgid "Remove service from AutoCam"
 msgstr "Poista kanava CI+"
@@ -16656,10 +16658,10 @@ msgid "Removing partition table"
 msgstr "Poistetaan levyosioita"
 
 msgid "Removing the bouquet failed!"
-msgstr ""
+msgstr "Kanavalistaan poistaminen epäonnistui!"
 
 msgid "Removing the bouquet files failed!"
-msgstr ""
+msgstr "Suosikkilista tiedostojen poistaminen epäonnistui!"
 
 msgid "Rename"
 msgstr "Uudelleennimeä"
@@ -16667,8 +16669,8 @@ msgstr "Uudelleennimeä"
 #, python-format
 msgid "Rename %d movie with its companion files?"
 msgid_plural "Rename %d movies with their companion files?"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Nimetäänkö %d elokuva ja sen oheistiedostot uudelleen?"
+msgstr[1] "Nimetäänkö %d elokuvat ja niiden oheistiedostot uudelleen?"
 
 msgid "Rename Directory"
 msgstr "Nimeä hakemisto uudelleen"
@@ -16680,7 +16682,7 @@ msgid "Rename all related files"
 msgstr "Nimeä kaikki asiaan liittyvät tiedostot uudelleen"
 
 msgid "Rename collection"
-msgstr ""
+msgstr "Nimeä kokoelma uudelleen"
 
 msgid "Rename directory/file"
 msgstr "Nimeä hakemisto/tiedosto uudelleen"
@@ -16689,10 +16691,10 @@ msgid "Rename failed!"
 msgstr "Uudelleennimeäminen epäonnistui!"
 
 msgid "Rename folder"
-msgstr ""
+msgstr "Uudelleen nimeä kansio"
 
 msgid "Rename movie file and companion files"
-msgstr ""
+msgstr "Nimeä elokuva tiedosto ja oheistiedostot uudelleen"
 
 msgid "Rename name and description for new events"
 msgstr "Muokkaa nimi ja kuvaus uusille tallenteille"
@@ -16727,7 +16729,7 @@ msgid "Renovation"
 msgstr "Peruskorjaus"
 
 msgid "Reopen tuner when changing delivery system"
-msgstr ""
+msgstr "Avaa viritin uudelleen lähetysjärjestelmää vaihdettaessa"
 
 msgid "Repeat"
 msgstr "Toistokerrat"
@@ -16771,68 +16773,68 @@ msgstr ""
 "(HUOMAUTUS: 'Peruuta' ei voi kumota tätä!)"
 
 msgid "Replace the static radio background with pictures transmitted by the current DAB+ station."
-msgstr ""
+msgstr "Korvaa staattinen radio tausta nykyisen DAB+ aseman lähettämillä kuvilla."
 
 #, python-format
 msgid "Repository: %s"
-msgstr ""
+msgstr "Ohjelmalähde: %s"
 
 msgid "Require a PIN code before resetting the receiver configuration."
-msgstr ""
+msgstr "Vaadi PIN-koodi ennen asetusten nollaamista."
 
 msgid "Require a PIN code to access protected storage management, swap and flash expansion screens."
-msgstr ""
+msgstr "Vaadi PIN-koodi suojattujen tallennustilan hallinnan, swapin ja ohjelmisto päivitys näytön avaamiseksi."
 
 msgid "Require a PIN code to access software updates."
-msgstr ""
+msgstr "Vaadi PIN-koodi ohjelmistopäivityksiin tekemiseksi."
 
 msgid "Require a PIN code to access the selected menus and system functions, including their protected shortcuts."
-msgstr ""
+msgstr "Vaadi PIN-koodi valikoiden ja järjestelmä toimintojen käyttämiseksi, mukaan lukien niiden pikanäppäimet komennot."
 
 msgid "Require a PIN code to flash images or restore backups."
-msgstr ""
+msgstr "Vaadi PIN-koodi ohjelmiston asentamiseksi tai varmuuskopioiden palautukseen."
 
 msgid "Require a PIN code to install or remove packages, including IPK files found on removable media."
-msgstr ""
+msgstr "Vaatii PIN-koodin lisäosin asennukseen tai poistamiseen, mukaan lukien IPK-tiedostot, jotka löytyvät irrotettavasta mediasta."
 
 msgid "Require a PIN code to manage MultiBoot images and slots."
-msgstr ""
+msgstr "Vaadi PIN-koodi MultiBoot ja paikkojen hallintaan."
 
 msgid "Require a PIN code to open protected context menus."
-msgstr ""
+msgstr "Vaadi PIN-koodi suojattujen konteksti valikoiden avaamiseen."
 
 msgid "Require a PIN code to open settings and protected system configuration screens."
-msgstr ""
+msgstr "Tarvitset PIN-koodin avataksesi asetukset ja suojatut järjestelmän määritys ruudut."
 
 msgid "Require a PIN code to open the Quickmenu."
-msgstr ""
+msgstr "Vaadi PIN-koodi pikavalikon avaamiseen."
 
 msgid "Require a PIN code to open the extensions menu."
-msgstr ""
+msgstr "Vaadi PIN-koodi laajennusvalikon avaamiseen."
 
 msgid "Require a PIN code to open the movie list."
-msgstr ""
+msgstr "Vaadi PIN-koodi tallennukset avaamiseen."
 
 msgid "Require a PIN code to open the plugin browser and launch plugins through protected entry points."
-msgstr ""
+msgstr "Vaadi PIN-koodi selaimen avaamiseen ja lisäosien käynnistämiseen suojattujen käynnistyskohtien kautta."
 
 msgid "Require a PIN code to open the script runner."
-msgstr ""
+msgstr "Vaadi PIN-koodi scriptien suorittamiseksi."
 
 msgid "Require a PIN code to open the standby and shutdown menu."
-msgstr ""
+msgstr "Vaatii PIN-koodin valmius- ja sulkemisvalikon avaamiseksi."
 
 msgid "Require a PIN code to open the timer menu."
-msgstr ""
+msgstr "Vaadi PIN-koodin avaamaan ajastimet valikon."
 
 msgid "Require a PIN code to watch protected services or programmes covered by the selected age limit."
-msgstr ""
+msgstr "Vaadi PIN-koodi suojattujen kanavien tai valitun ikärajan ohjelmien katseluun."
 
 msgid "Require authentication for http streams"
 msgstr "Vaadi hyväksyntä http palveluille"
 
 msgid "Require the service PIN for programmes at or above this age, using the age information supplied by the broadcaster."
-msgstr ""
+msgstr "Vaadi PIN-koodi tämän kanavan ikärajan tai sitä korkeamman ikärajan ohjelmille lähetys antamien ikätietojen perusteella."
 
 msgid "Required medium type:"
 msgstr "Tarvittava tallennusmedia:"
@@ -16963,7 +16965,7 @@ msgid "Restarting adapter..."
 msgstr "Käynnistetään verkkosovitinta uudelleen..."
 
 msgid "Restarting network..."
-msgstr ""
+msgstr "Käynnistetään verkkoa uudelleen..."
 
 msgid "Restarting..."
 msgstr "Uudelleenkäynnistys..."
@@ -16987,7 +16989,7 @@ msgid "Restore backups"
 msgstr "Palauta varmuuskopiot"
 
 msgid "Restore previous playback position"
-msgstr ""
+msgstr "Palauta aiempi toistokohta"
 
 msgid "Restore settings from a backup"
 msgstr "Palauta asetukset varmuuskopiosta"
@@ -16999,7 +17001,7 @@ msgid "Restore the highlighted slot"
 msgstr "Palauta korostettu image paikka"
 
 msgid "Restore to original location"
-msgstr ""
+msgstr "Palauta alkuperäiseen sijaintiin"
 
 msgid "Restore your %s %s settings."
 msgstr "Palauta %s %s:n asetukset."
@@ -17008,7 +17010,7 @@ msgid "Restore your backups by date."
 msgstr "Palauta asetukset varmuuskopio päivän mukaan."
 
 msgid "Restore your previous settings?"
-msgstr ""
+msgstr "Palautetaanko aiemmat asetukset?"
 
 msgid "Restore your settings back from a backup. After restore the receiver will restart to activated the new settings."
 msgstr "Palauta asetukset takaisin varmuuskopiosta. Käynnistä vastaanotin uudelleen aktivoidaksesi uudet asetukset"
@@ -17054,7 +17056,7 @@ msgid "Retrieving boot slot information..."
 msgstr "Käynnistyspaikan tietojen hakeminen..."
 
 msgid "Retrieving geolocation information..."
-msgstr ""
+msgstr "Haetaan sijainti tietoja..."
 
 msgid "Retrieving image list, please wait..."
 msgstr "Haetaan ohjelmisto listaa - odota hetki..."
@@ -17075,13 +17077,13 @@ msgid "Return to movie list"
 msgstr "Palaa tallenneluetteloon"
 
 msgid "Return to previous channel"
-msgstr ""
+msgstr "Palaa edelliselle kanavalle"
 
 msgid "Return to previous service"
 msgstr "Palaa TV-kanavalle"
 
 msgid "Reuse recently read folders for this duration. The cache is limited to 32 folders and 10000 entries. Refresh from the context menu to see external changes immediately."
-msgstr ""
+msgstr "Käytä äskettäin luettuja kansioita uudelleen tämän ajan. Välimuisti on rajattu 32 kansioon ja 10000 kohteeseen. Päivitä kontekstivalikosta nähdäksesi ulkoiset muutokset heti."
 
 msgid "Reverse bouquet buttons"
 msgstr "Käänteiset suosikkilistanäppäimet"
@@ -17093,7 +17095,7 @@ msgid "Review"
 msgstr "Tarkastele"
 
 msgid "Review last maintenance scan"
-msgstr ""
+msgstr "Tarkastele viimeisintä ylläpitotarkistusta"
 
 msgid "Rewind"
 msgstr "Kelaus taaksepäin"
@@ -17105,7 +17107,7 @@ msgid "Rewrap subtitles"
 msgstr "Uudelleenrivitä tekstitys"
 
 msgid "Rhythm and Blues"
-msgstr ""
+msgstr "Rytmi ja blues"
 
 msgid "Right"
 msgstr "Oikea"
@@ -17135,7 +17137,7 @@ msgid "Right, wrapped"
 msgstr "oikealla, rivitä teksti"
 
 msgid "Rock"
-msgstr ""
+msgstr "Rock"
 
 msgid "Rock/Pop"
 msgstr "Rock/Pop"
@@ -17240,7 +17242,7 @@ msgid "Running only"
 msgstr "Vain käytössä"
 
 msgid "Runtime"
-msgstr ""
+msgstr "Kesto"
 
 msgid "Russian"
 msgstr "Venäjä"
@@ -17606,10 +17608,10 @@ msgid "Scan region"
 msgstr ""
 
 msgid "Scan the QR code to open the manual:"
-msgstr ""
+msgstr "Avaa käyttö opas skannaamalla QR-koodi:"
 
 msgid "Scan the USB tuner, available DAB+ satellite feeds, or both."
-msgstr ""
+msgstr "Hae USB-viritin, saatavilla olevat DAB+-satelliittisyötteet tai molemmat."
 
 msgid "Scanning"
 msgstr "Skannaus"
@@ -17644,10 +17646,10 @@ msgid "Scanning for shares..."
 msgstr "Etsii jakoja..."
 
 msgid "Scanning movie folders in the background"
-msgstr ""
+msgstr "Tarkistetaan elokuvakansioita taustalla"
 
 msgid "Scanning swap devices..."
-msgstr ""
+msgstr "Tarkistetaan swap-laitteita..."
 
 msgid "Scanning..."
 msgstr "Haetaan..."
@@ -17694,7 +17696,7 @@ msgid "Scheduler standby"
 msgstr "Virta ajastukset Valmistila"
 
 msgid "Schedutil (recommended)"
-msgstr ""
+msgstr "Aikataulu (suositus)"
 
 msgid "Science"
 msgstr "Tiede"
@@ -17712,7 +17714,7 @@ msgid "Scope"
 msgstr "Alue"
 
 msgid "Screen layout for this list"
-msgstr ""
+msgstr "Näytön asettelu tälle listalle"
 
 msgid "Screen saver mode"
 msgstr "Näytönsäästäjä tila"
@@ -17721,7 +17723,7 @@ msgid "Screen saver movement"
 msgstr "Näytönsäästäjä liikkuminen"
 
 msgid "Screen style"
-msgstr ""
+msgstr "Näytön tyyli"
 
 msgid "Script Manager"
 msgstr "Komentosarjojen hallinta"
@@ -17730,10 +17732,10 @@ msgid "ScriptRunner"
 msgstr "ScriptRunner"
 
 msgid "Scroll down"
-msgstr ""
+msgstr "Vieritä alas"
 
 msgid "Scroll up"
-msgstr ""
+msgstr "Vieritä ylös"
 
 msgid "Scrolling Speed"
 msgstr "Vieritysnopeus"
@@ -17754,7 +17756,7 @@ msgid "Search Sats, check signal and lock"
 msgstr "Etsi satelliitteja, Tarkista signaali"
 
 msgid "Search all packages"
-msgstr ""
+msgstr "Hae kaikista paketeista"
 
 msgid "Search east"
 msgstr "Etsintä itään"
@@ -17763,13 +17765,13 @@ msgid "Search for network shares"
 msgstr "Etsi verkkojakoja"
 
 msgid "Search in the current view"
-msgstr ""
+msgstr "Hae nykyisestä näkymästä"
 
 msgid "Search movie library"
-msgstr ""
+msgstr "Hae elokuvakirjastosta"
 
 msgid "Search packages by name or description"
-msgstr ""
+msgstr "Hae paketteja nimen tai kuvauksen perusteella"
 
 msgid "Search west"
 msgstr "Etsintä länteen"
@@ -17781,7 +17783,7 @@ msgid "Searching east ..."
 msgstr "Etsitään itään..."
 
 msgid "Searching for local images, please wait..."
-msgstr ""
+msgstr "Etsitään paikallisia imageja, odota..."
 
 msgid "Searching west ..."
 msgstr "Etsitään länteen..."
@@ -17789,23 +17791,23 @@ msgstr "Etsitään länteen..."
 #. TRANSLATORS: %(season)s is the season number and %(episode)s the episode number.
 #, python-format
 msgid "Season %(season)s · Episode %(episode)s"
-msgstr ""
+msgstr "Kausi %(season)s · Jakso %(episode)s"
 
 #, python-format
 msgid "Season %d"
-msgstr ""
+msgstr "Kausi %d"
 
 msgid "Season and episode"
-msgstr ""
+msgstr "Kausi ja jakso"
 
 msgid "Season unknown"
-msgstr ""
+msgstr "Kausi tuntematon"
 
 msgid "Second cable of motorized LNB"
 msgstr "Kääntyvän antennin LNB:n toinen kaapeli"
 
 msgid "Second separator"
-msgstr ""
+msgstr "Toinen erotin"
 
 msgid "Secondary DNS (IPv4)"
 msgstr "Toissijainen DNS (IPv4)"
@@ -17887,7 +17889,7 @@ msgid "Select 'Unique numbering' to assign unique numbers for every service in e
 msgstr "Valitse 'Yksilöllinen numerointi' antaaksesi jokaiselle kanavalle yksilöllinen numero jokaisessa kanavalistassa. Käytä 'Kanavalistat alkavat numerosta 1 jokaisessa kanavalistassa' Käytä operaattorin tarjoavaa LCN \"Loogiset kanavanumerot\"esim Yle tv1 on kanavanumero 1 jne."
 
 msgid "Select 'Yes' if a multi-standard tuner fails to tune after switching between satellite, cable and terrestrial reception. The tuner will be closed and reopened after each switch. This is only needed for some older tuner drivers."
-msgstr ""
+msgstr "Valitse 'Kyllä', jos monistandardinen viritin ei viritä satelliitti-, kaapeli- ja antennivastaanoton välillä vaihdettaessa. Viritin suljetaan ja avataan uudelleen jokaisen vaihdon jälkeen. Tämä on tarpeen vain joillakin vanhemmilla virittimen ajureilla."
 
 msgid "Select 'Yes' if an end time is required for this timer."
 msgstr "Valitse \"Kyllä\", jos tälle ajastimelle tarvitaan päättymisaika."
