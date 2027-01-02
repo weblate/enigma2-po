@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenATV Enigma2\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-30 14:56+0000\n"
+"POT-Creation-Date: 2027-01-02 21:01+0000\n"
 "PO-Revision-Date: 2026-08-17 05:08+0000\n"
 "Last-Translator: openATV <openatv@gmail.com>\n"
 "Language-Team: Hebrew <https://hosted.weblate.org/projects/openatv/enigma2-7-0-po/he/>\n"
@@ -739,6 +739,10 @@ msgstr ""
 
 #, python-format
 msgid "'%s' uses enterprise authentication (802.1X). Networks like this cannot be set up here, they have to be configured manually in wpa_supplicant.conf."
+msgstr ""
+
+#, python-format
+msgid "'%s' was not changed."
 msgstr ""
 
 msgid "'Handle Standby from TV' has a higher priority than 'Handle input from TV'."
@@ -2098,6 +2102,9 @@ msgstr ""
 msgid "Another swap operation is still running."
 msgstr ""
 
+msgid "Answered by"
+msgstr ""
+
 msgid "Antarctica"
 msgstr ""
 
@@ -3208,6 +3215,9 @@ msgstr ""
 msgid "C/T input switching"
 msgstr ""
 
+msgid "CAID:ProvID"
+msgstr ""
+
 msgid "CCD-Width"
 msgstr ""
 
@@ -4224,6 +4234,9 @@ msgid "Clear play queue"
 msgstr ""
 
 msgid "Clear search"
+msgstr ""
+
+msgid "Clear the displayed log"
 msgstr ""
 
 msgid "Clear the logs for this timer"
@@ -6626,6 +6639,9 @@ msgstr ""
 msgid "Disable previews, start them manually, or start after resting on a movie. Automatic previews access movie storage and do not interrupt timeshift or an already playing movie."
 msgstr ""
 
+msgid "Disable reader"
+msgstr ""
+
 msgid "Disable saved Wi-Fi network"
 msgstr ""
 
@@ -6655,6 +6671,12 @@ msgid "Disabled PiP.\n"
 msgstr ""
 
 msgid "Disabling Chkroot failed!"
+msgstr ""
+
+msgid "Disconnect"
+msgstr ""
+
+msgid "Disconnect this client"
 msgstr ""
 
 msgid "Disconnected"
@@ -6835,6 +6857,14 @@ msgstr ""
 msgid "Do you really want to delete this timer?"
 msgstr "? %s האם ברצוך למחוק את"
 
+#, python-format
+msgid "Do you really want to disable '%s'?"
+msgstr ""
+
+#, python-format
+msgid "Do you really want to disconnect '%s'?"
+msgstr ""
+
 msgid "Do you really want to exit?"
 msgstr "? האם ברצונך לצאת"
 
@@ -6865,6 +6895,10 @@ msgstr "האם ברצונך להסיר את הפלאגין \"%s\"?"
 
 #, python-format
 msgid "Do you really want to restart %s?"
+msgstr ""
+
+#, python-format
+msgid "Do you really want to restart the reader '%s'?"
 msgstr ""
 
 #, python-format
@@ -7159,6 +7193,12 @@ msgstr ""
 
 #, python-format
 msgid "ECM information for '%s'"
+msgstr ""
+
+msgid "ECM min / avg / max"
+msgstr ""
+
+msgid "ECM time"
 msgstr ""
 
 msgid "EPG"
@@ -7650,7 +7690,16 @@ msgstr ""
 msgid "Enable new GStreamer playback"
 msgstr ""
 
+msgid "Enable or disable readers and users"
+msgstr ""
+
+msgid "Enable or disable the selected entry"
+msgstr ""
+
 msgid "Enable or disable this network mount. Disabling the mount will not delete its definition."
+msgstr ""
+
+msgid "Enable or disable this reader"
 msgstr ""
 
 msgid "Enable or disable using HDMI-CEC."
@@ -7663,6 +7712,9 @@ msgstr ""
 #, fuzzy
 msgid "Enable preview"
 msgstr "אפשר"
+
+msgid "Enable reader"
+msgstr ""
 
 msgid "Enable remote receiver to be tried to tune into services that can't be tuned into locally (e.g. tuner is occupied or service type is unavailable on the local tuner). Specify complete URL including http:// and port number (normally ...:8001), e.g. http://second_receiver:8001."
 msgstr ""
@@ -10391,6 +10443,9 @@ msgstr ""
 msgid "Idle Time: "
 msgstr ""
 
+msgid "Idle time"
+msgstr ""
+
 msgid "Ido"
 msgstr ""
 
@@ -10977,6 +11032,9 @@ msgstr "מיקום שגוי"
 msgid "Invalid original movie location."
 msgstr ""
 
+msgid "Invalid response."
+msgstr ""
+
 msgid "Invalid swap file size."
 msgstr ""
 
@@ -11438,6 +11496,9 @@ msgstr ""
 msgid "Last 90 days"
 msgstr ""
 
+msgid "Last ECM times"
+msgstr ""
+
 #
 msgid "Last config"
 msgstr "הגדרה קודמת"
@@ -11752,6 +11813,9 @@ msgid "Load"
 msgstr "טען"
 
 msgid "Load EPG Cache"
+msgstr ""
+
+msgid "Load balancer value"
 msgstr ""
 
 #, fuzzy
@@ -13798,6 +13862,9 @@ msgstr ""
 msgid "No log files found so debug logs are unavailable!"
 msgstr ""
 
+msgid "No longer active"
+msgstr ""
+
 msgid "No maintenance candidates found."
 msgstr ""
 
@@ -14250,7 +14317,13 @@ msgstr ""
 msgid "OSCamInfo Capability Actions"
 msgstr ""
 
+msgid "OSCamInfo Details Actions"
+msgstr ""
+
 msgid "OSCamInfo Log Actions"
+msgstr ""
+
+msgid "OSCamInfo Readers and Users Actions"
 msgstr ""
 
 #, python-format
@@ -14258,6 +14331,10 @@ msgid "OSCamInfo: %s Entitlements for '%s'"
 msgstr ""
 
 msgid "OSCamInfo: Capabilities"
+msgstr ""
+
+#, python-format
+msgid "OSCamInfo: Details for '%s'"
 msgstr ""
 
 #, python-format
@@ -14317,6 +14394,9 @@ msgstr ""
 #
 msgid "Off"
 msgstr "כבוי"
+
+msgid "Offline"
+msgstr ""
 
 msgid "Offline decode delay (ms)"
 msgstr ""
@@ -14390,6 +14470,9 @@ msgid "Online manual"
 msgstr ""
 
 msgid "Online software update"
+msgstr ""
+
+msgid "Online time"
 msgstr ""
 
 #, fuzzy
@@ -15112,10 +15195,16 @@ msgstr "pause"
 msgid "Pause movie at end"
 msgstr "עצור סרט בסופו"
 
+msgid "Pause or resume automatic updates"
+msgstr ""
+
 msgid "Pause playback"
 msgstr ""
 
 msgid "Pause/Continue playback"
+msgstr ""
+
+msgid "Paused"
 msgstr ""
 
 #, fuzzy
@@ -16662,6 +16751,12 @@ msgstr ""
 msgid "Reader"
 msgstr ""
 
+msgid "Readers"
+msgstr ""
+
+msgid "Readers/Users"
+msgstr ""
+
 msgid "Reading media information timed out."
 msgstr ""
 
@@ -17603,6 +17698,9 @@ msgid "Restart network and remount connections"
 msgstr ""
 
 msgid "Restart network with current setup"
+msgstr ""
+
+msgid "Restart reader"
 msgstr ""
 
 msgid "Restart test"
@@ -20121,6 +20219,11 @@ msgstr ""
 msgid "Service '%s' is already defined."
 msgstr ""
 
+#
+#, fuzzy
+msgid "Service ID"
+msgstr "שירות"
+
 msgid "Service ID (SID)"
 msgstr ""
 
@@ -20131,6 +20234,9 @@ msgid "Service Information Actions"
 msgstr ""
 
 msgid "Service List Appearance"
+msgstr ""
+
+msgid "Service Options"
 msgstr ""
 
 msgid "Service Scan"
@@ -21124,6 +21230,9 @@ msgstr ""
 msgid "Show encryption information in the InfoBar (when supported by the skin)."
 msgstr ""
 
+msgid "Show entitlements"
+msgstr ""
+
 #, fuzzy
 msgid "Show event details"
 msgstr "הצג מידע על האירוע"
@@ -21282,6 +21391,12 @@ msgid "Show notification when import channels was not successful"
 msgstr ""
 
 msgid "Show notification when import channels was successful"
+msgstr ""
+
+msgid "Show only lines containing specific text"
+msgstr ""
+
+msgid "Show only lines containing this text (leave empty for all):"
 msgstr ""
 
 msgid "Show or hide empty slots"
@@ -23005,6 +23120,9 @@ msgstr ""
 msgid "Switch between file list/play list"
 msgstr "העבר לרשימת הקבצים"
 
+msgid "Switch between readers and users"
+msgstr ""
+
 msgid "Switch config"
 msgstr ""
 
@@ -23594,6 +23712,9 @@ msgid ""
 msgstr ""
 
 msgid "The command to wake from Standby will be sent multiple times."
+msgstr ""
+
+msgid "The command was not executed because the WebIF is read-only."
 msgstr ""
 
 msgid "The companion file changed or belongs to a movie again."
@@ -25956,6 +26077,9 @@ msgid "Username"
 msgstr "שם משתמש"
 
 msgid "Username (httpuser)"
+msgstr ""
+
+msgid "Users"
 msgstr ""
 
 msgid "Using automatic address"
@@ -29391,11 +29515,6 @@ msgstr ""
 #, fuzzy
 #~ msgid "Inversion & Bandwidth"
 #~ msgstr "רוחב פס"
-
-#
-#, fuzzy
-#~ msgid "Service ID"
-#~ msgstr "שירות"
 
 #
 #, fuzzy
