@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenATV Italian translation\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-30 14:56+0000\n"
+"POT-Creation-Date: 2027-01-02 21:01+0000\n"
 "PO-Revision-Date: 2027-01-02 20:57+0000\n"
 "Last-Translator: Massimo Pissarello <mapi68@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Italian <https://hosted.weblate.org/projects/openatv/enigma2-7-0-po/it/>\n"
@@ -732,6 +732,10 @@ msgstr "'%s' smontato."
 #, python-format
 msgid "'%s' uses enterprise authentication (802.1X). Networks like this cannot be set up here, they have to be configured manually in wpa_supplicant.conf."
 msgstr "'%s' usa l'autenticazione enterprise (802.1X). Reti di questo tipo non possono essere configurate qui, devono essere impostate manualmente in wpa_supplicant.conf."
+
+#, python-format
+msgid "'%s' was not changed."
+msgstr ""
 
 msgid "'Handle Standby from TV' has a higher priority than 'Handle input from TV'."
 msgstr "\"Gestisci standby da TV\" ha una priorità più alta di \"Gestisci input da TV\"."
@@ -2011,6 +2015,9 @@ msgstr "Anonimizza IP dei client"
 msgid "Another swap operation is still running."
 msgstr "Un'altra operazione di swap è ancora in corso."
 
+msgid "Answered by"
+msgstr ""
+
 msgid "Antarctica"
 msgstr "Antartide"
 
@@ -3086,6 +3093,9 @@ msgstr "Ingresso C/T"
 msgid "C/T input switching"
 msgstr "Commutazione ingresso C/T"
 
+msgid "CAID:ProvID"
+msgstr ""
+
 msgid "CCD-Width"
 msgstr "Larghezza CCD"
 
@@ -4066,6 +4076,9 @@ msgstr "Svuota coda di riproduzione"
 
 msgid "Clear search"
 msgstr "Pulisci ricerca"
+
+msgid "Clear the displayed log"
+msgstr ""
 
 msgid "Clear the logs for this timer"
 msgstr "Pulisci registri per questo timer"
@@ -6425,6 +6438,9 @@ msgstr "Disabilita profili operatore"
 msgid "Disable previews, start them manually, or start after resting on a movie. Automatic previews access movie storage and do not interrupt timeshift or an already playing movie."
 msgstr "Disabilita anteprime, avviale manualmente o avviale dopo una sosta su una registrazione. Le anteprime automatiche accedono all'archivio e non interrompono timeshift o riproduzioni in corso."
 
+msgid "Disable reader"
+msgstr ""
+
 msgid "Disable saved Wi-Fi network"
 msgstr "Disabilita rete Wi-Fi salvata"
 
@@ -6453,6 +6469,12 @@ msgstr "PIP disabilitato.\n"
 
 msgid "Disabling Chkroot failed!"
 msgstr "Disabilitazione di Chkroot non riuscita!"
+
+msgid "Disconnect"
+msgstr ""
+
+msgid "Disconnect this client"
+msgstr ""
 
 msgid "Disconnected"
 msgstr "Disconnesso"
@@ -6632,6 +6654,14 @@ msgstr ""
 msgid "Do you really want to delete this timer?"
 msgstr "Vuoi davvero eliminare questo timer?"
 
+#, python-format
+msgid "Do you really want to disable '%s'?"
+msgstr ""
+
+#, python-format
+msgid "Do you really want to disconnect '%s'?"
+msgstr ""
+
 msgid "Do you really want to exit?"
 msgstr "Vuoi davvero uscire?"
 
@@ -6665,6 +6695,10 @@ msgstr "Vuoi davvero rimuovere il timer per %s?"
 #, python-format
 msgid "Do you really want to restart %s?"
 msgstr "Vuoi davvero riavviare %s?"
+
+#, python-format
+msgid "Do you really want to restart the reader '%s'?"
+msgstr ""
 
 #, python-format
 msgid ""
@@ -6957,6 +6991,12 @@ msgstr "Informazioni ECM"
 #, python-format
 msgid "ECM information for '%s'"
 msgstr "Informazioni ECM per '%s'"
+
+msgid "ECM min / avg / max"
+msgstr ""
+
+msgid "ECM time"
+msgstr ""
 
 msgid "EPG"
 msgstr "Guida programmi"
@@ -7429,8 +7469,17 @@ msgstr "Abilita controllo del traffico di rete"
 msgid "Enable new GStreamer playback"
 msgstr "Abilita nuova riproduzione con GStreamer"
 
+msgid "Enable or disable readers and users"
+msgstr ""
+
+msgid "Enable or disable the selected entry"
+msgstr ""
+
 msgid "Enable or disable this network mount. Disabling the mount will not delete its definition."
 msgstr "Abilita o disabilita questo punto di montaggio di rete. Disabilitare il punto di montaggio non ne eliminerà la definizione."
+
+msgid "Enable or disable this reader"
+msgstr ""
 
 msgid "Enable or disable using HDMI-CEC."
 msgstr "Abilita o disabilita l'uso di HDMI-CEC."
@@ -7440,6 +7489,9 @@ msgstr "Abilita tasto antipanico"
 
 msgid "Enable preview"
 msgstr "Abilita anteprima"
+
+msgid "Enable reader"
+msgstr ""
 
 msgid "Enable remote receiver to be tried to tune into services that can't be tuned into locally (e.g. tuner is occupied or service type is unavailable on the local tuner). Specify complete URL including http:// and port number (normally ...:8001), e.g. http://second_receiver:8001."
 msgstr "Abilita il ricevitore Enigma2 remoto a provare a sintonizzarsi su servizi che non possono essere sintonizzati localmente (ad es. il tuner è occupato o il tipo di servizio non è disponibile sul tuner locale. Specifica l'URL completo includendo http:// e numero di porta (normalmente ...:8001 ), ad esempio http://secondo_ricevitore:8001."
@@ -10076,6 +10128,9 @@ msgstr "Icone"
 msgid "Idle Time: "
 msgstr "Tempo di inattività"
 
+msgid "Idle time"
+msgstr ""
+
 msgid "Ido"
 msgstr "Ido"
 
@@ -10633,6 +10688,9 @@ msgstr "Posizione non valida!"
 msgid "Invalid original movie location."
 msgstr "Posizione originale registrazione non valida."
 
+msgid "Invalid response."
+msgstr ""
+
 msgid "Invalid swap file size."
 msgstr "Dimensione del file di swap non valida."
 
@@ -11079,6 +11137,9 @@ msgstr "Ultimi 7 giorni"
 msgid "Last 90 days"
 msgstr "Ultimi 90 giorni"
 
+msgid "Last ECM times"
+msgstr ""
+
 msgid "Last config"
 msgstr "Ultima configurazione"
 
@@ -11364,6 +11425,9 @@ msgstr "Carica"
 
 msgid "Load EPG Cache"
 msgstr "Carica cache EPG"
+
+msgid "Load balancer value"
+msgstr ""
 
 msgid "Load play list"
 msgstr "Carica playlist"
@@ -13300,6 +13364,9 @@ msgstr "Nessuna immagine locale trovata."
 msgid "No log files found so debug logs are unavailable!"
 msgstr "Nessun file di registro trovato, quindi i registri di debug non sono disponibili!"
 
+msgid "No longer active"
+msgstr ""
+
 msgid "No maintenance candidates found."
 msgstr "Nessun candidato per la manutenzione."
 
@@ -13733,8 +13800,14 @@ msgstr "Azioni OSCamInfo"
 msgid "OSCamInfo Capability Actions"
 msgstr "Azioni funzionalità di OSCamInfo"
 
+msgid "OSCamInfo Details Actions"
+msgstr ""
+
 msgid "OSCamInfo Log Actions"
 msgstr "Azioni registro di OSCamInfo"
+
+msgid "OSCamInfo Readers and Users Actions"
+msgstr ""
 
 #, python-format
 msgid "OSCamInfo: %s Entitlements for '%s'"
@@ -13742,6 +13815,10 @@ msgstr "OSCamInfo: %s diritti per \"%s\""
 
 msgid "OSCamInfo: Capabilities"
 msgstr "OSCamInfo: funzionalità"
+
+#, python-format
+msgid "OSCamInfo: Details for '%s'"
+msgstr ""
 
 #, python-format
 msgid "OSCamInfo: Entitlements for '%s'"
@@ -13797,6 +13874,9 @@ msgstr "Ottale"
 
 msgid "Off"
 msgstr "Off"
+
+msgid "Offline"
+msgstr ""
 
 msgid "Offline decode delay (ms)"
 msgstr "Ritardo decodifica offline (ms)"
@@ -13869,6 +13949,9 @@ msgstr "Manuale online"
 
 msgid "Online software update"
 msgstr "Aggiornamento software in linea"
+
+msgid "Online time"
+msgstr ""
 
 msgid "Online update of your %s %s software."
 msgstr "Aggiornamento in linea del software del %s %s."
@@ -14545,11 +14628,17 @@ msgstr "Pausa"
 msgid "Pause movie at end"
 msgstr "Metti in pausa al termine della riproduzione"
 
+msgid "Pause or resume automatic updates"
+msgstr ""
+
 msgid "Pause playback"
 msgstr "Pausa riproduzione"
 
 msgid "Pause/Continue playback"
 msgstr "Pausa/continua la riproduzione"
+
+msgid "Paused"
+msgstr ""
 
 msgid "Pausing"
 msgstr "Pausa"
@@ -16026,6 +16115,12 @@ msgstr "Lettura/Scrittura"
 msgid "Reader"
 msgstr "Reader"
 
+msgid "Readers"
+msgstr ""
+
+msgid "Readers/Users"
+msgstr ""
+
 msgid "Reading media information timed out."
 msgstr "Lettura informazioni media scaduta."
 
@@ -16933,6 +17028,9 @@ msgstr "Riavvia la rete e rimonta le connessioni"
 
 msgid "Restart network with current setup"
 msgstr "Riavvia la rete con l'attuale configurazione"
+
+msgid "Restart reader"
+msgstr ""
 
 msgid "Restart test"
 msgstr "Ripetere il test"
@@ -19403,6 +19501,9 @@ msgstr "Servizio '%s' eliminato."
 msgid "Service '%s' is already defined."
 msgstr "Il servizio '%s' è già definito."
 
+msgid "Service ID"
+msgstr "ID servizio"
+
 msgid "Service ID (SID)"
 msgstr "ID servizio (SID)"
 
@@ -19414,6 +19515,9 @@ msgstr "Azioni di informazioni sul servizio"
 
 msgid "Service List Appearance"
 msgstr "Aspetto elenco servizi"
+
+msgid "Service Options"
+msgstr ""
 
 msgid "Service Scan"
 msgstr "Scansione servizio"
@@ -20378,6 +20482,9 @@ msgstr "Mostra durante il funzionamento"
 msgid "Show encryption information in the InfoBar (when supported by the skin)."
 msgstr "Mostra informazioni sulla crittografia nella barra informazioni (se supportata dalla skin)."
 
+msgid "Show entitlements"
+msgstr ""
+
 msgid "Show event details"
 msgstr "Mostra dettagli evento"
 
@@ -20528,6 +20635,12 @@ msgstr "Mostra una notifica quando i canali di importazione non sono stati compl
 
 msgid "Show notification when import channels was successful"
 msgstr "Mostra una notifica quando i canali di importazione sono stati completati"
+
+msgid "Show only lines containing specific text"
+msgstr ""
+
+msgid "Show only lines containing this text (leave empty for all):"
+msgstr ""
 
 msgid "Show or hide empty slots"
 msgstr "Mostra o nascondi slot vuoti"
@@ -22150,6 +22263,9 @@ msgstr "Passa tra la pagina audio e sottotitoli"
 msgid "Switch between file list/play list"
 msgstr "Passa dall'elenco dei file alla playlist"
 
+msgid "Switch between readers and users"
+msgstr ""
+
 msgid "Switch config"
 msgstr "Cambia configurazione"
 
@@ -22753,6 +22869,9 @@ msgstr ""
 
 msgid "The command to wake from Standby will be sent multiple times."
 msgstr "Il comando di riattivazione dalla modalità standby verrà inviato più volte."
+
+msgid "The command was not executed because the WebIF is read-only."
+msgstr ""
 
 msgid "The companion file changed or belongs to a movie again."
 msgstr "Il file associato è cambiato o appartiene di nuovo a una registrazione."
@@ -25045,6 +25164,9 @@ msgstr "Nome user"
 
 msgid "Username (httpuser)"
 msgstr "Nome utente (http)"
+
+msgid "Users"
+msgstr ""
 
 msgid "Using automatic address"
 msgstr "Uso dell'indirizzo automatico"
@@ -32069,9 +32191,6 @@ msgstr "®"
 
 #~ msgid "Previous Picture"
 #~ msgstr "Immagine precedente"
-
-#~ msgid "Service ID"
-#~ msgstr "ID servizio"
 
 #~ msgid "Service info - ECM Info"
 #~ msgstr "Informazioni servizio: informazioni sugli ECM"
