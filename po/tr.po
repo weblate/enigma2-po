@@ -19,7 +19,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenATV Enigma2\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-30 14:56+0000\n"
+"POT-Creation-Date: 2027-01-02 21:01+0000\n"
 "PO-Revision-Date: 2026-12-31 19:53+0000\n"
 "Last-Translator: mcilo <mcilo@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Turkish <https://hosted.weblate.org/projects/openatv/enigma2-7-0-po/tr/>\n"
@@ -717,6 +717,10 @@ msgstr "'%s' bağlantısı kaldırıldı."
 #, python-format
 msgid "'%s' uses enterprise authentication (802.1X). Networks like this cannot be set up here, they have to be configured manually in wpa_supplicant.conf."
 msgstr "'%s' kurumsal kimlik doğrulama (802.1X) kullanır. Bu tür ağlar burada kurulamaz; wpa_supplicant.conf dosyasında manuel olarak yapılandırılmaları gerekir."
+
+#, python-format
+msgid "'%s' was not changed."
+msgstr ""
 
 msgid "'Handle Standby from TV' has a higher priority than 'Handle input from TV'."
 msgstr "'TV'den Beklemeyi Yönet' seçeneği, 'TV'den Gelen Girişi Yönet' seçeneğinden daha yüksek önceliğe sahiptir."
@@ -2067,6 +2071,9 @@ msgstr "İstemci IP adreslerini anonimleştirin"
 msgid "Another swap operation is still running."
 msgstr "Başka bir takas işlemi hâlâ devam ediyor."
 
+msgid "Answered by"
+msgstr ""
+
 msgid "Antarctica"
 msgstr "Antarktika"
 
@@ -3185,6 +3192,9 @@ msgstr "C/T girişi"
 msgid "C/T input switching"
 msgstr "C/T girişi değişimi"
 
+msgid "CAID:ProvID"
+msgstr ""
+
 msgid "CCD-Width"
 msgstr "CCD-Genişlik"
 
@@ -4195,6 +4205,9 @@ msgstr "Oynatma sırasını temizle"
 
 msgid "Clear search"
 msgstr "Aramayı temizle"
+
+msgid "Clear the displayed log"
+msgstr ""
 
 msgid "Clear the logs for this timer"
 msgstr "Bu zamanlayıcı için günlükleri temizle"
@@ -6628,6 +6641,9 @@ msgstr "Operatör profillerini devre dışı bırak"
 msgid "Disable previews, start them manually, or start after resting on a movie. Automatic previews access movie storage and do not interrupt timeshift or an already playing movie."
 msgstr "Önizlemeleri devre dışı bırakabilir, manuel olarak başlatabilir veya bir filmde bekledikten sonra başlatabilirsiniz. Otomatik önizlemeler film depolama alanına erişir ve zaman kaydırma özelliğini veya zaten oynatılan bir filmi kesintiye uğratmaz."
 
+msgid "Disable reader"
+msgstr ""
+
 msgid "Disable saved Wi-Fi network"
 msgstr "Kayıtlı Wi-Fi ağını devre dışı bırak"
 
@@ -6657,6 +6673,12 @@ msgstr "Görüntü İçinde Görüntü (PiP) devre dışı bırakıldı.\n"
 
 msgid "Disabling Chkroot failed!"
 msgstr "Chkroot'u devre dışı bırakma başarısız oldu!"
+
+msgid "Disconnect"
+msgstr ""
+
+msgid "Disconnect this client"
+msgstr ""
 
 msgid "Disconnected"
 msgstr "Bağlantı kesildi"
@@ -6844,6 +6866,14 @@ msgstr ""
 msgid "Do you really want to delete this timer?"
 msgstr "Bu zamanlayıcıyı gerçekten silmek istiyor musunuz?"
 
+#, python-format
+msgid "Do you really want to disable '%s'?"
+msgstr ""
+
+#, python-format
+msgid "Do you really want to disconnect '%s'?"
+msgstr ""
+
 #
 msgid "Do you really want to exit?"
 msgstr "Gerçekten çıkmak istiyor musunuz?"
@@ -6880,6 +6910,10 @@ msgstr "%s için zamanlayıcıyı gerçekten silmek istiyor musunuz?"
 #, python-format
 msgid "Do you really want to restart %s?"
 msgstr "%s'yi gerçekten yeniden başlatmak istiyor musunuz?"
+
+#, python-format
+msgid "Do you really want to restart the reader '%s'?"
+msgstr ""
 
 #, python-format
 msgid ""
@@ -7187,6 +7221,12 @@ msgstr "ECM bilgileri"
 #, python-format
 msgid "ECM information for '%s'"
 msgstr "'%s' için ECM bilgileri"
+
+msgid "ECM min / avg / max"
+msgstr ""
+
+msgid "ECM time"
+msgstr ""
 
 msgid "EPG"
 msgstr "Elektronik Program Rehberi"
@@ -7675,8 +7715,17 @@ msgstr "Ağ trafiği kontrolünü etkinleştir"
 msgid "Enable new GStreamer playback"
 msgstr "Yeni GStreamer oynatmayı etkinleştirin"
 
+msgid "Enable or disable readers and users"
+msgstr ""
+
+msgid "Enable or disable the selected entry"
+msgstr ""
+
 msgid "Enable or disable this network mount. Disabling the mount will not delete its definition."
 msgstr "Bu ağ bağlantısını etkinleştirin veya devre dışı bırakın. Bağlantıyı devre dışı bırakmak, tanımını silmez."
+
+msgid "Enable or disable this reader"
+msgstr ""
 
 msgid "Enable or disable using HDMI-CEC."
 msgstr "HDMI-CEC kullanarak etkinleştirin veya devre dışı bırakın."
@@ -7686,6 +7735,9 @@ msgstr "Panik tuşunu etkinleştir"
 
 msgid "Enable preview"
 msgstr "Ön izlemeyi etkinleştir"
+
+msgid "Enable reader"
+msgstr ""
 
 msgid "Enable remote receiver to be tried to tune into services that can't be tuned into locally (e.g. tuner is occupied or service type is unavailable on the local tuner). Specify complete URL including http:// and port number (normally ...:8001), e.g. http://second_receiver:8001."
 msgstr "Yerel olarak erişilemeyen kanallara (örneğin, tuner meşgul veya kanal türü yerel tunerde mevcut değil) uzak alıcı tarafından erişilmesini deneyin. http:// ve port numarasını (normalde ...:8001) içeren tam URL'yi belirtin, (örneğin: http://second_receiver:8001)."
@@ -10420,6 +10472,9 @@ msgstr "Simgeler"
 msgid "Idle Time: "
 msgstr "Atıl Zaman: "
 
+msgid "Idle time"
+msgstr ""
+
 msgid "Ido"
 msgstr "Ido Dili"
 
@@ -11001,6 +11056,9 @@ msgstr "Geçersiz konum!"
 msgid "Invalid original movie location."
 msgstr "Geçersiz orijinal film çekim yeri."
 
+msgid "Invalid response."
+msgstr ""
+
 msgid "Invalid swap file size."
 msgstr "Geçersiz takas dosyası boyutu."
 
@@ -11460,6 +11518,9 @@ msgstr "Son 7 gün"
 msgid "Last 90 days"
 msgstr "Son 90 gün"
 
+msgid "Last ECM times"
+msgstr ""
+
 #
 msgid "Last config"
 msgstr "Son yapılandırma"
@@ -11766,6 +11827,9 @@ msgstr "Yükle"
 
 msgid "Load EPG Cache"
 msgstr "EPG Önbelleğini Yükle"
+
+msgid "Load balancer value"
+msgstr ""
 
 #
 msgid "Load play list"
@@ -13784,6 +13848,9 @@ msgstr "Yerel yazılım bulunamadı."
 msgid "No log files found so debug logs are unavailable!"
 msgstr "Hiçbir günlük dosyası bulunamadı, bu nedenle hata ayıklama günlükleri kullanılamıyor!"
 
+msgid "No longer active"
+msgstr ""
+
 msgid "No maintenance candidates found."
 msgstr "Bakım adayı bulunamadı."
 
@@ -14240,8 +14307,14 @@ msgstr "OSCamInfo İşlemleri"
 msgid "OSCamInfo Capability Actions"
 msgstr "OSCamInfo Yetenek İşlemleri"
 
+msgid "OSCamInfo Details Actions"
+msgstr ""
+
 msgid "OSCamInfo Log Actions"
 msgstr "OSCamInfo Günlük İşlemleri"
+
+msgid "OSCamInfo Readers and Users Actions"
+msgstr ""
 
 #, python-format
 msgid "OSCamInfo: %s Entitlements for '%s'"
@@ -14249,6 +14322,10 @@ msgstr "OSCamInfo: '%s' için %s Yetkilendirme"
 
 msgid "OSCamInfo: Capabilities"
 msgstr "OSCamInfo: Yetenekler"
+
+#, python-format
+msgid "OSCamInfo: Details for '%s'"
+msgstr ""
 
 #, python-format
 msgid "OSCamInfo: Entitlements for '%s'"
@@ -14305,6 +14382,9 @@ msgstr "Sekizli"
 #
 msgid "Off"
 msgstr "Kapalı"
+
+msgid "Offline"
+msgstr ""
 
 msgid "Offline decode delay (ms)"
 msgstr "Çevrimdışı kod çözme gecikmesi (ms)"
@@ -14379,6 +14459,9 @@ msgstr "Çevrimiçi kullanım kılavuzu"
 
 msgid "Online software update"
 msgstr "Çevrimiçi yazılım güncelleme"
+
+msgid "Online time"
+msgstr ""
 
 #
 msgid "Online update of your %s %s software."
@@ -15073,11 +15156,17 @@ msgstr "Duraklat"
 msgid "Pause movie at end"
 msgstr "Bittiğinde filmi duraklat"
 
+msgid "Pause or resume automatic updates"
+msgstr ""
+
 msgid "Pause playback"
 msgstr "Oynatmayı duraklat"
 
 msgid "Pause/Continue playback"
 msgstr "Oynatmayı Duraklat/Devam Et"
+
+msgid "Paused"
+msgstr ""
 
 msgid "Pausing"
 msgstr "Duraklatma"
@@ -16621,6 +16710,12 @@ msgstr "Okuma/Yazma"
 msgid "Reader"
 msgstr "Okuyucu"
 
+msgid "Readers"
+msgstr ""
+
+msgid "Readers/Users"
+msgstr ""
+
 msgid "Reading media information timed out."
 msgstr "Medya bilgileri okunurken zaman aşımı oluştu."
 
@@ -17577,6 +17672,9 @@ msgstr "Ağı yeniden başlatın ve bağlantıları yeniden kurun"
 
 msgid "Restart network with current setup"
 msgstr "Geçerli kurulumla ağı yeniden başlat"
+
+msgid "Restart reader"
+msgstr ""
 
 #
 msgid "Restart test"
@@ -20109,6 +20207,10 @@ msgstr "'%s' kanalı silindi."
 msgid "Service '%s' is already defined."
 msgstr "'%s' kanalı zaten tanımlanmış."
 
+#
+msgid "Service ID"
+msgstr "Kanal Kimliği"
+
 msgid "Service ID (SID)"
 msgstr "Kanal Kimliği (SID)"
 
@@ -20120,6 +20222,9 @@ msgstr "Kanal Bilgisi İşlemleri"
 
 msgid "Service List Appearance"
 msgstr "Kanal Listesi Görünümü"
+
+msgid "Service Options"
+msgstr ""
 
 msgid "Service Scan"
 msgstr "Kanal Taraması"
@@ -21106,6 +21211,9 @@ msgstr "İşlem sırasında göster"
 msgid "Show encryption information in the InfoBar (when supported by the skin)."
 msgstr "Bilgi Çubuğunda şifreleme bilgisi göster (arayüz tarafından destekleniyorsa)."
 
+msgid "Show entitlements"
+msgstr ""
+
 #
 msgid "Show event details"
 msgstr "Etkinlik ayrıntılarını göster"
@@ -21260,6 +21368,12 @@ msgstr "Kanalları içe aktarma başarılı olmadığında bildirim göster"
 
 msgid "Show notification when import channels was successful"
 msgstr "Kanalları içe aktarma başarılı olduğunda bildirim göster"
+
+msgid "Show only lines containing specific text"
+msgstr ""
+
+msgid "Show only lines containing this text (leave empty for all):"
+msgstr ""
 
 msgid "Show or hide empty slots"
 msgstr "Boş yuvaları göster veya gizle"
@@ -22955,6 +23069,9 @@ msgstr "Ses dili ve Altyazı sayfaları arasında geçiş yap"
 msgid "Switch between file list/play list"
 msgstr "Dosya listesi/çalma listesi arasında geçiş yapın"
 
+msgid "Switch between readers and users"
+msgstr ""
+
 msgid "Switch config"
 msgstr "Yapılandırma değiştir"
 
@@ -23574,6 +23691,9 @@ msgstr ""
 
 msgid "The command to wake from Standby will be sent multiple times."
 msgstr "Bekleme modundan uyandırma komutu birden fazla kez gönderilecektir."
+
+msgid "The command was not executed because the WebIF is read-only."
+msgstr ""
 
 msgid "The companion file changed or belongs to a movie again."
 msgstr "Eşlik eden dosya değişti ya da yeniden bir filme ait hale geldi."
@@ -25941,6 +26061,9 @@ msgstr "Kullanıcı ismi"
 
 msgid "Username (httpuser)"
 msgstr "Kullanıcı İsmi (httpuser)"
+
+msgid "Users"
+msgstr ""
 
 msgid "Using automatic address"
 msgstr "Otomatik adres kullanımı"
@@ -32982,10 +33105,6 @@ msgstr "®"
 
 #~ msgid "Previous Picture"
 #~ msgstr "Önceki resmi göster"
-
-#
-#~ msgid "Service ID"
-#~ msgstr "Kanal Kimliği"
 
 #~ msgid "Service info - ECM Info"
 #~ msgstr "Servis bilgisi - ECM Bilgisi"
