@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenATV Enigma2\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-30 14:56+0000\n"
+"POT-Creation-Date: 2027-01-02 21:01+0000\n"
 "PO-Revision-Date: 2026-12-03 12:51+0000\n"
 "Last-Translator: Petr Turek <turekdesign99@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Czech <https://hosted.weblate.org/projects/openatv/enigma2-7-0-po/cs/>\n"
@@ -773,6 +773,10 @@ msgstr "'%s' odpojeno."
 #, python-format
 msgid "'%s' uses enterprise authentication (802.1X). Networks like this cannot be set up here, they have to be configured manually in wpa_supplicant.conf."
 msgstr "„%s“ používá podnikové ověřování (802.1X). Sítě jako je tato zde nelze nastavit, je nutné je konfigurovat ručně v souboru wpa_supplicant.conf."
+
+#, python-format
+msgid "'%s' was not changed."
+msgstr ""
 
 msgid "'Handle Standby from TV' has a higher priority than 'Handle input from TV'."
 msgstr "'Ovládání pohotovostního režimu z televizoru' má vyšší prioritu než 'Ovládání vstupu z televizoru'."
@@ -2052,6 +2056,9 @@ msgstr "Anonymizovat klientské IP adresy"
 msgid "Another swap operation is still running."
 msgstr "Stále probíhá další operace výměny."
 
+msgid "Answered by"
+msgstr ""
+
 msgid "Antarctica"
 msgstr "Antarktida"
 
@@ -3128,6 +3135,9 @@ msgstr "Vstup C/T"
 msgid "C/T input switching"
 msgstr "Přepínání vstupů C/T"
 
+msgid "CAID:ProvID"
+msgstr ""
+
 msgid "CCD-Width"
 msgstr "Šířka CCD"
 
@@ -4108,6 +4118,9 @@ msgstr "Vymazat frontu přehrávání"
 
 msgid "Clear search"
 msgstr "Vymazat vyhledávání"
+
+msgid "Clear the displayed log"
+msgstr ""
 
 msgid "Clear the logs for this timer"
 msgstr "Vymazat protokoly tohoto časovače"
@@ -6471,6 +6484,9 @@ msgstr "Zakázat profily operátora"
 msgid "Disable previews, start them manually, or start after resting on a movie. Automatic previews access movie storage and do not interrupt timeshift or an already playing movie."
 msgstr "Zakažte náhledy, spusťte je ručně nebo je spusťte po zastavení na filmu. Automatické náhledy přistupují k úložišti filmů a nepřerušují časový posun ani již přehrávaný film."
 
+msgid "Disable reader"
+msgstr ""
+
 msgid "Disable saved Wi-Fi network"
 msgstr "Zakázat uloženou síť Wi-Fi"
 
@@ -6499,6 +6515,12 @@ msgstr "Vypnout PiP.\n"
 
 msgid "Disabling Chkroot failed!"
 msgstr "Zakázání Chkrootu se nezdařilo!"
+
+msgid "Disconnect"
+msgstr ""
+
+msgid "Disconnect this client"
+msgstr ""
 
 msgid "Disconnected"
 msgstr "Odpojeno"
@@ -6678,6 +6700,14 @@ msgstr ""
 msgid "Do you really want to delete this timer?"
 msgstr "Opravdu chcete smazat tento časovač ?"
 
+#, python-format
+msgid "Do you really want to disable '%s'?"
+msgstr ""
+
+#, python-format
+msgid "Do you really want to disconnect '%s'?"
+msgstr ""
+
 msgid "Do you really want to exit?"
 msgstr "Opravdu chcete ukončit?"
 
@@ -6711,6 +6741,10 @@ msgstr "Chcete opravdu odstranit časovač pro %s?"
 #, python-format
 msgid "Do you really want to restart %s?"
 msgstr "Opravdu chcete restartovat %s?"
+
+#, python-format
+msgid "Do you really want to restart the reader '%s'?"
+msgstr ""
 
 #, python-format
 msgid ""
@@ -7004,6 +7038,12 @@ msgstr "Informace ECM"
 #, python-format
 msgid "ECM information for '%s'"
 msgstr "Informace ECM pro '%s'"
+
+msgid "ECM min / avg / max"
+msgstr ""
+
+msgid "ECM time"
+msgstr ""
 
 msgid "EPG"
 msgstr "EPG"
@@ -7477,8 +7517,17 @@ msgstr "Povolit kontrolu síťového provozu"
 msgid "Enable new GStreamer playback"
 msgstr "Povolit nové přehrávání GStreamer"
 
+msgid "Enable or disable readers and users"
+msgstr ""
+
+msgid "Enable or disable the selected entry"
+msgstr ""
+
 msgid "Enable or disable this network mount. Disabling the mount will not delete its definition."
 msgstr "Povolí nebo zakáže toto připojení sítě. Zakázáním připojení se jeho definice neodstraní."
+
+msgid "Enable or disable this reader"
+msgstr ""
 
 msgid "Enable or disable using HDMI-CEC."
 msgstr "Povolit nebo zakázat použití HDMI-CEC."
@@ -7488,6 +7537,9 @@ msgstr "Povolit tlačítko Panika"
 
 msgid "Enable preview"
 msgstr "Povolit náhled"
+
+msgid "Enable reader"
+msgstr ""
 
 msgid "Enable remote receiver to be tried to tune into services that can't be tuned into locally (e.g. tuner is occupied or service type is unavailable on the local tuner). Specify complete URL including http:// and port number (normally ...:8001), e.g. http://second_receiver:8001."
 msgstr "K naladění služeb, které nemohou být naladěny místně povolte vzdálený přijímač s Enigmou2 (např. Je-li tuner je obsazen, nebo typ služby je nedostupný na místním tuneru. Zadejte úplnou adresu URL, včetně http:// číslo portu (obvykle ...: 8001 ), např. http://second_box:8001."
@@ -10127,6 +10179,9 @@ msgstr "Ikony"
 msgid "Idle Time: "
 msgstr "Čekání: "
 
+msgid "Idle time"
+msgstr ""
+
 msgid "Ido"
 msgstr "Ido"
 
@@ -10684,6 +10739,9 @@ msgstr "Neplatné umístění!"
 msgid "Invalid original movie location."
 msgstr "Neplatná původní lokace filmu."
 
+msgid "Invalid response."
+msgstr ""
+
 msgid "Invalid swap file size."
 msgstr "Neplatná velikost odkládacího souboru."
 
@@ -11131,6 +11189,9 @@ msgstr "Posledních 7 dní"
 msgid "Last 90 days"
 msgstr "Posledních 90 dní"
 
+msgid "Last ECM times"
+msgstr ""
+
 msgid "Last config"
 msgstr "Poslední konfigurace"
 
@@ -11416,6 +11477,9 @@ msgstr "Načíst"
 
 msgid "Load EPG Cache"
 msgstr "Načíst vyrovnávací paměť EPG"
+
+msgid "Load balancer value"
+msgstr ""
 
 msgid "Load play list"
 msgstr "Načíst seznam přehrávání"
@@ -13355,6 +13419,9 @@ msgstr "Nebyly nalezeny žádné lokální obrázky."
 msgid "No log files found so debug logs are unavailable!"
 msgstr "Nebyly nalezeny žádné soubory protokolu, takže protokoly ladění nejsou k dispozici!"
 
+msgid "No longer active"
+msgstr ""
+
 msgid "No maintenance candidates found."
 msgstr "Nenalezeni žádní kandidáti na údržbu."
 
@@ -13788,8 +13855,14 @@ msgstr "Akce OSCamInfo"
 msgid "OSCamInfo Capability Actions"
 msgstr "Akce funkcí OSCamInfo"
 
+msgid "OSCamInfo Details Actions"
+msgstr ""
+
 msgid "OSCamInfo Log Actions"
 msgstr "Akce protokolu OSCamInfo"
+
+msgid "OSCamInfo Readers and Users Actions"
+msgstr ""
 
 #, python-format
 msgid "OSCamInfo: %s Entitlements for '%s'"
@@ -13797,6 +13870,10 @@ msgstr "OSCamInfo: %s Oprávnění pro '%s'"
 
 msgid "OSCamInfo: Capabilities"
 msgstr "OSCamInfo: Možnosti"
+
+#, python-format
+msgid "OSCamInfo: Details for '%s'"
+msgstr ""
 
 #, python-format
 msgid "OSCamInfo: Entitlements for '%s'"
@@ -13852,6 +13929,9 @@ msgstr "Osmičkové"
 
 msgid "Off"
 msgstr "Vypnuto"
+
+msgid "Offline"
+msgstr ""
 
 msgid "Offline decode delay (ms)"
 msgstr "Zpoždění offline dekódování (ms)"
@@ -13924,6 +14004,9 @@ msgstr "Online manuál"
 
 msgid "Online software update"
 msgstr "Aktualizace software Online"
+
+msgid "Online time"
+msgstr ""
 
 msgid "Online update of your %s %s software."
 msgstr "Online aktualizace software %s %s."
@@ -14601,11 +14684,17 @@ msgstr "Pauza"
 msgid "Pause movie at end"
 msgstr "Zastavit film na konci"
 
+msgid "Pause or resume automatic updates"
+msgstr ""
+
 msgid "Pause playback"
 msgstr "Pauza/přehrávání"
 
 msgid "Pause/Continue playback"
 msgstr "Pozastavit/Pokračovat v přehrávání"
+
+msgid "Paused"
+msgstr ""
 
 msgid "Pausing"
 msgstr "Pozastavení"
@@ -16088,6 +16177,12 @@ msgstr "Čtení/zápis"
 msgid "Reader"
 msgstr "Čtečka"
 
+msgid "Readers"
+msgstr ""
+
+msgid "Readers/Users"
+msgstr ""
+
 msgid "Reading media information timed out."
 msgstr "Časový limit pro načítání informací o médiích vypršel."
 
@@ -16996,6 +17091,9 @@ msgstr "Restartujte síť a obnoví připojení s aktuálním nastavením"
 
 msgid "Restart network with current setup"
 msgstr "Restartuje síť s aktuálním nastavením"
+
+msgid "Restart reader"
+msgstr ""
 
 msgid "Restart test"
 msgstr "Restart testu"
@@ -19471,6 +19569,9 @@ msgstr "Služba '%s' odstraněna."
 msgid "Service '%s' is already defined."
 msgstr "Služba „%s“ je již definována."
 
+msgid "Service ID"
+msgstr "ID služby"
+
 msgid "Service ID (SID)"
 msgstr "ID služby (SID)"
 
@@ -19482,6 +19583,9 @@ msgstr "Akce s informacemi o službě"
 
 msgid "Service List Appearance"
 msgstr "Vzhled seznamu služeb"
+
+msgid "Service Options"
+msgstr ""
 
 msgid "Service Scan"
 msgstr "Skenování služby"
@@ -20446,6 +20550,9 @@ msgstr "Zobrazit během provozu"
 msgid "Show encryption information in the InfoBar (when supported by the skin)."
 msgstr "Zobrazit informace o šifrování v Infobaru (je-li podporován vzhledem)."
 
+msgid "Show entitlements"
+msgstr ""
+
 msgid "Show event details"
 msgstr "Zobrazit podrobnosti události"
 
@@ -20596,6 +20703,12 @@ msgstr "Zobrazit zprávu při neúspěšném importu"
 
 msgid "Show notification when import channels was successful"
 msgstr "Zobrazit zprávu při úspěšném importu"
+
+msgid "Show only lines containing specific text"
+msgstr ""
+
+msgid "Show only lines containing this text (leave empty for all):"
+msgstr ""
 
 msgid "Show or hide empty slots"
 msgstr "Zobrazit nebo skrýt prázdné sloty"
@@ -22222,6 +22335,9 @@ msgstr "Přepnout Výběr Zvuku, Výběr Titulků"
 msgid "Switch between file list/play list"
 msgstr "Přepínání mezi seznamem souborů/seznamem přehrávání"
 
+msgid "Switch between readers and users"
+msgstr ""
+
 msgid "Switch config"
 msgstr "Nastavit přepínání"
 
@@ -22825,6 +22941,9 @@ msgstr ""
 
 msgid "The command to wake from Standby will be sent multiple times."
 msgstr "Příkaz k probuzení z pohotovostního režimu bude odeslán vícekrát."
+
+msgid "The command was not executed because the WebIF is read-only."
+msgstr ""
 
 msgid "The companion file changed or belongs to a movie again."
 msgstr "Doprovodný soubor se změnil nebo opět patří k filmu."
@@ -25118,6 +25237,9 @@ msgstr "Uživatel"
 
 msgid "Username (httpuser)"
 msgstr "Uživatel (http)"
+
+msgid "Users"
+msgstr ""
 
 msgid "Using automatic address"
 msgstr "Použít automatickou adresu"
@@ -31997,9 +32119,6 @@ msgstr "®"
 
 #~ msgid "Previous Picture"
 #~ msgstr "Předchozí obrázek"
-
-#~ msgid "Service ID"
-#~ msgstr "ID služby"
 
 #~ msgid "Service info - ECM Info"
 #~ msgstr "Servisní informace - Informace o ECM"
