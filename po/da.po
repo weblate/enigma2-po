@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenATV Enigma2\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-30 14:56+0000\n"
+"POT-Creation-Date: 2027-01-02 21:01+0000\n"
 "PO-Revision-Date: 2026-08-16 16:13+0000\n"
 "Last-Translator: T. Rylle <dk-translation@pm.me>\n"
 "Language-Team: Danish <https://hosted.weblate.org/projects/openatv/enigma2-7-0-po/da/>\n"
@@ -722,6 +722,10 @@ msgstr ""
 
 #, python-format
 msgid "'%s' uses enterprise authentication (802.1X). Networks like this cannot be set up here, they have to be configured manually in wpa_supplicant.conf."
+msgstr ""
+
+#, python-format
+msgid "'%s' was not changed."
 msgstr ""
 
 msgid "'Handle Standby from TV' has a higher priority than 'Handle input from TV'."
@@ -2003,6 +2007,9 @@ msgstr ""
 msgid "Another swap operation is still running."
 msgstr ""
 
+msgid "Answered by"
+msgstr ""
+
 msgid "Antarctica"
 msgstr "Antarktis"
 
@@ -3082,6 +3089,9 @@ msgstr ""
 msgid "C/T input switching"
 msgstr ""
 
+msgid "CAID:ProvID"
+msgstr ""
+
 msgid "CCD-Width"
 msgstr ""
 
@@ -4062,6 +4072,9 @@ msgid "Clear play queue"
 msgstr ""
 
 msgid "Clear search"
+msgstr ""
+
+msgid "Clear the displayed log"
 msgstr ""
 
 msgid "Clear the logs for this timer"
@@ -6403,6 +6416,9 @@ msgstr ""
 msgid "Disable previews, start them manually, or start after resting on a movie. Automatic previews access movie storage and do not interrupt timeshift or an already playing movie."
 msgstr ""
 
+msgid "Disable reader"
+msgstr ""
+
 msgid "Disable saved Wi-Fi network"
 msgstr ""
 
@@ -6430,6 +6446,12 @@ msgid "Disabled PiP.\n"
 msgstr "Deaktiver PiP.\n"
 
 msgid "Disabling Chkroot failed!"
+msgstr ""
+
+msgid "Disconnect"
+msgstr ""
+
+msgid "Disconnect this client"
 msgstr ""
 
 msgid "Disconnected"
@@ -6606,6 +6628,14 @@ msgstr ""
 msgid "Do you really want to delete this timer?"
 msgstr "Vil du virkelig slette denne Timer ?"
 
+#, python-format
+msgid "Do you really want to disable '%s'?"
+msgstr ""
+
+#, python-format
+msgid "Do you really want to disconnect '%s'?"
+msgstr ""
+
 msgid "Do you really want to exit?"
 msgstr "Vil du virkelig afslutte ?"
 
@@ -6636,6 +6666,10 @@ msgstr "Vil du virkelig fjerne Timeren for %s ?"
 
 #, python-format
 msgid "Do you really want to restart %s?"
+msgstr ""
+
+#, python-format
+msgid "Do you really want to restart the reader '%s'?"
 msgstr ""
 
 #, python-format
@@ -6925,6 +6959,12 @@ msgstr ""
 
 #, python-format
 msgid "ECM information for '%s'"
+msgstr ""
+
+msgid "ECM min / avg / max"
+msgstr ""
+
+msgid "ECM time"
 msgstr ""
 
 msgid "EPG"
@@ -7399,7 +7439,16 @@ msgstr "Aktiver netværkstrafik kontrol"
 msgid "Enable new GStreamer playback"
 msgstr ""
 
+msgid "Enable or disable readers and users"
+msgstr ""
+
+msgid "Enable or disable the selected entry"
+msgstr ""
+
 msgid "Enable or disable this network mount. Disabling the mount will not delete its definition."
+msgstr ""
+
+msgid "Enable or disable this reader"
 msgstr ""
 
 msgid "Enable or disable using HDMI-CEC."
@@ -7410,6 +7459,9 @@ msgstr "Aktiver panikknap"
 
 msgid "Enable preview"
 msgstr "Aktiver forhåndsvisning"
+
+msgid "Enable reader"
+msgstr ""
 
 msgid "Enable remote receiver to be tried to tune into services that can't be tuned into locally (e.g. tuner is occupied or service type is unavailable on the local tuner). Specify complete URL including http:// and port number (normally ...:8001), e.g. http://second_receiver:8001."
 msgstr "Aktiver at Enigma2 fjernmodtager forsøges til at finde kanaler der ikke kan findes lokal (f.eks. Tuneren er optaget eller tjenesttype utilgængelig på den lokale Tuner. Angiv en komplet URL inklusiv http:// samt portnummer (normalt ...:8001), eksempelvis http://anden_boks:8001."
@@ -10057,6 +10109,9 @@ msgstr "Ikoner"
 msgid "Idle Time: "
 msgstr "Inaktiv tid: "
 
+msgid "Idle time"
+msgstr ""
+
 msgid "Ido"
 msgstr ""
 
@@ -10621,6 +10676,9 @@ msgstr "Ugyldig placering"
 msgid "Invalid original movie location."
 msgstr ""
 
+msgid "Invalid response."
+msgstr ""
+
 msgid "Invalid swap file size."
 msgstr ""
 
@@ -11077,6 +11135,9 @@ msgstr ""
 msgid "Last 90 days"
 msgstr ""
 
+msgid "Last ECM times"
+msgstr ""
+
 msgid "Last config"
 msgstr "Sidste opsætning"
 
@@ -11363,6 +11424,9 @@ msgid "Load"
 msgstr "Indlæs"
 
 msgid "Load EPG Cache"
+msgstr ""
+
+msgid "Load balancer value"
 msgstr ""
 
 msgid "Load play list"
@@ -13328,6 +13392,9 @@ msgstr ""
 msgid "No log files found so debug logs are unavailable!"
 msgstr ""
 
+msgid "No longer active"
+msgstr ""
+
 msgid "No maintenance candidates found."
 msgstr ""
 
@@ -13764,7 +13831,13 @@ msgstr ""
 msgid "OSCamInfo Capability Actions"
 msgstr ""
 
+msgid "OSCamInfo Details Actions"
+msgstr ""
+
 msgid "OSCamInfo Log Actions"
+msgstr ""
+
+msgid "OSCamInfo Readers and Users Actions"
 msgstr ""
 
 #, python-format
@@ -13772,6 +13845,10 @@ msgid "OSCamInfo: %s Entitlements for '%s'"
 msgstr ""
 
 msgid "OSCamInfo: Capabilities"
+msgstr ""
+
+#, python-format
+msgid "OSCamInfo: Details for '%s'"
 msgstr ""
 
 #, python-format
@@ -13828,6 +13905,9 @@ msgstr ""
 
 msgid "Off"
 msgstr "Slukket"
+
+msgid "Offline"
+msgstr ""
 
 msgid "Offline decode delay (ms)"
 msgstr "Offline afkodningsforsinkelse (ms)"
@@ -13900,6 +13980,9 @@ msgstr ""
 
 msgid "Online software update"
 msgstr "Online software-opdatering"
+
+msgid "Online time"
+msgstr ""
 
 msgid "Online update of your %s %s software."
 msgstr "Online opdatering af din %s %s software."
@@ -14596,11 +14679,17 @@ msgstr "Pause"
 msgid "Pause movie at end"
 msgstr "Pause ved filmslutning"
 
+msgid "Pause or resume automatic updates"
+msgstr ""
+
 msgid "Pause playback"
 msgstr "Pause afspilning"
 
 msgid "Pause/Continue playback"
 msgstr "Pause/Fortsæt afspilning"
+
+msgid "Paused"
+msgstr ""
 
 #, fuzzy
 msgid "Pausing"
@@ -16080,6 +16169,12 @@ msgstr ""
 msgid "Reader"
 msgstr "Læser"
 
+msgid "Readers"
+msgstr ""
+
+msgid "Readers/Users"
+msgstr ""
+
 msgid "Reading media information timed out."
 msgstr ""
 
@@ -16984,6 +17079,9 @@ msgstr "Genstart netværk og genopret forbindelser"
 
 msgid "Restart network with current setup"
 msgstr "Genstart også netværk med nuværende opsætning"
+
+msgid "Restart reader"
+msgstr ""
 
 msgid "Restart test"
 msgstr "Genstart Test"
@@ -19466,6 +19564,10 @@ msgstr ""
 msgid "Service '%s' is already defined."
 msgstr ""
 
+#, fuzzy
+msgid "Service ID"
+msgstr "Kanal"
+
 msgid "Service ID (SID)"
 msgstr ""
 
@@ -19476,6 +19578,9 @@ msgid "Service Information Actions"
 msgstr ""
 
 msgid "Service List Appearance"
+msgstr ""
+
+msgid "Service Options"
 msgstr ""
 
 msgid "Service Scan"
@@ -20441,6 +20546,9 @@ msgstr ""
 msgid "Show encryption information in the InfoBar (when supported by the skin)."
 msgstr "Vis krypteringsinfo i Infobjælken (når dette understøttes af Tema)."
 
+msgid "Show entitlements"
+msgstr ""
+
 msgid "Show event details"
 msgstr "Vis begivenhedsdetaljer"
 
@@ -20590,6 +20698,12 @@ msgid "Show notification when import channels was not successful"
 msgstr ""
 
 msgid "Show notification when import channels was successful"
+msgstr ""
+
+msgid "Show only lines containing specific text"
+msgstr ""
+
+msgid "Show only lines containing this text (leave empty for all):"
 msgstr ""
 
 msgid "Show or hide empty slots"
@@ -22227,6 +22341,9 @@ msgstr "Skift mellem Lyd- og Undertekstside"
 msgid "Switch between file list/play list"
 msgstr "Skift mellem filliste/afspilningsliste"
 
+msgid "Switch between readers and users"
+msgstr ""
+
 msgid "Switch config"
 msgstr "Ændre konfig"
 
@@ -22820,6 +22937,9 @@ msgid ""
 msgstr ""
 
 msgid "The command to wake from Standby will be sent multiple times."
+msgstr ""
+
+msgid "The command was not executed because the WebIF is read-only."
 msgstr ""
 
 msgid "The companion file changed or belongs to a movie again."
@@ -25106,6 +25226,9 @@ msgstr "Brugernavn"
 
 msgid "Username (httpuser)"
 msgstr "Brugernavn (http bruger)"
+
+msgid "Users"
+msgstr ""
 
 msgid "Using automatic address"
 msgstr ""
@@ -30666,10 +30789,6 @@ msgstr "®"
 #, fuzzy
 #~ msgid "NIM & Type"
 #~ msgstr "HDMI HDR Type"
-
-#, fuzzy
-#~ msgid "Service ID"
-#~ msgstr "Kanal"
 
 #, fuzzy
 #~ msgid "Service info - ECM Info"
