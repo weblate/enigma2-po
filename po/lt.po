@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenATV Enigma2\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-30 14:56+0000\n"
+"POT-Creation-Date: 2027-01-02 21:01+0000\n"
 "PO-Revision-Date: 2026-12-21 15:15+0000\n"
 "Last-Translator: Adga56 <adga56@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Lithuanian <https://hosted.weblate.org/projects/openatv/enigma2-7-0-po/lt/>\n"
@@ -773,6 +773,10 @@ msgstr "\"%s\" atjungta."
 #, python-format
 msgid "'%s' uses enterprise authentication (802.1X). Networks like this cannot be set up here, they have to be configured manually in wpa_supplicant.conf."
 msgstr "\"%s\" naudoja įmonės autentifikavimą (802.1X). Tokie tinklai čia negali būti sukurti, juos reikia konfigūruoti rankiniu būdu wpa_supplicant.conf."
+
+#, python-format
+msgid "'%s' was not changed."
+msgstr ""
 
 msgid "'Handle Standby from TV' has a higher priority than 'Handle input from TV'."
 msgstr "'Rankenėlės budėjimo režimas iš televizoriaus' turi didesnį prioritetą nei 'Rankenėlė iš televizoriaus'."
@@ -2062,6 +2066,9 @@ msgstr "Anonimizuoti kliento IP adresus"
 msgid "Another swap operation is still running."
 msgstr "Dar viena keitimo operacija vis dar vyksta."
 
+msgid "Answered by"
+msgstr ""
+
 msgid "Antarctica"
 msgstr "Antarktika"
 
@@ -3138,6 +3145,9 @@ msgstr "C/T įvestis"
 msgid "C/T input switching"
 msgstr "C/T įėjimo perjungimas"
 
+msgid "CAID:ProvID"
+msgstr ""
+
 msgid "CCD-Width"
 msgstr "CCD plotis"
 
@@ -4118,6 +4128,9 @@ msgstr "Aiškus žaidimo eilė"
 
 msgid "Clear search"
 msgstr "Išvalyti paiešką"
+
+msgid "Clear the displayed log"
+msgstr ""
 
 msgid "Clear the logs for this timer"
 msgstr "Išvalykite šio laikmačio žurnalus"
@@ -6467,6 +6480,9 @@ msgstr ""
 msgid "Disable previews, start them manually, or start after resting on a movie. Automatic previews access movie storage and do not interrupt timeshift or an already playing movie."
 msgstr ""
 
+msgid "Disable reader"
+msgstr ""
+
 msgid "Disable saved Wi-Fi network"
 msgstr ""
 
@@ -6494,6 +6510,12 @@ msgid "Disabled PiP.\n"
 msgstr "PiP išjungtas.\n"
 
 msgid "Disabling Chkroot failed!"
+msgstr ""
+
+msgid "Disconnect"
+msgstr ""
+
+msgid "Disconnect this client"
 msgstr ""
 
 msgid "Disconnected"
@@ -6674,6 +6696,14 @@ msgstr ""
 msgid "Do you really want to delete this timer?"
 msgstr "Ar tikrai norite trinti šį laikmatį ?"
 
+#, python-format
+msgid "Do you really want to disable '%s'?"
+msgstr ""
+
+#, python-format
+msgid "Do you really want to disconnect '%s'?"
+msgstr ""
+
 msgid "Do you really want to exit?"
 msgstr "Ar tikrai norite užverti?"
 
@@ -6704,6 +6734,10 @@ msgstr "Ar tikrai norite pašalinti laikmatį %s?"
 
 #, python-format
 msgid "Do you really want to restart %s?"
+msgstr ""
+
+#, python-format
+msgid "Do you really want to restart the reader '%s'?"
 msgstr ""
 
 #, python-format
@@ -6994,6 +7028,12 @@ msgstr ""
 
 #, python-format
 msgid "ECM information for '%s'"
+msgstr ""
+
+msgid "ECM min / avg / max"
+msgstr ""
+
+msgid "ECM time"
 msgstr ""
 
 msgid "EPG"
@@ -7468,7 +7508,16 @@ msgstr "Įjungti tinklo srauto patikrinimą"
 msgid "Enable new GStreamer playback"
 msgstr "Įgalinkite naują \"GStreamer\" atkūrimą"
 
+msgid "Enable or disable readers and users"
+msgstr ""
+
+msgid "Enable or disable the selected entry"
+msgstr ""
+
 msgid "Enable or disable this network mount. Disabling the mount will not delete its definition."
+msgstr ""
+
+msgid "Enable or disable this reader"
 msgstr ""
 
 msgid "Enable or disable using HDMI-CEC."
@@ -7479,6 +7528,9 @@ msgstr "Įjungti panikos mygtuką"
 
 msgid "Enable preview"
 msgstr "Įjungti peržiūrą"
+
+msgid "Enable reader"
+msgstr ""
 
 msgid "Enable remote receiver to be tried to tune into services that can't be tuned into locally (e.g. tuner is occupied or service type is unavailable on the local tuner). Specify complete URL including http:// and port number (normally ...:8001), e.g. http://second_receiver:8001."
 msgstr "Įjungti nuotolinį enigma2 imtuvą, kad žiūrėti kanalus, kurie negali būti priimti lokaliai (pvz., imtuvas užimtas, arba vietiniam imtuvui kanalas nepasiekiamas). Nurodykite pilną internetinį adresą, įskaitant http:// ir prievado numerį (paprastai ...:8001), pvz., http://antrasis_imuvas:8001."
@@ -10120,6 +10172,9 @@ msgstr "Piktogramos"
 msgid "Idle Time: "
 msgstr "Laukimo laikas: "
 
+msgid "Idle time"
+msgstr ""
+
 msgid "Ido"
 msgstr "Ido"
 
@@ -10677,6 +10732,9 @@ msgstr "Neteisinga vieta"
 msgid "Invalid original movie location."
 msgstr ""
 
+msgid "Invalid response."
+msgstr ""
+
 msgid "Invalid swap file size."
 msgstr ""
 
@@ -11124,6 +11182,9 @@ msgstr ""
 msgid "Last 90 days"
 msgstr ""
 
+msgid "Last ECM times"
+msgstr ""
+
 msgid "Last config"
 msgstr "Paskutinė konfigūracija"
 
@@ -11408,6 +11469,9 @@ msgid "Load"
 msgstr "Įkėlimas"
 
 msgid "Load EPG Cache"
+msgstr ""
+
+msgid "Load balancer value"
 msgstr ""
 
 msgid "Load play list"
@@ -13341,6 +13405,9 @@ msgstr ""
 msgid "No log files found so debug logs are unavailable!"
 msgstr "Žurnalo failų nerasta, todėl derinimo žurnalai nepasiekiami!"
 
+msgid "No longer active"
+msgstr ""
+
 msgid "No maintenance candidates found."
 msgstr ""
 
@@ -13774,7 +13841,13 @@ msgstr ""
 msgid "OSCamInfo Capability Actions"
 msgstr ""
 
+msgid "OSCamInfo Details Actions"
+msgstr ""
+
 msgid "OSCamInfo Log Actions"
+msgstr ""
+
+msgid "OSCamInfo Readers and Users Actions"
 msgstr ""
 
 #, python-format
@@ -13782,6 +13855,10 @@ msgid "OSCamInfo: %s Entitlements for '%s'"
 msgstr ""
 
 msgid "OSCamInfo: Capabilities"
+msgstr ""
+
+#, python-format
+msgid "OSCamInfo: Details for '%s'"
 msgstr ""
 
 #, python-format
@@ -13838,6 +13915,9 @@ msgstr "Aštuntainį"
 
 msgid "Off"
 msgstr "Išjungta"
+
+msgid "Offline"
+msgstr ""
 
 msgid "Offline decode delay (ms)"
 msgstr "Dekodavimo delsa neprisijungus (ms)"
@@ -13910,6 +13990,9 @@ msgstr ""
 
 msgid "Online software update"
 msgstr "Programinės įrangos atnaujinimas internetu"
+
+msgid "Online time"
+msgstr ""
 
 msgid "Online update of your %s %s software."
 msgstr "%s %s programinės įrangos atnaujinimas internetu."
@@ -14587,11 +14670,17 @@ msgstr "Pauzė"
 msgid "Pause movie at end"
 msgstr "Sustabdyti filmą pabaigoje"
 
+msgid "Pause or resume automatic updates"
+msgstr ""
+
 msgid "Pause playback"
 msgstr "Pristabdyti atkūrimą"
 
 msgid "Pause/Continue playback"
 msgstr "Pristabdyti/tęsti atkūrimą"
+
+msgid "Paused"
+msgstr ""
 
 msgid "Pausing"
 msgstr "Pristabdoma"
@@ -16074,6 +16163,12 @@ msgstr ""
 msgid "Reader"
 msgstr "Skaitytuvas"
 
+msgid "Readers"
+msgstr ""
+
+msgid "Readers/Users"
+msgstr ""
+
 msgid "Reading media information timed out."
 msgstr ""
 
@@ -16980,6 +17075,9 @@ msgstr "Paleisti tinklą ir pajungimus iš naujo"
 
 msgid "Restart network with current setup"
 msgstr "Paleisti tinklą iš naujo su dabartiniais nustatymais"
+
+msgid "Restart reader"
+msgstr ""
 
 msgid "Restart test"
 msgstr "Kartoti testą"
@@ -19455,6 +19553,9 @@ msgstr "Paslauga '%s' ištrinta."
 msgid "Service '%s' is already defined."
 msgstr "Paslauga '%s' jau apibrėžta."
 
+msgid "Service ID"
+msgstr "Kanalo ID"
+
 msgid "Service ID (SID)"
 msgstr "Kanalo ID (SID)"
 
@@ -19465,6 +19566,9 @@ msgid "Service Information Actions"
 msgstr ""
 
 msgid "Service List Appearance"
+msgstr ""
+
+msgid "Service Options"
 msgstr ""
 
 msgid "Service Scan"
@@ -20424,6 +20528,9 @@ msgstr ""
 msgid "Show encryption information in the InfoBar (when supported by the skin)."
 msgstr "Info uostoje rodyti kodavimo informaciją (kai tą palaiko tema)."
 
+msgid "Show entitlements"
+msgstr ""
+
 msgid "Show event details"
 msgstr "Rodyti įvykio detales"
 
@@ -20574,6 +20681,12 @@ msgstr "Rodyti pranešimą, kai kanalų importas nepavyko"
 
 msgid "Show notification when import channels was successful"
 msgstr "Rodyti pranešimą, kai kanalų importas pavyko"
+
+msgid "Show only lines containing specific text"
+msgstr ""
+
+msgid "Show only lines containing this text (leave empty for all):"
+msgstr ""
 
 msgid "Show or hide empty slots"
 msgstr ""
@@ -22200,6 +22313,9 @@ msgstr "Perjungti iš garso į subtitrų puslapį < >"
 msgid "Switch between file list/play list"
 msgstr "Perjungti iš failų sąrašo į grojaraštį"
 
+msgid "Switch between readers and users"
+msgstr ""
+
 msgid "Switch config"
 msgstr "Perjungti konfigūraciją"
 
@@ -22791,6 +22907,9 @@ msgstr ""
 
 msgid "The command to wake from Standby will be sent multiple times."
 msgstr "Komanda, pažadinama iš laukimo režimo, bus išsiųsta kelis kartus."
+
+msgid "The command was not executed because the WebIF is read-only."
+msgstr ""
 
 msgid "The companion file changed or belongs to a movie again."
 msgstr ""
@@ -25076,6 +25195,9 @@ msgstr "Vartotojas"
 
 msgid "Username (httpuser)"
 msgstr "Vartotojo vardas (httpuser)"
+
+msgid "Users"
+msgstr ""
 
 msgid "Using automatic address"
 msgstr "Automatinio adreso naudojimas"
@@ -30970,9 +31092,6 @@ msgstr "®"
 
 #~ msgid "Previous Picture"
 #~ msgstr "Ankstesnis paveikslėlis"
-
-#~ msgid "Service ID"
-#~ msgstr "Kanalo ID"
 
 #~ msgid "Service info - ECM Info"
 #~ msgstr "Kanalo info - ECM info"
