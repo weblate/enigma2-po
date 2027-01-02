@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenATV Enigma2\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-30 14:56+0000\n"
+"POT-Creation-Date: 2027-01-02 21:01+0000\n"
 "PO-Revision-Date: 2026-12-31 19:53+0000\n"
 "Last-Translator: Milan Koljanin <milan58@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Croatian <https://hosted.weblate.org/projects/openatv/enigma2-7-0-po/hr/>\n"
@@ -771,6 +771,10 @@ msgstr "'%s' je odspojen."
 #, python-format
 msgid "'%s' uses enterprise authentication (802.1X). Networks like this cannot be set up here, they have to be configured manually in wpa_supplicant.conf."
 msgstr "'%s' koristi autentifikaciju za poduzeća (802.1X). Mreže poput ove se ovdje ne mogu postaviti, one se moraju ručno konfigurirati u wpa_supplicant.conf."
+
+#, python-format
+msgid "'%s' was not changed."
+msgstr ""
 
 msgid "'Handle Standby from TV' has a higher priority than 'Handle input from TV'."
 msgstr "'Rukovati stanjem pripravnosti sa TV-a' ima veći prioritet od 'Rukovanje ulazom sa TV-a'."
@@ -2050,6 +2054,9 @@ msgstr "Anonimizuj IP adrese klijenata"
 msgid "Another swap operation is still running."
 msgstr "Još jedna zamjena je u tijeku."
 
+msgid "Answered by"
+msgstr ""
+
 msgid "Antarctica"
 msgstr "Antarctica"
 
@@ -3126,6 +3133,9 @@ msgstr "C/T ulaz"
 msgid "C/T input switching"
 msgstr "Prebacivanje C/T ulaza"
 
+msgid "CAID:ProvID"
+msgstr ""
+
 msgid "CCD-Width"
 msgstr "CCD-Širina"
 
@@ -4106,6 +4116,9 @@ msgstr "Očisti redoslijed reprodukcije"
 
 msgid "Clear search"
 msgstr "Očisti pretraživanje"
+
+msgid "Clear the displayed log"
+msgstr ""
 
 msgid "Clear the logs for this timer"
 msgstr "Izbrišite zapisnike za ovaj mjerač vremena"
@@ -6469,6 +6482,9 @@ msgstr "Onemogućavanje profila operatora"
 msgid "Disable previews, start them manually, or start after resting on a movie. Automatic previews access movie storage and do not interrupt timeshift or an already playing movie."
 msgstr "Onemogući pregled, pokreni ih ručno ili pokreni nakon što se film zaustavi. Automatski pregledi pristupaju spremištu filmova i ne prekidaju pomicanje u vremenu ili već pokrenut film."
 
+msgid "Disable reader"
+msgstr ""
+
 msgid "Disable saved Wi-Fi network"
 msgstr "Onemogući spremljenu Wi-Fi mrežu"
 
@@ -6497,6 +6513,12 @@ msgstr "Isključi PiP.\n"
 
 msgid "Disabling Chkroot failed!"
 msgstr "Onemogućavanje Chkroota nije uspjelo!"
+
+msgid "Disconnect"
+msgstr ""
+
+msgid "Disconnect this client"
+msgstr ""
 
 msgid "Disconnected"
 msgstr "Isključeno"
@@ -6676,6 +6698,14 @@ msgstr ""
 msgid "Do you really want to delete this timer?"
 msgstr "Želite li stvarno izbrisati ovaj mjerač vremena?"
 
+#, python-format
+msgid "Do you really want to disable '%s'?"
+msgstr ""
+
+#, python-format
+msgid "Do you really want to disconnect '%s'?"
+msgstr ""
+
 msgid "Do you really want to exit?"
 msgstr "Želite li stvarno izaći?"
 
@@ -6709,6 +6739,10 @@ msgstr "Želite li doista ukloniti mjerač vremena za %s?"
 #, python-format
 msgid "Do you really want to restart %s?"
 msgstr "Stvarno želiš ponovno pokrenuti %s?"
+
+#, python-format
+msgid "Do you really want to restart the reader '%s'?"
+msgstr ""
 
 #, python-format
 msgid ""
@@ -7002,6 +7036,12 @@ msgstr "ECM info"
 #, python-format
 msgid "ECM information for '%s'"
 msgstr "ECM info za '%s'"
+
+msgid "ECM min / avg / max"
+msgstr ""
+
+msgid "ECM time"
+msgstr ""
 
 msgid "EPG"
 msgstr "EPG"
@@ -7475,8 +7515,17 @@ msgstr "Omogućivanje provjere mrežnog prometa"
 msgid "Enable new GStreamer playback"
 msgstr "Omogućite novu GStreamer reprodukciju"
 
+msgid "Enable or disable readers and users"
+msgstr ""
+
+msgid "Enable or disable the selected entry"
+msgstr ""
+
 msgid "Enable or disable this network mount. Disabling the mount will not delete its definition."
 msgstr "Omogući ili onemogući ovu mrežnu montažu. Onemogućavanje montaže neće izbrisati njezinu definiciju."
+
+msgid "Enable or disable this reader"
+msgstr ""
 
 msgid "Enable or disable using HDMI-CEC."
 msgstr "Omogućite ili onemogućite pomoću HDMI-CEC."
@@ -7486,6 +7535,9 @@ msgstr "Omogući dugme za paniku"
 
 msgid "Enable preview"
 msgstr "Omogući pretpregled"
+
+msgid "Enable reader"
+msgstr ""
 
 msgid "Enable remote receiver to be tried to tune into services that can't be tuned into locally (e.g. tuner is occupied or service type is unavailable on the local tuner). Specify complete URL including http:// and port number (normally ...:8001), e.g. http://second_receiver:8001."
 msgstr "Omogući da se udaljeni prijemnik pokuša ugađati na servise koji se ne mogu lokalno uključiti (npr. tjuner je zauzet ili tip servisa nije dostupan na lokalnom tjuneru). Navedite kompletnu URL adresu uključujući http:// i broj porta (obično ...:8001), npr. http://second_receiver:8001."
@@ -10125,6 +10177,9 @@ msgstr "Ikona"
 msgid "Idle Time: "
 msgstr "Vrijeme mirovanja: "
 
+msgid "Idle time"
+msgstr ""
+
 msgid "Ido"
 msgstr "Ido"
 
@@ -10682,6 +10737,9 @@ msgstr "Nevažeća lokacija!"
 msgid "Invalid original movie location."
 msgstr "Nevažeća izvorišna lokacija filma."
 
+msgid "Invalid response."
+msgstr ""
+
 msgid "Invalid swap file size."
 msgstr "Nevažeća veličina datoteke za zamjenu."
 
@@ -11129,6 +11187,9 @@ msgstr "Zadnjih 7 dana"
 msgid "Last 90 days"
 msgstr "Zadnjih 90 dana"
 
+msgid "Last ECM times"
+msgstr ""
+
 msgid "Last config"
 msgstr "Poslednji konfig"
 
@@ -11414,6 +11475,9 @@ msgstr "Učitavanje"
 
 msgid "Load EPG Cache"
 msgstr "Učitajte EPG predmemoriju"
+
+msgid "Load balancer value"
+msgstr ""
 
 msgid "Load play list"
 msgstr "Učitaj popis za reprodukciju"
@@ -13353,6 +13417,9 @@ msgstr "Nisu pronađene lokalne slike."
 msgid "No log files found so debug logs are unavailable!"
 msgstr "Nisu pronađene datoteke dnevnika pa zapisnici za otklanjanje pogrešaka nisu dostupni!"
 
+msgid "No longer active"
+msgstr ""
+
 msgid "No maintenance candidates found."
 msgstr "Nema kandidata za održavanje."
 
@@ -13786,8 +13853,14 @@ msgstr "OSCamInfo Radnja"
 msgid "OSCamInfo Capability Actions"
 msgstr "OSCamInfo Mogućnosti Akcije"
 
+msgid "OSCamInfo Details Actions"
+msgstr ""
+
 msgid "OSCamInfo Log Actions"
 msgstr "OSCamInfo Log Radnja"
+
+msgid "OSCamInfo Readers and Users Actions"
+msgstr ""
 
 #, python-format
 msgid "OSCamInfo: %s Entitlements for '%s'"
@@ -13795,6 +13868,10 @@ msgstr "OSCamInfo: %s Prava za '%s'"
 
 msgid "OSCamInfo: Capabilities"
 msgstr "OSCamInfo: Mogućnosti"
+
+#, python-format
+msgid "OSCamInfo: Details for '%s'"
+msgstr ""
 
 #, python-format
 msgid "OSCamInfo: Entitlements for '%s'"
@@ -13850,6 +13927,9 @@ msgstr "Octal"
 
 msgid "Off"
 msgstr "Isklj"
+
+msgid "Offline"
+msgstr ""
 
 msgid "Offline decode delay (ms)"
 msgstr "Kašnjenje izvanmrežnog dekodiranja (ms)"
@@ -13922,6 +14002,9 @@ msgstr "Online priručnik"
 
 msgid "Online software update"
 msgstr "Mrežno ažuriranje softvera"
+
+msgid "Online time"
+msgstr ""
 
 msgid "Online update of your %s %s software."
 msgstr "Mrežno ažuriranje vašeg %s %s softvera."
@@ -14599,11 +14682,17 @@ msgstr "Pauza"
 msgid "Pause movie at end"
 msgstr "Pauza na kraju filma"
 
+msgid "Pause or resume automatic updates"
+msgstr ""
+
 msgid "Pause playback"
 msgstr "Pauza reprodukcije"
 
 msgid "Pause/Continue playback"
 msgstr "Pauza/Nastavi reprodukciju"
+
+msgid "Paused"
+msgstr ""
 
 msgid "Pausing"
 msgstr "Pauziranje"
@@ -16086,6 +16175,12 @@ msgstr "Čitanje/Pisanje"
 msgid "Reader"
 msgstr "Čitač"
 
+msgid "Readers"
+msgstr ""
+
+msgid "Readers/Users"
+msgstr ""
+
 msgid "Reading media information timed out."
 msgstr "Čitanje informacija o mediju je isteklo."
 
@@ -16994,6 +17089,9 @@ msgstr "Ponovo pokreni mrežu i ponovo uspostavi vezu"
 
 msgid "Restart network with current setup"
 msgstr "Ponovo pokreni mrežu sa trenutnim podešavanjem"
+
+msgid "Restart reader"
+msgstr ""
 
 msgid "Restart test"
 msgstr "Ponovo pokreni test"
@@ -19468,6 +19566,9 @@ msgstr "Kanal '%s' izbrisati."
 msgid "Service '%s' is already defined."
 msgstr "Kanal '%s' je već definisan."
 
+msgid "Service ID"
+msgstr ""
+
 msgid "Service ID (SID)"
 msgstr "Servis ID (SID)"
 
@@ -19479,6 +19580,9 @@ msgstr "Servis Info Radnja"
 
 msgid "Service List Appearance"
 msgstr "Izgled popisa usluga"
+
+msgid "Service Options"
+msgstr ""
 
 msgid "Service Scan"
 msgstr "Skeniranje usluge"
@@ -20443,6 +20547,9 @@ msgstr "Pokaži tokom rada"
 msgid "Show encryption information in the InfoBar (when supported by the skin)."
 msgstr "Pokaži info o kodiranju na Info Traci (kada ih skin podržava)."
 
+msgid "Show entitlements"
+msgstr ""
+
 msgid "Show event details"
 msgstr "Pokaži detalje događaja"
 
@@ -20593,6 +20700,12 @@ msgstr "Prikaži obaviještenja kada uvoz kanala nije bio uspješan"
 
 msgid "Show notification when import channels was successful"
 msgstr "Prikaži obaviještenja kada su kanali uvoza bili uspješni"
+
+msgid "Show only lines containing specific text"
+msgstr ""
+
+msgid "Show only lines containing this text (leave empty for all):"
+msgstr ""
 
 msgid "Show or hide empty slots"
 msgstr "Prikaži ili sakrij prazna mjesta"
@@ -22219,6 +22332,9 @@ msgstr "Prebacivanje između Audio-, Titl stranice"
 msgid "Switch between file list/play list"
 msgstr "Prebacivanje datoteka spiska/spisak reprodukcije"
 
+msgid "Switch between readers and users"
+msgstr ""
+
 msgid "Switch config"
 msgstr "Konfig zamjene"
 
@@ -22822,6 +22938,9 @@ msgstr ""
 
 msgid "The command to wake from Standby will be sent multiple times."
 msgstr "Naredba za buđenje iz pripravnog načina bit će poslana više puta."
+
+msgid "The command was not executed because the WebIF is read-only."
+msgstr ""
 
 msgid "The companion file changed or belongs to a movie again."
 msgstr "Prateća datoteka se promijenila ili opet pripada nekom filmu."
@@ -25115,6 +25234,9 @@ msgstr "Ime korisnika"
 
 msgid "Username (httpuser)"
 msgstr "Ime korisnika (httpuser)"
+
+msgid "Users"
+msgstr ""
 
 msgid "Using automatic address"
 msgstr "Korišćenje auto adrese"
