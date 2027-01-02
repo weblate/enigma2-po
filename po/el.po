@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenATV Enigma2 Official Greek Translation\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-30 14:56+0000\n"
+"POT-Creation-Date: 2027-01-02 21:01+0000\n"
 "PO-Revision-Date: 2026-12-28 16:07+0000\n"
 "Last-Translator: MCelliotG <mcelliotg@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Greek <https://hosted.weblate.org/projects/openatv/enigma2-7-0-po/el/>\n"
@@ -732,6 +732,10 @@ msgstr "Το '%s' αποπροσαρτήθηκε."
 #, python-format
 msgid "'%s' uses enterprise authentication (802.1X). Networks like this cannot be set up here, they have to be configured manually in wpa_supplicant.conf."
 msgstr "Το '%s' χρησιμοποιεί επιχειρησιακή αυθεντικοποίηση (802.1X). Τέτοιου είδους δίκτυα δεν μπορούν να ρυθμιστούν εδώ, πρέπει να ρυθμιστούν χειροκίνητα στο wpa_supplicant.conf."
+
+#, python-format
+msgid "'%s' was not changed."
+msgstr ""
 
 msgid "'Handle Standby from TV' has a higher priority than 'Handle input from TV'."
 msgstr "Ο 'χειρισμός αναμονής από την TV' έχει μεγαλύτερη προτεραιότητα από τον 'χειρισμό εισόδου από την TV'."
@@ -2011,6 +2015,9 @@ msgstr "Ανωνυμοποίηση IP πελατών"
 msgid "Another swap operation is still running."
 msgstr "Μία άλλη λειτουργία swap είναι ακόμα σε εκτέλεση."
 
+msgid "Answered by"
+msgstr ""
+
 msgid "Antarctica"
 msgstr "Ανταρκτική"
 
@@ -3086,6 +3093,9 @@ msgstr "C/T είσοδος"
 msgid "C/T input switching"
 msgstr "C/T αλλαγή εισόδου"
 
+msgid "CAID:ProvID"
+msgstr ""
+
 msgid "CCD-Width"
 msgstr "Πλάτος CCD"
 
@@ -4066,6 +4076,9 @@ msgstr "Εκκαθάριση ουράς αναπαραγωγής"
 
 msgid "Clear search"
 msgstr "Εκκαθάριση αναζήτησης"
+
+msgid "Clear the displayed log"
+msgstr ""
 
 msgid "Clear the logs for this timer"
 msgstr "Εκκαθάριση καταγραφών για αυτόν τον χρονοδιακόπτη"
@@ -6425,6 +6438,9 @@ msgstr "Απενεργοποίηση προφίλ παρόχου"
 msgid "Disable previews, start them manually, or start after resting on a movie. Automatic previews access movie storage and do not interrupt timeshift or an already playing movie."
 msgstr "Απενεργοποίηση προεπισκοπήσεων, χειροκίνητη εκκίνησή τους ή έναρξη μετά την παραμονή σε μία ταινία. Οι αυτόματες προεπισκοπήσεις έχουν πρόσβαση στον χώρο αποθήκευσης και δεν διακόπτουν τη χρονομετατόπιση ή μία ταινία που ήδη αναπαράγεται."
 
+msgid "Disable reader"
+msgstr ""
+
 msgid "Disable saved Wi-Fi network"
 msgstr "Απενεργοποίηση αποθηκευμένου δικτύου Wi-Fi"
 
@@ -6453,6 +6469,12 @@ msgstr "Το PiP απενεργοποιήθηκε.\n"
 
 msgid "Disabling Chkroot failed!"
 msgstr "Η απενεργοποίηση του Chkroot απέτυχε!"
+
+msgid "Disconnect"
+msgstr ""
+
+msgid "Disconnect this client"
+msgstr ""
 
 msgid "Disconnected"
 msgstr "Αποσυνδεδεμένο"
@@ -6632,6 +6654,14 @@ msgstr ""
 msgid "Do you really want to delete this timer?"
 msgstr "Θέλετε σίγουρα να διαγραφεί αυτός ο χρονοδιακόπτης;"
 
+#, python-format
+msgid "Do you really want to disable '%s'?"
+msgstr ""
+
+#, python-format
+msgid "Do you really want to disconnect '%s'?"
+msgstr ""
+
 msgid "Do you really want to exit?"
 msgstr "Θέλετε σίγουρα να γίνει έξοδος;"
 
@@ -6665,6 +6695,10 @@ msgstr "Θέλετε σίγουρα να διαγραφεί ο χρονοδια�
 #, python-format
 msgid "Do you really want to restart %s?"
 msgstr "Θέλετε σίγουρα να γίνει επανεκκίνηση του %s;"
+
+#, python-format
+msgid "Do you really want to restart the reader '%s'?"
+msgstr ""
 
 #, python-format
 msgid ""
@@ -6957,6 +6991,12 @@ msgstr "Πληροφορίες ECM"
 #, python-format
 msgid "ECM information for '%s'"
 msgstr "Πληροφορίες ECM για το '%s'"
+
+msgid "ECM min / avg / max"
+msgstr ""
+
+msgid "ECM time"
+msgstr ""
 
 msgid "EPG"
 msgstr "EPG"
@@ -7429,8 +7469,17 @@ msgstr "Ενεργοποίηση ελέγχου κίνησης δικτύου"
 msgid "Enable new GStreamer playback"
 msgstr "Ενεργοποίηση νέας GStreamer αναπαραγωγής"
 
+msgid "Enable or disable readers and users"
+msgstr ""
+
+msgid "Enable or disable the selected entry"
+msgstr ""
+
 msgid "Enable or disable this network mount. Disabling the mount will not delete its definition."
 msgstr "Ενεργοποίηση ή απενεργοποίηση αυτής της προσάρτησης δικτύου. Η απενεργοποίηση δεν διαγράφει τον ορισμό της."
+
+msgid "Enable or disable this reader"
+msgstr ""
 
 msgid "Enable or disable using HDMI-CEC."
 msgstr "Ενεργοποίηση ή απενεργοποίηση του HDMI-CEC."
@@ -7440,6 +7489,9 @@ msgstr "Ενεργοποίηση πλήκτρου πανικού"
 
 msgid "Enable preview"
 msgstr "Ενεργοποίηση προεπισκόπησης"
+
+msgid "Enable reader"
+msgstr ""
 
 msgid "Enable remote receiver to be tried to tune into services that can't be tuned into locally (e.g. tuner is occupied or service type is unavailable on the local tuner). Specify complete URL including http:// and port number (normally ...:8001), e.g. http://second_receiver:8001."
 msgstr "Χρήση απομακρυσμένου enigma2 δέκτη για υπηρεσίες που δεν δύναται να συντονιστούν τοπικά (π.χ. το tuner είναι απασχολημένο ή ο τύπος της υπηρεσίας δεν είναι διαθέσιμος στο τοπικό tuner). Πρέπει να οριστεί μία διεύθυνση URL που να συμπεριλαμβάνει το http:// και τον αριθμό θύρας (συνήθως ...:8001), π.χ. http://δεύτερος_δέκτης:8001."
@@ -10076,6 +10128,9 @@ msgstr "Εικονίδια"
 msgid "Idle Time: "
 msgstr "Χρόνος αδράνειας: "
 
+msgid "Idle time"
+msgstr ""
+
 msgid "Ido"
 msgstr "Ίντο"
 
@@ -10633,6 +10688,9 @@ msgstr "Μη έγκυρη τοποθεσία!"
 msgid "Invalid original movie location."
 msgstr "Μη έγκυρη αρχική θέση ταινιών."
 
+msgid "Invalid response."
+msgstr ""
+
 msgid "Invalid swap file size."
 msgstr "Μη έγκυρο μέγεθος αρχείου swap."
 
@@ -11079,6 +11137,9 @@ msgstr "Τελευταίες 7 ημέρες"
 msgid "Last 90 days"
 msgstr "Τελευταίες 90 ημέρες"
 
+msgid "Last ECM times"
+msgstr ""
+
 msgid "Last config"
 msgstr "Τελευταία ρύθμιση"
 
@@ -11364,6 +11425,9 @@ msgstr "Φόρτωση"
 
 msgid "Load EPG Cache"
 msgstr "Φόρτωση αποθηκευμένου EPG"
+
+msgid "Load balancer value"
+msgstr ""
 
 msgid "Load play list"
 msgstr "Φόρτωση λίστας αναπαραγωγής"
@@ -13300,6 +13364,9 @@ msgstr "Δεν βρέθηκαν τοπικά images."
 msgid "No log files found so debug logs are unavailable!"
 msgstr "Δεν βρέθηκαν αρχεία αποσφαλμάτωσης και έτσι οι καταγραφές δεν είναι διαθέσιμες!"
 
+msgid "No longer active"
+msgstr ""
+
 msgid "No maintenance candidates found."
 msgstr "Δεν βρέθηκαν υποψήφια για συντήρηση."
 
@@ -13733,8 +13800,14 @@ msgstr "Ενέργειες πληροφοριών OSCam"
 msgid "OSCamInfo Capability Actions"
 msgstr "Ενέργειες δυνατοτήτων του OSCamInfo"
 
+msgid "OSCamInfo Details Actions"
+msgstr ""
+
 msgid "OSCamInfo Log Actions"
 msgstr "Ενέργειες καταγραφής πληροφοριών OSCam"
+
+msgid "OSCamInfo Readers and Users Actions"
+msgstr ""
 
 #, python-format
 msgid "OSCamInfo: %s Entitlements for '%s'"
@@ -13742,6 +13815,10 @@ msgstr "OSCamInfo: %s Entitlements για το '%s'"
 
 msgid "OSCamInfo: Capabilities"
 msgstr "OSCamInfo: δυνατότητες"
+
+#, python-format
+msgid "OSCamInfo: Details for '%s'"
+msgstr ""
 
 #, python-format
 msgid "OSCamInfo: Entitlements for '%s'"
@@ -13797,6 +13874,9 @@ msgstr "Οκταδικό"
 
 msgid "Off"
 msgstr "Κλειστό"
+
+msgid "Offline"
+msgstr ""
 
 msgid "Offline decode delay (ms)"
 msgstr "Καθυστέρηση αποκωδικοποίησης εκτός σύνδεσης (ms)"
@@ -13869,6 +13949,9 @@ msgstr "Online εγχειρίδιο"
 
 msgid "Online software update"
 msgstr "Διαδικτυακή ενημέρωση λογισμικού"
+
+msgid "Online time"
+msgstr ""
 
 msgid "Online update of your %s %s software."
 msgstr "Διαδικτυακή ενημέρωση λογισμικού του %s %s σας."
@@ -14545,11 +14628,17 @@ msgstr "Παύση"
 msgid "Pause movie at end"
 msgstr "Παύση στο τέλος της ταινίας"
 
+msgid "Pause or resume automatic updates"
+msgstr ""
+
 msgid "Pause playback"
 msgstr "Παύση αναπαραγωγής"
 
 msgid "Pause/Continue playback"
 msgstr "Παύση/Συνέχιση αναπαραγωγής"
+
+msgid "Paused"
+msgstr ""
 
 msgid "Pausing"
 msgstr "Σε παύση"
@@ -16026,6 +16115,12 @@ msgstr "Ανάγνωση/εγγραφή"
 msgid "Reader"
 msgstr "Αναγνώστης"
 
+msgid "Readers"
+msgstr ""
+
+msgid "Readers/Users"
+msgstr ""
+
 msgid "Reading media information timed out."
 msgstr "Η χρόνος ανάγνωσης των πληροφοριών πολυμέσων έληξε."
 
@@ -16933,6 +17028,9 @@ msgstr "Επανεκκίνηση δικτύου και επαναπροσάρτ�
 
 msgid "Restart network with current setup"
 msgstr "Επανεκκίνηση δικτύου με τις τρέχουσες ρυθμίσεις"
+
+msgid "Restart reader"
+msgstr ""
 
 msgid "Restart test"
 msgstr "Επανεκκίνηση ελέγχου"
@@ -19403,6 +19501,9 @@ msgstr "Η υπηρεσία '%s' διαγράφτηκε."
 msgid "Service '%s' is already defined."
 msgstr "Η υπηρεσία '%s' έχει ήδη οριστεί."
 
+msgid "Service ID"
+msgstr "ID υπηρεσίας"
+
 msgid "Service ID (SID)"
 msgstr "Αναγνωριστικό υπηρεσίας (SID)"
 
@@ -19414,6 +19515,9 @@ msgstr "Ενέργειες πληροφοριών υπηρεσίας"
 
 msgid "Service List Appearance"
 msgstr "Εμφάνιση λίστας υπηρεσιών"
+
+msgid "Service Options"
+msgstr ""
 
 msgid "Service Scan"
 msgstr "Ανίχνευση υπηρεσιών"
@@ -20378,6 +20482,9 @@ msgstr "Εμφάνιση κατά τη λειτουργία"
 msgid "Show encryption information in the InfoBar (when supported by the skin)."
 msgstr "Εμφάνιση πληροφοριών κωδικοποίησης στη μπάρα πληροφοριών (αν υποστηρίζεται από το θέμα)."
 
+msgid "Show entitlements"
+msgstr ""
+
 msgid "Show event details"
 msgstr "Εμφάνιση λεπτομερειών προγράμματος"
 
@@ -20528,6 +20635,12 @@ msgstr "Εμφάνιση ειδοποίησης μετά από αποτυχία
 
 msgid "Show notification when import channels was successful"
 msgstr "Εμφάνιση ειδοποίησης μετά από επιτυχή εισαγωγή καναλιών"
+
+msgid "Show only lines containing specific text"
+msgstr ""
+
+msgid "Show only lines containing this text (leave empty for all):"
+msgstr ""
 
 msgid "Show or hide empty slots"
 msgstr "Εμφάνιση ή απόκρυψη κενών θέσεων"
@@ -22150,6 +22263,9 @@ msgstr "Αλλαγή μεταξύ ήχου-,Σελίδας Υπότιτλου"
 msgid "Switch between file list/play list"
 msgstr "Αλλαγή μεταξύ λίστας αρχείων/αναπαραγωγής"
 
+msgid "Switch between readers and users"
+msgstr ""
+
 msgid "Switch config"
 msgstr "Αλλαγή αρχείου ρυθμίσεων"
 
@@ -22753,6 +22869,9 @@ msgstr ""
 
 msgid "The command to wake from Standby will be sent multiple times."
 msgstr "Η εντολή επαναφοράς από την αναμονή θα σταλεί πολλές φορές."
+
+msgid "The command was not executed because the WebIF is read-only."
+msgstr ""
 
 msgid "The companion file changed or belongs to a movie again."
 msgstr "Τα συνοδευτικά αρχεία άλλαξαν ή ανήκουν σε μία ταινία ξανά."
@@ -25045,6 +25164,9 @@ msgstr "Όνομα χρήστη"
 
 msgid "Username (httpuser)"
 msgstr "Όνομα χρήστη (httpuser)"
+
+msgid "Users"
+msgstr ""
 
 msgid "Using automatic address"
 msgstr "Χρήση αυτόματης διεύθυνσης"
@@ -31655,9 +31777,6 @@ msgstr "®"
 
 #~ msgid "Previous Picture"
 #~ msgstr "Προηγούμενης εικόνα"
-
-#~ msgid "Service ID"
-#~ msgstr "ID υπηρεσίας"
 
 #~ msgid "Service info - ECM Info"
 #~ msgstr "Πληροφορίες υπηρεσίας - Πληροφορίες ECM"
