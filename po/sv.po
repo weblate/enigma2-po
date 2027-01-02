@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenATV Enigma2\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-30 14:56+0000\n"
+"POT-Creation-Date: 2027-01-02 21:01+0000\n"
 "PO-Revision-Date: 2027-01-02 20:57+0000\n"
 "Last-Translator: Daniel Nylander <yeagersthlm@gmail.com>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/openatv/enigma2-7-0-po/sv/>\n"
@@ -745,6 +745,10 @@ msgstr "”%s” avmonterades."
 #, python-format
 msgid "'%s' uses enterprise authentication (802.1X). Networks like this cannot be set up here, they have to be configured manually in wpa_supplicant.conf."
 msgstr "”%s” använder företagsautentisering (802.1X). Sådana nätverk kan inte konfigureras här utan måste konfigureras manuellt i wpa_supplicant.conf."
+
+#, python-format
+msgid "'%s' was not changed."
+msgstr ""
 
 msgid "'Handle Standby from TV' has a higher priority than 'Handle input from TV'."
 msgstr "\"Hantera standby från TV\" har högre prioritet än \"Hantera inmatning från TV\"."
@@ -2101,6 +2105,9 @@ msgstr "Anonymisera klient-IP-adresser"
 msgid "Another swap operation is still running."
 msgstr "En annan växlingsåtgärd pågår fortfarande."
 
+msgid "Answered by"
+msgstr ""
+
 msgid "Antarctica"
 msgstr "Antarktis"
 
@@ -3225,6 +3232,9 @@ msgstr "C/T-ingång"
 msgid "C/T input switching"
 msgstr "Växling av C/T-ingång"
 
+msgid "CAID:ProvID"
+msgstr ""
+
 msgid "CCD-Width"
 msgstr "CCD-bredd"
 
@@ -4242,6 +4252,9 @@ msgstr "Rensa uppspelningskö"
 
 msgid "Clear search"
 msgstr "Rensa sökning"
+
+msgid "Clear the displayed log"
+msgstr ""
 
 msgid "Clear the logs for this timer"
 msgstr "Rensa loggarna för den här timern"
@@ -6692,6 +6705,9 @@ msgstr "Inaktivera operatörsprofiler"
 msgid "Disable previews, start them manually, or start after resting on a movie. Automatic previews access movie storage and do not interrupt timeshift or an already playing movie."
 msgstr "Inaktivera förhandsvisningar, starta dem manuellt eller starta dem när markören stannar på en film. Automatiska förhandsvisningar läser från filmlagringen och avbryter inte tidsförskjutning eller en film som redan spelas upp."
 
+msgid "Disable reader"
+msgstr ""
+
 msgid "Disable saved Wi-Fi network"
 msgstr "Inaktivera sparat Wi-Fi-nätverk"
 
@@ -6722,6 +6738,12 @@ msgstr "Inaktiverad PiP.\n"
 
 msgid "Disabling Chkroot failed!"
 msgstr "Inaktivering av Chkroot misslyckades!"
+
+msgid "Disconnect"
+msgstr ""
+
+msgid "Disconnect this client"
+msgstr ""
 
 msgid "Disconnected"
 msgstr "Frånkopplad"
@@ -6911,6 +6933,14 @@ msgstr ""
 msgid "Do you really want to delete this timer?"
 msgstr "Vill du verkligen ta bort den här timern?"
 
+#, python-format
+msgid "Do you really want to disable '%s'?"
+msgstr ""
+
+#, python-format
+msgid "Do you really want to disconnect '%s'?"
+msgstr ""
+
 #
 msgid "Do you really want to exit?"
 msgstr "Vill du verkligen lämna?"
@@ -6947,6 +6977,10 @@ msgstr "Vill du verkligen ta bort timern för %s?"
 #, python-format
 msgid "Do you really want to restart %s?"
 msgstr "Vill du verkligen starta om %s?"
+
+#, python-format
+msgid "Do you really want to restart the reader '%s'?"
+msgstr ""
 
 #, python-format
 msgid ""
@@ -7259,6 +7293,12 @@ msgstr "ECM-information"
 #, python-format
 msgid "ECM information for '%s'"
 msgstr "ECM-information för ”%s”"
+
+msgid "ECM min / avg / max"
+msgstr ""
+
+msgid "ECM time"
+msgstr ""
 
 msgid "EPG"
 msgstr "EPG"
@@ -7755,8 +7795,17 @@ msgstr "Aktivera kontroll av nätverkstrafik"
 msgid "Enable new GStreamer playback"
 msgstr "Aktivera ny GStreamer-uppspelning"
 
+msgid "Enable or disable readers and users"
+msgstr ""
+
+msgid "Enable or disable the selected entry"
+msgstr ""
+
 msgid "Enable or disable this network mount. Disabling the mount will not delete its definition."
 msgstr "Aktivera eller inaktivera denna nätverksmontering. Om monteringen inaktiveras tas inte dess definition bort."
+
+msgid "Enable or disable this reader"
+msgstr ""
 
 msgid "Enable or disable using HDMI-CEC."
 msgstr "Aktivera eller inaktivera användning av HDMI-CEC."
@@ -7766,6 +7815,9 @@ msgstr "Aktivera panikknapp"
 
 msgid "Enable preview"
 msgstr "Aktivera förhandsgranskning"
+
+msgid "Enable reader"
+msgstr ""
 
 msgid "Enable remote receiver to be tried to tune into services that can't be tuned into locally (e.g. tuner is occupied or service type is unavailable on the local tuner). Specify complete URL including http:// and port number (normally ...:8001), e.g. http://second_receiver:8001."
 msgstr "Gör det möjligt att försöka lyssna på tjänster som inte kan lyssnas på lokalt (t.ex. om tunern är upptagen eller om tjänstetypen inte är tillgänglig på den lokala tunern) med en fjärrstyrd enigma2-mottagare. Ange fullständig URL inklusive http:// och portnummer (normalt ...:8001), t.ex. http://second_box:8001."
@@ -10512,6 +10564,9 @@ msgstr "Ikoner"
 msgid "Idle Time: "
 msgstr "Tomgångstid: "
 
+msgid "Idle time"
+msgstr ""
+
 msgid "Ido"
 msgstr "Ido"
 
@@ -11098,6 +11153,9 @@ msgstr "Ogiltig plats!"
 msgid "Invalid original movie location."
 msgstr "Ogiltig ursprunglig filmplats."
 
+msgid "Invalid response."
+msgstr ""
+
 msgid "Invalid swap file size."
 msgstr "Ogiltig storlek på växlingsfilen."
 
@@ -11559,6 +11617,9 @@ msgstr "Senaste 7 dagarna"
 msgid "Last 90 days"
 msgstr "Senaste 90 dagarna"
 
+msgid "Last ECM times"
+msgstr ""
+
 #
 msgid "Last config"
 msgstr "Senaste konfiguration"
@@ -11868,6 +11929,9 @@ msgstr "Ladda"
 
 msgid "Load EPG Cache"
 msgstr "Ladda EPG-cache"
+
+msgid "Load balancer value"
+msgstr ""
 
 #
 msgid "Load play list"
@@ -13899,6 +13963,9 @@ msgstr "Inga lokala avbildningar hittades."
 msgid "No log files found so debug logs are unavailable!"
 msgstr "Inga loggfiler hittades, så felsökningsloggar är inte tillgängliga!"
 
+msgid "No longer active"
+msgstr ""
+
 msgid "No maintenance candidates found."
 msgstr "Inga kandidater för underhåll hittades."
 
@@ -14358,8 +14425,14 @@ msgstr "OSCamInfo Åtgärder"
 msgid "OSCamInfo Capability Actions"
 msgstr "OSCamInfo-åtgärder för funktioner"
 
+msgid "OSCamInfo Details Actions"
+msgstr ""
+
 msgid "OSCamInfo Log Actions"
 msgstr "OSCamInfo Loggåtgärder"
+
+msgid "OSCamInfo Readers and Users Actions"
+msgstr ""
 
 #, python-format
 msgid "OSCamInfo: %s Entitlements for '%s'"
@@ -14367,6 +14440,10 @@ msgstr "OSCamInfo: %s rättigheter för '%s'"
 
 msgid "OSCamInfo: Capabilities"
 msgstr "OSCamInfo: Funktioner"
+
+#, python-format
+msgid "OSCamInfo: Details for '%s'"
+msgstr ""
 
 #, python-format
 msgid "OSCamInfo: Entitlements for '%s'"
@@ -14423,6 +14500,9 @@ msgstr "Oktal"
 #
 msgid "Off"
 msgstr "Av"
+
+msgid "Offline"
+msgstr ""
 
 msgid "Offline decode delay (ms)"
 msgstr "Avkodningsfördröjning offline (ms)"
@@ -14497,6 +14577,9 @@ msgstr "Handbok på nätet"
 
 msgid "Online software update"
 msgstr "Onlineuppdatering av programvara"
+
+msgid "Online time"
+msgstr ""
 
 #
 msgid "Online update of your %s %s software."
@@ -15196,11 +15279,17 @@ msgstr "Pausa"
 msgid "Pause movie at end"
 msgstr "Pausa filmen i slutet"
 
+msgid "Pause or resume automatic updates"
+msgstr ""
+
 msgid "Pause playback"
 msgstr "Pausa uppspelningen"
 
 msgid "Pause/Continue playback"
 msgstr "Pausa/Fortsätt uppspelning"
+
+msgid "Paused"
+msgstr ""
 
 msgid "Pausing"
 msgstr "Pausa"
@@ -16765,6 +16854,12 @@ msgstr "Läs/skriv"
 msgid "Reader"
 msgstr "Läsare"
 
+msgid "Readers"
+msgstr ""
+
+msgid "Readers/Users"
+msgstr ""
+
 msgid "Reading media information timed out."
 msgstr "Tidsgränsen för att läsa medieinformation överskreds."
 
@@ -17729,6 +17824,9 @@ msgstr "Starta om nätverket och montera om anslutningarna"
 
 msgid "Restart network with current setup"
 msgstr "Starta om nätverket med aktuell inställning"
+
+msgid "Restart reader"
+msgstr ""
 
 #
 msgid "Restart test"
@@ -20280,6 +20378,10 @@ msgstr "Tjänst '%s' borttagen."
 msgid "Service '%s' is already defined."
 msgstr "Tjänsten '%s' är redan definierad."
 
+#
+msgid "Service ID"
+msgstr "Kanal ID"
+
 msgid "Service ID (SID)"
 msgstr "Service-ID (SID)"
 
@@ -20291,6 +20393,9 @@ msgstr "Åtgärder för tjänsteinformation"
 
 msgid "Service List Appearance"
 msgstr "Utseende för tjänstelista"
+
+msgid "Service Options"
+msgstr ""
 
 msgid "Service Scan"
 msgstr "Tjänstesökning"
@@ -21288,6 +21393,9 @@ msgstr "Visas under drift"
 msgid "Show encryption information in the InfoBar (when supported by the skin)."
 msgstr "Visa krypteringsinformation i InfoBar (när det stöds av skinnet)."
 
+msgid "Show entitlements"
+msgstr ""
+
 #
 msgid "Show event details"
 msgstr "Visa händelsedetaljer"
@@ -21447,6 +21555,12 @@ msgstr "Visa meddelande när importen av kanaler inte lyckades"
 
 msgid "Show notification when import channels was successful"
 msgstr "Visa meddelande när importen av kanaler lyckades"
+
+msgid "Show only lines containing specific text"
+msgstr ""
+
+msgid "Show only lines containing this text (leave empty for all):"
+msgstr ""
 
 msgid "Show or hide empty slots"
 msgstr "Visa eller dölj tomma platser"
@@ -23156,6 +23270,9 @@ msgstr "Växla mellan ljud- och undertextvyn"
 msgid "Switch between file list/play list"
 msgstr "Växla mellan fillista och spellista"
 
+msgid "Switch between readers and users"
+msgstr ""
+
 msgid "Switch config"
 msgstr "Konfigurera omkopplaren"
 
@@ -23778,6 +23895,9 @@ msgstr ""
 
 msgid "The command to wake from Standby will be sent multiple times."
 msgstr "Kommandot att väcka från standby kommer att skickas flera gånger."
+
+msgid "The command was not executed because the WebIF is read-only."
+msgstr ""
 
 msgid "The companion file changed or belongs to a movie again."
 msgstr "Den tillhörande filen ändrades eller tillhör återigen en film."
@@ -26156,6 +26276,9 @@ msgstr "Användarnamn"
 
 msgid "Username (httpuser)"
 msgstr "Användarnamn (httpuser)"
+
+msgid "Users"
+msgstr ""
 
 msgid "Using automatic address"
 msgstr "Använda automatisk adressering"
@@ -32228,10 +32351,6 @@ msgstr "®"
 
 #~ msgid "NIM & Type"
 #~ msgstr "NIM & Typ"
-
-#
-#~ msgid "Service ID"
-#~ msgstr "Kanal ID"
 
 #, fuzzy
 #~ msgid "Service info - ECM Info"
