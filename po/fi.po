@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenATV Enigma2\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-30 14:56+0000\n"
+"POT-Creation-Date: 2027-01-02 21:01+0000\n"
 "PO-Revision-Date: 2027-01-01 20:52+0000\n"
 "Last-Translator: tomppaa <tomzza@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Finnish <https://hosted.weblate.org/projects/openatv/enigma2-7-0-po/fi/>\n"
@@ -726,6 +726,10 @@ msgstr "'%s' irrotettu."
 #, python-format
 msgid "'%s' uses enterprise authentication (802.1X). Networks like this cannot be set up here, they have to be configured manually in wpa_supplicant.conf."
 msgstr "'%s' käyttää yritystason todennusta (802.1X). Tällaisia verkkoja ei voi määrittää tässä, vaan ne on määritettävä manuaalisesti tiedostossa wpa_supplicant.conf."
+
+#, python-format
+msgid "'%s' was not changed."
+msgstr ""
 
 msgid "'Handle Standby from TV' has a higher priority than 'Handle input from TV'."
 msgstr "'Tottele sammutuskäskyä TV:ltä' korkeampi prioriteetti kuin 'Tottele tulo käskyä TV:ltä'."
@@ -2017,6 +2021,9 @@ msgstr "Anonyymi asiakas IP"
 msgid "Another swap operation is still running."
 msgstr "Toinen swap-toiminto on vielä käynnissä."
 
+msgid "Answered by"
+msgstr ""
+
 msgid "Antarctica"
 msgstr "Antarctica"
 
@@ -3092,6 +3099,9 @@ msgstr "C/T tulo"
 msgid "C/T input switching"
 msgstr "C/T tulon vaihto"
 
+msgid "CAID:ProvID"
+msgstr ""
+
 msgid "CCD-Width"
 msgstr "CCD-leveys"
 
@@ -4073,6 +4083,9 @@ msgstr "Tyhjennä toistojono"
 
 msgid "Clear search"
 msgstr "Tyhjennä haku"
+
+msgid "Clear the displayed log"
+msgstr ""
 
 msgid "Clear the logs for this timer"
 msgstr "Tyhjennä tämän ajastuksen lokit"
@@ -6432,6 +6445,9 @@ msgstr "Poista operaattori profiilit käytöstä"
 msgid "Disable previews, start them manually, or start after resting on a movie. Automatic previews access movie storage and do not interrupt timeshift or an already playing movie."
 msgstr "Poista esikatselut käytöstä, käynnistä ne käsin tai käynnistä ne, kun kohdistin on viipynyt elokuvalla. Automaattiset esikatselut käyttävät elokuvatallennustilaa eivätkä keskeytä ajansiirtoa tai jo toistettavaa elokuvaa."
 
+msgid "Disable reader"
+msgstr ""
+
 msgid "Disable saved Wi-Fi network"
 msgstr "Poista tallennettu Wi-Fi verkko käytöstä"
 
@@ -6460,6 +6476,12 @@ msgstr "Poista PiP Käytöstä.\n"
 
 msgid "Disabling Chkroot failed!"
 msgstr "Pysäyttäminen Chkroot epäonnistu!"
+
+msgid "Disconnect"
+msgstr ""
+
+msgid "Disconnect this client"
+msgstr ""
 
 msgid "Disconnected"
 msgstr "Yhteys katkaistu"
@@ -6639,6 +6661,14 @@ msgstr ""
 msgid "Do you really want to delete this timer?"
 msgstr "Haluatko poistaa tämän ajastuksen?"
 
+#, python-format
+msgid "Do you really want to disable '%s'?"
+msgstr ""
+
+#, python-format
+msgid "Do you really want to disconnect '%s'?"
+msgstr ""
+
 msgid "Do you really want to exit?"
 msgstr "Haluatko lopettaa?"
 
@@ -6672,6 +6702,10 @@ msgstr "Haluatko poistaa ajastuksen %s?"
 #, python-format
 msgid "Do you really want to restart %s?"
 msgstr "Haluatko varmasti käynnistää kohteen uudelleen %s?"
+
+#, python-format
+msgid "Do you really want to restart the reader '%s'?"
+msgstr ""
 
 #, python-format
 msgid ""
@@ -6964,6 +6998,12 @@ msgstr "ECM tiedot"
 #, python-format
 msgid "ECM information for '%s'"
 msgstr "ECM tiedot '%s'"
+
+msgid "ECM min / avg / max"
+msgstr ""
+
+msgid "ECM time"
+msgstr ""
 
 msgid "EPG"
 msgstr "Ohjelmaopas"
@@ -7436,8 +7476,17 @@ msgstr "Ota käyttöön verkkoliikenteen tarkistus"
 msgid "Enable new GStreamer playback"
 msgstr "Ota käyttöön uusi GStreamer toisto"
 
+msgid "Enable or disable readers and users"
+msgstr ""
+
+msgid "Enable or disable the selected entry"
+msgstr ""
+
 msgid "Enable or disable this network mount. Disabling the mount will not delete its definition."
 msgstr "Ota tämä verkkoliitos käyttöön tai poista se käytöstä. Liitoksen poistaminen käytöstä ei poista sen määrityksiä."
+
+msgid "Enable or disable this reader"
+msgstr ""
 
 msgid "Enable or disable using HDMI-CEC."
 msgstr "Ota HDMI CEC käyttöön tai poista se käytöstä."
@@ -7447,6 +7496,9 @@ msgstr "Ota käyttöön paniikkinäppäin"
 
 msgid "Enable preview"
 msgstr "Aktivoi esikatselu"
+
+msgid "Enable reader"
+msgstr ""
 
 msgid "Enable remote receiver to be tried to tune into services that can't be tuned into locally (e.g. tuner is occupied or service type is unavailable on the local tuner). Specify complete URL including http:// and port number (normally ...:8001), e.g. http://second_receiver:8001."
 msgstr "Salli vastaanottimen virittyä ulkopuolisiin vastaanottimiin (esim. jos viritin on varattu ja lähiverkon palvelu on saatavilla. Määrittele URL-osoite mukaan luettuna http:// ja portin numero (normaalisti :8001), esim. http://second_box:8001."
@@ -10083,6 +10135,9 @@ msgstr "Kuvake"
 msgid "Idle Time: "
 msgstr "Joutoaika: "
 
+msgid "Idle time"
+msgstr ""
+
 msgid "Ido"
 msgstr "Ido"
 
@@ -10645,6 +10700,9 @@ msgstr "Virheellinen sijainti!"
 msgid "Invalid original movie location."
 msgstr "Virheellinen alkuperäinen elokuva sijainti."
 
+msgid "Invalid response."
+msgstr ""
+
 msgid "Invalid swap file size."
 msgstr "Virheellinen swap tiedoston koko."
 
@@ -11091,6 +11149,9 @@ msgstr "Viimeiset 7 päivää"
 msgid "Last 90 days"
 msgstr "Viimeiset 90 päivää"
 
+msgid "Last ECM times"
+msgstr ""
+
 msgid "Last config"
 msgstr "Aiemmat arvot"
 
@@ -11376,6 +11437,9 @@ msgstr "Lataa"
 
 msgid "Load EPG Cache"
 msgstr "Lataa EPG välimuisti"
+
+msgid "Load balancer value"
+msgstr ""
 
 msgid "Load play list"
 msgstr "Lataa soittolista"
@@ -13316,6 +13380,9 @@ msgstr "Paikallisia imageja ei löytynyt."
 msgid "No log files found so debug logs are unavailable!"
 msgstr "Lokitiedostoja ei löytynyt, joten vianmääritys lokit eivät ole käytettävissä!"
 
+msgid "No longer active"
+msgstr ""
+
 msgid "No maintenance candidates found."
 msgstr "Ylläpitoehdokkaita ei löytynyt."
 
@@ -13753,8 +13820,14 @@ msgstr "OSCam toiminnot"
 msgid "OSCamInfo Capability Actions"
 msgstr "OSCamInfo Ominaisuuksien toiminnot"
 
+msgid "OSCamInfo Details Actions"
+msgstr ""
+
 msgid "OSCamInfo Log Actions"
 msgstr "OSCamInfo Loki tiedot"
+
+msgid "OSCamInfo Readers and Users Actions"
+msgstr ""
 
 #, python-format
 msgid "OSCamInfo: %s Entitlements for '%s'"
@@ -13762,6 +13835,10 @@ msgstr "OSCam tiedot: %s Valtuutukset '%s'"
 
 msgid "OSCamInfo: Capabilities"
 msgstr "OSCamInfo: kapasiteetti"
+
+#, python-format
+msgid "OSCamInfo: Details for '%s'"
+msgstr ""
 
 #, python-format
 msgid "OSCamInfo: Entitlements for '%s'"
@@ -13817,6 +13894,9 @@ msgstr "Oktaali"
 
 msgid "Off"
 msgstr "Pois"
+
+msgid "Offline"
+msgstr ""
 
 msgid "Offline decode delay (ms)"
 msgstr "Offline purkamisen viive (ms)"
@@ -13889,6 +13969,9 @@ msgstr "Netti Ohjekirja"
 
 msgid "Online software update"
 msgstr "Ohjelmistopäivitys internetin kautta"
+
+msgid "Online time"
+msgstr ""
 
 msgid "Online update of your %s %s software."
 msgstr "Päivitä %s %s:n ohjelmisto online-päivityksen kautta."
@@ -14565,11 +14648,17 @@ msgstr "Tauko"
 msgid "Pause movie at end"
 msgstr "Pysähdy tallenteen loppuun"
 
+msgid "Pause or resume automatic updates"
+msgstr ""
+
 msgid "Pause playback"
 msgstr "Keskeytä toisto"
 
 msgid "Pause/Continue playback"
 msgstr "Pysäytä/Jatka toistoa"
+
+msgid "Paused"
+msgstr ""
 
 msgid "Pausing"
 msgstr "Pause"
@@ -16046,6 +16135,12 @@ msgstr "Lue/kirjoita"
 msgid "Reader"
 msgstr "Lukija"
 
+msgid "Readers"
+msgstr ""
+
+msgid "Readers/Users"
+msgstr ""
+
 msgid "Reading media information timed out."
 msgstr "Mediatietojen lukeminen aikakatkaistiin."
 
@@ -16953,6 +17048,9 @@ msgstr "Uudelleenkäynnistä verkko ja uudelleen asenna yhteydet"
 
 msgid "Restart network with current setup"
 msgstr "Käynnistä verkkoyhteydet uudelleen"
+
+msgid "Restart reader"
+msgstr ""
 
 msgid "Restart test"
 msgstr "Testaa uudelleen"
@@ -19436,6 +19534,9 @@ msgstr "Kanava '%s' poistettu."
 msgid "Service '%s' is already defined."
 msgstr "Kanava '%s' on jo määritelty."
 
+msgid "Service ID"
+msgstr "Kanavan ID"
+
 msgid "Service ID (SID)"
 msgstr "Kanava ID (SID)"
 
@@ -19447,6 +19548,9 @@ msgstr "Kanavan Tiedot Toiminnot"
 
 msgid "Service List Appearance"
 msgstr "Kanava listan ulkoasu"
+
+msgid "Service Options"
+msgstr ""
 
 msgid "Service Scan"
 msgstr "Kanavahaku"
@@ -20413,6 +20517,9 @@ msgstr "Näytä käytön aikana"
 msgid "Show encryption information in the InfoBar (when supported by the skin)."
 msgstr "Kun päällä, salaustieto näytetään tietopalkissa (mikäli teema tukee tätä)."
 
+msgid "Show entitlements"
+msgstr ""
+
 msgid "Show event details"
 msgstr "Näytä ohjelman tarkemmat tiedot"
 
@@ -20563,6 +20670,12 @@ msgstr "Näytä ilmoitus kun tuonti epäonnistui"
 
 msgid "Show notification when import channels was successful"
 msgstr "Näytä ilmoitus kun tuonti onnistui"
+
+msgid "Show only lines containing specific text"
+msgstr ""
+
+msgid "Show only lines containing this text (leave empty for all):"
+msgstr ""
 
 msgid "Show or hide empty slots"
 msgstr ""
@@ -22185,6 +22298,9 @@ msgstr "Vaihda ääni ja tekstityksen valinta sivua"
 msgid "Switch between file list/play list"
 msgstr "Vaihda tiedosto-/soittoluettelon välillä"
 
+msgid "Switch between readers and users"
+msgstr ""
+
 msgid "Switch config"
 msgstr "Vaihda asetuksia"
 
@@ -22788,6 +22904,9 @@ msgstr ""
 
 msgid "The command to wake from Standby will be sent multiple times."
 msgstr "Valmiustilasta herätyskomento lähetetään useita kertoja."
+
+msgid "The command was not executed because the WebIF is read-only."
+msgstr ""
 
 msgid "The companion file changed or belongs to a movie again."
 msgstr ""
@@ -25080,6 +25199,9 @@ msgstr "Käyttäjänimi"
 
 msgid "Username (httpuser)"
 msgstr "Käyttäjänimi (httpkäyttäjä)"
+
+msgid "Users"
+msgstr ""
 
 msgid "Using automatic address"
 msgstr "Käyttää automaattista osoitetta"
@@ -31724,9 +31846,6 @@ msgstr "®"
 
 #~ msgid "Previous Picture"
 #~ msgstr "Edellinen kuva"
-
-#~ msgid "Service ID"
-#~ msgstr "Kanavan ID"
 
 #~ msgid "Service info - ECM Info"
 #~ msgstr "Kanava tiedot - ECM tiedot"
