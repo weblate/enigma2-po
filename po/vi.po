@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenATV Enigma2\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-30 14:56+0000\n"
+"POT-Creation-Date: 2027-01-02 21:01+0000\n"
 "PO-Revision-Date: 2026-08-16 18:17+0000\n"
 "Last-Translator: \n"
 "Language-Team: Vietnamese <https://hosted.weblate.org/projects/openatv/enigma2-7-0-po/vi/>\n"
@@ -685,6 +685,10 @@ msgstr ""
 
 #, python-format
 msgid "'%s' uses enterprise authentication (802.1X). Networks like this cannot be set up here, they have to be configured manually in wpa_supplicant.conf."
+msgstr ""
+
+#, python-format
+msgid "'%s' was not changed."
 msgstr ""
 
 msgid "'Handle Standby from TV' has a higher priority than 'Handle input from TV'."
@@ -1976,6 +1980,9 @@ msgstr ""
 msgid "Another swap operation is still running."
 msgstr ""
 
+msgid "Answered by"
+msgstr ""
+
 msgid "Antarctica"
 msgstr "Nam Cực"
 
@@ -3061,6 +3068,9 @@ msgstr ""
 msgid "C/T input switching"
 msgstr ""
 
+msgid "CAID:ProvID"
+msgstr ""
+
 msgid "CCD-Width"
 msgstr ""
 
@@ -4041,6 +4051,9 @@ msgid "Clear play queue"
 msgstr ""
 
 msgid "Clear search"
+msgstr ""
+
+msgid "Clear the displayed log"
 msgstr ""
 
 msgid "Clear the logs for this timer"
@@ -6397,6 +6410,9 @@ msgstr ""
 msgid "Disable previews, start them manually, or start after resting on a movie. Automatic previews access movie storage and do not interrupt timeshift or an already playing movie."
 msgstr ""
 
+msgid "Disable reader"
+msgstr ""
+
 msgid "Disable saved Wi-Fi network"
 msgstr ""
 
@@ -6424,6 +6440,12 @@ msgid "Disabled PiP.\n"
 msgstr "PIP bị vô hiệu hóa.\n"
 
 msgid "Disabling Chkroot failed!"
+msgstr ""
+
+msgid "Disconnect"
+msgstr ""
+
+msgid "Disconnect this client"
 msgstr ""
 
 msgid "Disconnected"
@@ -6601,6 +6623,14 @@ msgstr ""
 msgid "Do you really want to delete this timer?"
 msgstr "Bạn có thực sự muốn xóa bộ đếm thời gian này?"
 
+#, python-format
+msgid "Do you really want to disable '%s'?"
+msgstr ""
+
+#, python-format
+msgid "Do you really want to disconnect '%s'?"
+msgstr ""
+
 msgid "Do you really want to exit?"
 msgstr "Bạn có thực sự muốn thoát?"
 
@@ -6633,6 +6663,10 @@ msgstr ""
 
 #, python-format
 msgid "Do you really want to restart %s?"
+msgstr ""
+
+#, python-format
+msgid "Do you really want to restart the reader '%s'?"
 msgstr ""
 
 #, python-format
@@ -6924,6 +6958,12 @@ msgstr ""
 
 #, python-format
 msgid "ECM information for '%s'"
+msgstr ""
+
+msgid "ECM min / avg / max"
+msgstr ""
+
+msgid "ECM time"
 msgstr ""
 
 msgid "EPG"
@@ -7403,7 +7443,16 @@ msgstr "Cho phép kiểm tra lưu lượng mạng"
 msgid "Enable new GStreamer playback"
 msgstr ""
 
+msgid "Enable or disable readers and users"
+msgstr ""
+
+msgid "Enable or disable the selected entry"
+msgstr ""
+
 msgid "Enable or disable this network mount. Disabling the mount will not delete its definition."
+msgstr ""
+
+msgid "Enable or disable this reader"
 msgstr ""
 
 msgid "Enable or disable using HDMI-CEC."
@@ -7414,6 +7463,9 @@ msgstr "Kích hoạt nút hoảng loạn"
 
 msgid "Enable preview"
 msgstr "Cho phép xem trước"
+
+msgid "Enable reader"
+msgstr ""
 
 msgid "Enable remote receiver to be tried to tune into services that can't be tuned into locally (e.g. tuner is occupied or service type is unavailable on the local tuner). Specify complete URL including http:// and port number (normally ...:8001), e.g. http://second_receiver:8001."
 msgstr "Cho phép máy thu enigma2 từ xa cố gắng điều chỉnh các dịch vụ không thể điều chỉnh cục bộ (ví dụ: bộ điều chỉnh bị chiếm dụng hoặc loại dịch vụ không khả dụng trên bộ điều chỉnh cục bộ. Chỉ định URL hoàn chỉnh bao gồm http: // và số cổng (thông thường ...: 8001 ), ví dụ http: // second_box: 8001."
@@ -10075,6 +10127,9 @@ msgstr "Biểu tượng"
 msgid "Idle Time: "
 msgstr "Thời gian nhàn rỗi: "
 
+msgid "Idle time"
+msgstr ""
+
 msgid "Ido"
 msgstr ""
 
@@ -10632,6 +10687,9 @@ msgstr "Vị trí không hợp lệ"
 msgid "Invalid original movie location."
 msgstr ""
 
+msgid "Invalid response."
+msgstr ""
+
 msgid "Invalid swap file size."
 msgstr ""
 
@@ -11086,6 +11144,9 @@ msgstr ""
 msgid "Last 90 days"
 msgstr ""
 
+msgid "Last ECM times"
+msgstr ""
+
 msgid "Last config"
 msgstr "Cấu hình cuối cùng"
 
@@ -11374,6 +11435,9 @@ msgid "Load"
 msgstr "Tải"
 
 msgid "Load EPG Cache"
+msgstr ""
+
+msgid "Load balancer value"
 msgstr ""
 
 msgid "Load play list"
@@ -13360,6 +13424,9 @@ msgstr ""
 msgid "No log files found so debug logs are unavailable!"
 msgstr ""
 
+msgid "No longer active"
+msgstr ""
+
 msgid "No maintenance candidates found."
 msgstr ""
 
@@ -13798,7 +13865,13 @@ msgstr ""
 msgid "OSCamInfo Capability Actions"
 msgstr ""
 
+msgid "OSCamInfo Details Actions"
+msgstr ""
+
 msgid "OSCamInfo Log Actions"
+msgstr ""
+
+msgid "OSCamInfo Readers and Users Actions"
 msgstr ""
 
 #, python-format
@@ -13806,6 +13879,10 @@ msgid "OSCamInfo: %s Entitlements for '%s'"
 msgstr ""
 
 msgid "OSCamInfo: Capabilities"
+msgstr ""
+
+#, python-format
+msgid "OSCamInfo: Details for '%s'"
 msgstr ""
 
 #, python-format
@@ -13862,6 +13939,9 @@ msgstr ""
 
 msgid "Off"
 msgstr "Tắt"
+
+msgid "Offline"
+msgstr ""
 
 msgid "Offline decode delay (ms)"
 msgstr "Độ trễ giải mã ngoại tuyến (ms)"
@@ -13934,6 +14014,9 @@ msgstr ""
 
 msgid "Online software update"
 msgstr "Cập nhật trực tuyến phần mềm nhận của bạn"
+
+msgid "Online time"
+msgstr ""
 
 msgid "Online update of your %s %s software."
 msgstr "Cập nhật trực tuyến phần mềm %s %s nhận của bạn."
@@ -14630,11 +14713,17 @@ msgstr "Tạm ngừng"
 msgid "Pause movie at end"
 msgstr "Tạm dừng phim cuối"
 
+msgid "Pause or resume automatic updates"
+msgstr ""
+
 msgid "Pause playback"
 msgstr "Tạm dừng phát lại"
 
 msgid "Pause/Continue playback"
 msgstr "Tạm dừng / Tiếp tục phát lại"
+
+msgid "Paused"
+msgstr ""
 
 #, fuzzy
 msgid "Pausing"
@@ -16115,6 +16204,12 @@ msgstr ""
 msgid "Reader"
 msgstr "Người đọc"
 
+msgid "Readers"
+msgstr ""
+
+msgid "Readers/Users"
+msgstr ""
+
 msgid "Reading media information timed out."
 msgstr ""
 
@@ -17029,6 +17124,9 @@ msgstr "Khởi động lại mạng và kết nối lại"
 
 msgid "Restart network with current setup"
 msgstr "Khởi động lại mạng với thiết lập hiện tại"
+
+msgid "Restart reader"
+msgstr ""
 
 msgid "Restart test"
 msgstr "Khởi động lại bài kiểm tra"
@@ -19511,6 +19609,10 @@ msgstr ""
 msgid "Service '%s' is already defined."
 msgstr ""
 
+#, fuzzy
+msgid "Service ID"
+msgstr "Dịch vụ"
+
 msgid "Service ID (SID)"
 msgstr ""
 
@@ -19521,6 +19623,9 @@ msgid "Service Information Actions"
 msgstr ""
 
 msgid "Service List Appearance"
+msgstr ""
+
+msgid "Service Options"
 msgstr ""
 
 msgid "Service Scan"
@@ -20487,6 +20592,9 @@ msgstr ""
 msgid "Show encryption information in the InfoBar (when supported by the skin)."
 msgstr "Hiển thị thông tin mã hóa trong infobar (khi được hỗ trợ bởi skin)."
 
+msgid "Show entitlements"
+msgstr ""
+
 msgid "Show event details"
 msgstr "Hiển thị chi tiết sự kiện"
 
@@ -20638,6 +20746,12 @@ msgstr "Hiển thị thông báo khi các kênh nhập không thành công"
 
 msgid "Show notification when import channels was successful"
 msgstr "Hiển thị thông báo khi các kênh nhập khẩu thành công"
+
+msgid "Show only lines containing specific text"
+msgstr ""
+
+msgid "Show only lines containing this text (leave empty for all):"
+msgstr ""
 
 msgid "Show or hide empty slots"
 msgstr ""
@@ -22274,6 +22388,9 @@ msgstr "Chuyển đổi giữa Audio-, Subtitlepage"
 msgid "Switch between file list/play list"
 msgstr "Chuyển đổi giữa filelist / danh sách phát"
 
+msgid "Switch between readers and users"
+msgstr ""
+
 msgid "Switch config"
 msgstr "Chuyển cấu hình"
 
@@ -22867,6 +22984,9 @@ msgid ""
 msgstr ""
 
 msgid "The command to wake from Standby will be sent multiple times."
+msgstr ""
+
+msgid "The command was not executed because the WebIF is read-only."
 msgstr ""
 
 msgid "The companion file changed or belongs to a movie again."
@@ -25166,6 +25286,9 @@ msgstr "Tên đăng nhập"
 
 msgid "Username (httpuser)"
 msgstr "Tên người dùng (httpuser)"
+
+msgid "Users"
+msgstr ""
 
 msgid "Using automatic address"
 msgstr ""
@@ -30707,10 +30830,6 @@ msgstr ""
 #, fuzzy
 #~ msgid "NIM & Type"
 #~ msgstr "Loại HDMI HDR"
-
-#, fuzzy
-#~ msgid "Service ID"
-#~ msgstr "Dịch vụ"
 
 #, fuzzy
 #~ msgid "Service info - ECM Info"
